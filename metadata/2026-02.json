@@ -1,0 +1,363 @@
+{
+ "repo": "matsim-org/matsim-libs",
+ "month": "2026-02",
+ "fetched_at": "2026-12-15T13:45+01:00",
+ "prs": {
+  "4764": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4763": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4761": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4760": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4758": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4757": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4756": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4754": {
+   "login": "marecabo",
+   "bot": false,
+   "labels": []
+  },
+  "4753": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4748": {
+   "login": "frievoe97",
+   "bot": false,
+   "labels": []
+  },
+  "4747": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "4744": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4743": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4742": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4741": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4740": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4734": {
+   "login": "marecabo",
+   "bot": false,
+   "labels": []
+  },
+  "4733": {
+   "login": "Janekdererste",
+   "bot": false,
+   "labels": []
+  },
+  "4732": {
+   "login": "samuelhoenle",
+   "bot": false,
+   "labels": []
+  },
+  "4730": {
+   "login": "samuelhoenle",
+   "bot": false,
+   "labels": []
+  },
+  "4728": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4726": {
+   "login": "Janekdererste",
+   "bot": false,
+   "labels": []
+  },
+  "4723": {
+   "login": "Janekdererste",
+   "bot": false,
+   "labels": []
+  },
+  "4720": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4719": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4718": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "github_actions"
+   ]
+  },
+  "4717": {
+   "login": "Janekdererste",
+   "bot": false,
+   "labels": []
+  },
+  "4713": {
+   "login": "steffenaxer",
+   "bot": false,
+   "labels": []
+  },
+  "4712": {
+   "login": "vsp-gleich",
+   "bot": false,
+   "labels": []
+  },
+  "4711": {
+   "login": "vsp-gleich",
+   "bot": false,
+   "labels": []
+  },
+  "4709": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4708": {
+   "login": "rewertvsp",
+   "bot": false,
+   "labels": []
+  },
+  "4707": {
+   "login": "marecabo",
+   "bot": false,
+   "labels": []
+  },
+  "4705": {
+   "login": "Janekdererste",
+   "bot": false,
+   "labels": []
+  },
+  "4703": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "4702": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "4701": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "4699": {
+   "login": "Janekdererste",
+   "bot": false,
+   "labels": []
+  },
+  "4697": {
+   "login": "kainagel",
+   "bot": false,
+   "labels": []
+  },
+  "4696": {
+   "login": "kainagel",
+   "bot": false,
+   "labels": []
+  },
+  "4693": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4692": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4691": {
+   "login": "kainagel",
+   "bot": false,
+   "labels": []
+  },
+  "4690": {
+   "login": "kainagel",
+   "bot": false,
+   "labels": []
+  },
+  "4689": {
+   "login": "steffenaxer",
+   "bot": false,
+   "labels": []
+  },
+  "4687": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4685": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4684": {
+   "login": "paulheinr",
+   "bot": false,
+   "labels": []
+  },
+  "4681": {
+   "login": "steffenaxer",
+   "bot": false,
+   "labels": []
+  },
+  "4680": {
+   "login": "kainagel",
+   "bot": false,
+   "labels": []
+  },
+  "4679": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4676": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4674": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "4668": {
+   "login": "Janekdererste",
+   "bot": false,
+   "labels": []
+  },
+  "4456": {
+   "login": "kainagel",
+   "bot": false,
+   "labels": []
+  },
+  "4397": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  }
+ },
+ "open_prs": null
+}

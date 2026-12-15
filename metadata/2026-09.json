@@ -1,0 +1,195 @@
+{
+ "repo": "matsim-org/matsim-libs",
+ "month": "2026-09",
+ "fetched_at": "2026-12-15T13:45+01:00",
+ "prs": {
+  "5200": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5193": {
+   "login": "rewertvsp",
+   "bot": false,
+   "labels": []
+  },
+  "5189": {
+   "login": "rakow",
+   "bot": false,
+   "labels": []
+  },
+  "5185": {
+   "login": "simei94",
+   "bot": false,
+   "labels": []
+  },
+  "5183": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "github_actions"
+   ]
+  },
+  "5181": {
+   "login": "Janekdererste",
+   "bot": false,
+   "labels": []
+  },
+  "5179": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5178": {
+   "login": "kainagel",
+   "bot": false,
+   "labels": []
+  },
+  "5177": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5176": {
+   "login": "tthunig",
+   "bot": false,
+   "labels": []
+  },
+  "5175": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5174": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "github_actions"
+   ]
+  },
+  "5173": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5169": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5167": {
+   "login": "Janekdererste",
+   "bot": false,
+   "labels": []
+  },
+  "5166": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5164": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "github_actions"
+   ]
+  },
+  "5163": {
+   "login": "mfrawley-moia",
+   "bot": false,
+   "labels": []
+  },
+  "5159": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5158": {
+   "login": "langkoos",
+   "bot": false,
+   "labels": []
+  },
+  "5156": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5155": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5153": {
+   "login": "langkoos",
+   "bot": false,
+   "labels": []
+  },
+  "5152": {
+   "login": "kainagel",
+   "bot": false,
+   "labels": []
+  },
+  "5150": {
+   "login": "Janekdererste",
+   "bot": false,
+   "labels": []
+  },
+  "5149": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5148": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5144": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "github_actions"
+   ]
+  },
+  "5122": {
+   "login": "MartinPeris",
+   "bot": false,
+   "labels": []
+  }
+ },
+ "open_prs": null
+}
