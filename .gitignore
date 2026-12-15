@@ -1,0 +1,5 @@
+matsim-libs/
+work/
+out/
+.venv/
+__pycache__/

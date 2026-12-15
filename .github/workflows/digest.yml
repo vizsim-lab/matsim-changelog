@@ -1,0 +1,104 @@
+# Alternative to the Claude scheduled task: builds a report entirely in GitHub Actions.
+# Currently manual only. To switch over, add the schedule below and set the secret
+# ANTHROPIC_API_KEY (without it the report uses the heuristic assessment):
+#   schedule:
+#     - cron: "17 5 1 * *"    # 1st: final report for the previous month
+#     - cron: "17 5 15 * *"   # 15th: preliminary report for the current month
+name: Monthly digest (GitHub Actions)
+
+on:
+  workflow_dispatch:
+    inputs:
+      month:
+        description: "Month YYYY-MM (empty = previous month)"
+        required: false
+
+permissions:
+  contents: write
+  id-token: write
+
+concurrency:
+  group: matsim-changelog-commit
+  cancel-in-progress: false
+
+jobs:
+  digest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env:
+      HAS_CLAUDE: ${{ secrets.ANTHROPIC_API_KEY != '' }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Pick the month
+        id: month
+        env:
+          TZ: Europe/Berlin
+          IN_MONTH: ${{ inputs.month }}
+          SCHEDULE: ${{ github.event.schedule }}
+        run: |
+          if [ -n "$IN_MONTH" ]; then
+            MONTH="$IN_MONTH"
+          elif [ "$SCHEDULE" = "17 5 15 * *" ]; then
+            MONTH="$(date +%Y-%m)"
+          else
+            MONTH="$(date -d "$(date +%Y-%m-01) -1 day" +%Y-%m)"
+          fi
+          echo "month=$MONTH" >> "$GITHUB_OUTPUT"
+          echo "start=$MONTH-01" >> "$GITHUB_OUTPUT"
+
+      - name: Clone matsim-libs (history of the month only)
+        run: |
+          git clone --single-branch --branch main \
+            --shallow-since="$(date -d "${{ steps.month.outputs.start }} -10 days" +%F)" \
+            https://github.com/matsim-org/matsim-libs matsim-libs
+
+      - name: Python environment
+        run: |
+          python3 -m venv .venv
+          .venv/bin/pip install -r requirements.txt
+
+      - name: Fetch metadata and collect facts
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          MONTH: ${{ steps.month.outputs.month }}
+        run: |
+          .venv/bin/python digest/fetch_metadata.py --months "$MONTH"
+          .venv/bin/python digest/collect.py --repo matsim-libs --month "$MONTH" \
+            --metadata "metadata/$MONTH.json" --out "work/$MONTH.json" --public-out "reports/$MONTH/data.json"
+
+      - name: Assess and summarise (Claude)
+        if: env.HAS_CLAUDE == 'true'
+        uses: anthropics/claude-code-action@v1
+        with:
+          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
+          github_token: ${{ github.token }}
+          prompt: |
+            Read prompts/assess.md and follow it exactly.
+            MONTH=${{ steps.month.outputs.month }}. The data file is work/${{ steps.month.outputs.month }}.json.
+            Write the result to assessments/${{ steps.month.outputs.month }}.json.
+          claude_args: |
+            --max-turns 120
+            --allowedTools "Read,Write,Glob,Grep,Bash(git:*),Bash(python3:*)"
+
+      - name: Render PDF, Markdown and index
+        env:
+          MONTH: ${{ steps.month.outputs.month }}
+        run: |
+          ARGS=()
+          if [ -f "assessments/$MONTH.json" ]; then ARGS=(--assessment "assessments/$MONTH.json"); fi
+          OUT="reports/$MONTH/matsim-libs-digest-$MONTH"
+          .venv/bin/python digest/render.py --data "reports/$MONTH/data.json" "${ARGS[@]}" \
+            --pdf "$OUT.pdf" --md "$OUT.md" --meta "reports/$MONTH/meta.json"
+          .venv/bin/python digest/index.py
+          cat "$OUT.md" >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Commit the report
+        env:
+          MONTH: ${{ steps.month.outputs.month }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add reports/ assessments/ metadata/ README.md
+          git diff --cached --quiet || git commit -m "digest: $MONTH"
+          git push

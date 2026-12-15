@@ -1,0 +1,51 @@
+# Fetches the GitHub handles of PR authors and the open PRs of matsim-libs.
+# Git commits only carry names and e-mail addresses; the reports use handles,
+# which only the API provides. The built-in token can read the public repo.
+name: PR metadata
+
+on:
+  schedule:
+    - cron: "41 3 1,15 * *"   # before the monthly reports on the 1st and 15th
+  workflow_dispatch:
+    inputs:
+      months:
+        description: "Months YYYY-MM, space-separated (empty = previous and current month)"
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: matsim-changelog-commit
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+
+      - name: Fetch metadata
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+          MONTHS: ${{ inputs.months }}
+        run: |
+          if [ -n "$MONTHS" ]; then
+            python3 digest/fetch_metadata.py --months $MONTHS
+          else
+            python3 digest/fetch_metadata.py
+          fi
+
+      - uses: actions/upload-artifact@v7
+        with:
+          name: pr-metadata
+          path: metadata/
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add metadata/
+          git diff --cached --quiet || git commit -m "metadata update"
+          git push

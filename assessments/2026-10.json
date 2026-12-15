@@ -1,0 +1,295 @@
+{
+  "language": "en",
+  "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
+  "tldr": [
+    "**Breaking changes:** none of the 24 PRs is flagged as breaking, yet two break existing code: the `TypicalDurationCalculator` interface in core (#5220) and the shift task factory in drt-extensions (#5170).",
+    "**Core:** the default scoring can take typical activity durations from activity or person attributes (`scoring.typicalDurationSource`, #5220).",
+    "**DRT:** remote operators can supervise autonomous fleets in shift-based DRT (#5170), and adaptive prebooking finally submits its bookings (#5231).",
+    "**Distributed simulation (DSim):** several sources of run-to-run differences removed (#5217), stay-at-home agents are scored (#5206), and capacity-constrained PT routing works with DSim (#5209).",
+    "**Fixes elsewhere:** `SubtourModeConstraint` in discrete mode choice for plans with several tours (#5226) and a startup crash when the output path contains `.xml` (#5222)."
+  ],
+  "prs": {
+    "5200": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5183": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5201": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ],
+      "type_label": "Fix"
+    },
+    "5195": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5202": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Tests"
+    },
+    "5203": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Docs"
+    },
+    "5141": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "5206": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "5170": {
+      "impact": "medium",
+      "breaking": "yes",
+      "affects": [
+        "API",
+        "Config",
+        "Events",
+        "Output"
+      ]
+    },
+    "5208": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5210": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "API"
+      ],
+      "type_label": "Deprecation"
+    },
+    "5209": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": []
+    },
+    "5215": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5212": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5211": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5218": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5220": {
+      "impact": "medium",
+      "breaking": "yes",
+      "affects": [
+        "API",
+        "Config"
+      ]
+    },
+    "5217": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Results",
+        "Events"
+      ]
+    },
+    "5222": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "5228": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "5231": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "5226": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "5229": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5240": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ],
+      "type_label": "Fix"
+    }
+  },
+  "topics": [
+    {
+      "title": "Core: typical activity durations per person",
+      "prs": [
+        5220
+      ],
+      "summary": "Core scoring now offers a choice of where typical activity durations come from. The PR is not flagged as breaking, but it changes a public interface.",
+      "items": [
+        {
+          "pr": 5220,
+          "text": "New option `scoring.typicalDurationSource`: `activityParams` (default, unchanged behaviour), `activityAttribute`, or `personAttribute` (person attribute `typicalDurations`, one entry per main activity in plan order). `VTTSHandler` resolves typical durations the same way, and the `encode-typical-duration` command moves from matsim-berlin to contribs/application."
+        },
+        {
+          "pr": null,
+          "text": "**Breaking (not flagged):** `TypicalDurationCalculator.getTypicalDuration(Activity)` is now `getTypicalDuration(Person, Activity, int mainActivityIndex)`. Custom implementations no longer compile."
+        }
+      ],
+      "action": "Adapt custom `TypicalDurationCalculator` implementations to the new signature. Configs need no change."
+    },
+    {
+      "title": "DRT: remote operators for autonomous fleets, prebooking fixes",
+      "prs": [
+        5170,
+        5231,
+        5228
+      ],
+      "summary": "Remote operations were added to the shift extension of DRT. Two fixes concern prebooking and preplanned optimisers.",
+      "items": [
+        {
+          "pr": 5170,
+          "text": "Remote operators supervise an autonomous DRT fleet at a ratio of 1:N, opt-in via `RemoteGuidanceParams`. Operator shifts limit how many vehicles are in service, vehicles stop at incidents and queue for guidance, and per-iteration CSV and PNG output plus an incident hotspot GeoPackage report incidents, operator utilisation and active vehicles. New events: `IncidentStartedEvent`, `IncidentAssignedToOperatorEvent`, `IncidentResolvedEvent`."
+        },
+        {
+          "pr": null,
+          "text": "**Breaking (not flagged):** the `ShiftDrtTaskFactory` interface is folded into `DrtOperationsTaskFactory` (implementation: `DrtOperationsTaskFactoryImpl`), and `OperationalStop` is split into a marker interface plus `FacilityStop`. Code that implements or binds these types must be adapted."
+        },
+        {
+          "pr": 5231,
+          "text": "`AdaptivePrebookingLogic` never submitted a booking: it only scheduled a submission if it came after the departure, which never happens. Fixed, together with the departure estimate and slacks longer than the remaining activity."
+        },
+        {
+          "pr": 5228,
+          "text": "`AcceptedDrtRequest.createFromOriginalRequest` left the pickup duration at 0 (since #4505). It is used by the preplanned DRT optimiser and the DRT experiments in the vsp contrib."
+        }
+      ],
+      "action": "Projects that extend shift-based DRT operations: replace `ShiftDrtTaskFactory` with `DrtOperationsTaskFactory`."
+    },
+    {
+      "title": "Distributed simulation (DSim)",
+      "prs": [
+        5217,
+        5206,
+        5201,
+        5209
+      ],
+      "summary": "DSim, the distributed mobility simulation in core, received four changes that alter the results of DSim runs.",
+      "items": [
+        {
+          "pr": 5217,
+          "text": "Removes several sources of run-to-run differences: the intersection update order no longer depends on identity hash codes, scores are assigned in person order, and cross-partition messages are processed in a fixed order. One known residual remains in replanning, a routed travel time that differs by about a millisecond."
+        },
+        {
+          "pr": 5206,
+          "text": "Agents that produce no events, for example agents who stay at home all day, now receive a score."
+        },
+        {
+          "pr": 5201,
+          "text": "A comparison in `DistributedPtEngine` fell back to the ids whenever the times differed, instead of only when they were equal."
+        },
+        {
+          "pr": 5209,
+          "text": "The occupancy-aware routing of SwissRailRaptor (`useCapacityConstraints`) now works with DSim."
+        }
+      ],
+      "action": "Expect different results when comparing DSim runs from before and after these changes."
+    },
+    {
+      "title": "Other changes",
+      "prs": [
+        5226,
+        5141,
+        5222,
+        5240,
+        5210
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 5226,
+          "text": "Discrete mode choice: `SubtourModeConstraint` indexed a tour's modes with the plan-wide trip index, so plans with more than one tour threw an `IndexOutOfBoundsException` or were compared against the wrong mode."
+        },
+        {
+          "pr": 5141,
+          "text": "vsp: commercial activity scoring uses vehicle time costs as a person-specific marginal utility of time. The existing constructors of `ActivityScoringForCommercialActivities` remain."
+        },
+        {
+          "pr": 5222,
+          "text": "Runs aborted at startup if the output directory or run id contained `.xml`, because the path of `output_config_initial.xml` was derived by a plain string replacement."
+        },
+        {
+          "pr": 5240,
+          "text": "`PublicTransitAnalysis` reads the vehicles from the run's `output_vehicles` file."
+        },
+        {
+          "pr": 5210,
+          "text": "emissions: the automatic repair methods in `HbefaUtils` are deprecated. Vehicle types should be corrected upstream instead."
+        }
+      ],
+      "action": null
+    }
+  ],
+  "dependencies_note": "The JavaFX update to version 27 only concerns the vsp contrib."
+}
