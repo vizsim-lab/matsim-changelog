@@ -82,3 +82,36 @@ Write exactly one file, `assessments/<MONTH>.json`, following the schema of
 `prs` needs an entry for **every** PR in the data file. Optional per PR:
 `"type_label"` for titles that do not follow Conventional Commits. Finally,
 check that the file is valid JSON (`python3 -m json.tool <file>`).
+
+## Quarterly report
+
+The quarterly report (`digest/quarter.py <YYYY>-Q<n>`) summarises the three
+monthly reports of a quarter. Its judgements (impact, breaking, affects, area)
+come from the monthly assessments; do not change them for the quarter. Write
+`assessments/<YYYY>-Q<n>.json`:
+
+```json
+{
+  "language": "en",
+  "assessed_by": "Claude (<model>), based on diffs and commit/PR texts",
+  "highlights": ["**Breaking changes:** …", "…"],
+  "breaking": {"5323": "One line: what changes and for whom."},
+  "notable": {"5310": "One line."}
+}
+```
+
+- `highlights`: 5 to 7 points across the whole quarter, most important first.
+  The first point summarises the breaking changes; another one names changes
+  that alter simulation results, if there are any. Group by theme, not by month.
+- `breaking`: one line for **every** PR of the quarter whose monthly verdict is
+  `yes` or `possible`, at most about 25 words: what changes and who is
+  affected. `python3 digest/quarter.py <YYYY>-Q<n> --check` lists missing lines.
+- `notable`: 6 to 10 further PRs without breaking effect that a MATSim user
+  should know about (changed results, new features, important fixes), one line
+  each.
+- The writing rules above apply. Base every line on the monthly texts or the
+  diff; when a later PR corrected an earlier change, say so (e.g. "fixed in
+  June, #5016").
+
+While a month of the quarter is still preliminary, the quarterly report is
+preliminary too; update its assessment together with the monthly one.

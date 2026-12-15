@@ -176,7 +176,7 @@ def enrich(data: dict, assessment: dict | None) -> list[dict]:
     out = []
     for pr in data["prs"]:
         j = normalize(judged.get(str(pr["number"])) or heuristic(pr))
-        area = primary_area(pr)
+        area = j.get("area") or primary_area(pr)  # the assessment may correct the area
         others = [] if area == "Build & CI" else [
             a["area"] for a in pr["areas"]
             if a["area"] not in (area, *INFRA_AREAS) and a["added"] + a["deleted"] > 0]
@@ -621,13 +621,13 @@ def make_story(data: dict, a: dict, prs: list[dict], period: str) -> list:
     story += [KeepTogether([Paragraph("Activity by area", ST["h1"]), area_overview(prs)]), Spacer(1, 4),
               Paragraph("Area = module with the most changed production-code lines. Lines include tests. "
                         "Dots: breaking (red: yes, orange: possible).", ST["small"]),
-              PageBreak(), Paragraph("All merged pull requests", ST["h1"]),
+              CondPageBreak(80 * mm), Paragraph("All merged pull requests", ST["h1"]),
               Paragraph("Grouped by area, ordered by merge date within each group. A red edge marks breaking "
                         "changes. Titles without the type prefix; the scope is shown when it differs from the area.",
                         ST["small"]),
               Spacer(1, 5), pr_table(prs, repo)]
     if a.get("topics"):
-        story += [PageBreak(), Paragraph("Notable changes", ST["h1"])]
+        story += [CondPageBreak(100 * mm), Paragraph("Notable changes", ST["h1"])]
         for t in a["topics"]:
             story += topic_block(t, by_num, repo)
     story += deps_section(prs, a.get("dependencies_note"), repo)
