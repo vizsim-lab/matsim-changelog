@@ -1,0 +1,39 @@
+{
+ "language": "en",
+ "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
+ "highlights": [
+  "**Breaking changes:** ten so far, only #5323 flagged. Most affect contrib APIs: EV charging (#5336, #5337, #5339), freight carriers and logistics (#5330, #5297), DRT (#5253) and drt-extensions (#5170); in core, the `TypicalDurationCalculator` signature changed (#5220) and DSim rejects storage capacity factors that differ from the flow capacity factor (#5249).",
+  "**EV:** a large feature package in December: variable and bidirectional charging (V2G), tariffs and billing, and smart charging with energy forecasts (#5336, #5339, #5340, #5341, #5343).",
+  "**DRT:** the busiest area: stop candidates for prebooked requests (#5264, #5319), a minimum trip distance (#5247), pickup and dropoff restrictions (#5261), remote operators for autonomous fleets (#5170) and a new definition of `waitTime` (#5323). Fixes to slack computation and prebooking change dispatching results (#5231, #5255, #5256, #5268).",
+  "**Core:** typical activity durations can come from activity or person attributes (#5220); the QSim refills the inflow capacity of `kinematicWaves` links correctly (#5310); transit schedules can describe on-demand stops and departure windows (#5331).",
+  "**Distributed simulation (DSim):** runs are reproducible (#5217), stay-at-home agents and stuck agents are scored as in the QSim (#5206, #5328), and stuck vehicles are handled like in the QSim (#5248).",
+  "**Railsim and analysis:** several railsim fixes to train kinematics and reservations (#5272, #5275, #5277); an impact analysis joins the default SimWrapper dashboards (#5245), and accessibility can be computed per person (#4806)."
+ ],
+ "breaking": {
+  "5170": "drt-extensions: `ShiftDrtTaskFactory` was replaced by `DrtOperationsTaskFactory` for the remote operator extension.",
+  "5220": "`TypicalDurationCalculator.getTypicalDuration(Activity)` became `getTypicalDuration(Person, Activity, int)`; configs need no change.",
+  "5249": "DSim rejects configs whose storage capacity factor differs from the flow capacity factor.",
+  "5297": "Logistics API reworked: \"solution\" names became LogisticChain names, `ForwardLogisticChainSchedulerImpl` was removed, many signatures changed.",
+  "5253": "The deprecated `PromisedPickupTimeWindowDrtOfferAcceptor` was removed.",
+  "5323": "DRT `waitTime` counts from the earliest possible departure; the wait at the stop is in the new column `waitTimeAtStop` of `drt_legs.csv`.",
+  "5336": "Variable and bidirectional charging: `EnergyChargedEvent.energy` can be negative, and `ChargingStrategy` has new signatures.",
+  "5339": "Charging tariffs replace the SEVC cost models, including their config parameter sets and methods in `StrategicChargingUtils`.",
+  "5330": "Deprecated carrier API removed; time-window attributes in carrier and LSP XML and columns of demand CSVs renamed.",
+  "5337": "`ChargingSlot` is an interface instead of a record, and `WithinDayChargingStrategy` was removed.",
+  "5250": "Analysis classes such as `AgentWiseComparisonKN` moved to `org.matsim.application.analysis.population.kn`.",
+  "5245": "The impact analysis joins the default dashboards; the constructor of `ImpactAnalysisDashboard` changed.",
+  "5319": "`DrtStopCandidate(s)` became `RequestStopCandidate(s)`; prebooking requires a `DrtRequestCreator`."
+ },
+ "notable": {
+  "5310": "With `kinematicWaves`, the QSim refills and scales the inflow capacity correctly; every kinematicWaves run changes slightly.",
+  "5331": "Transit route stops can be on-demand and have a departure window (`onDemand`, `latestDepartureOffset`).",
+  "5217": "DSim runs are reproducible: several sources of run-to-run differences were removed.",
+  "5255": "DRT slack computation no longer rejects feasible insertions with ride-duration limits or late vehicles.",
+  "5231": "Adaptive DRT prebooking submits its bookings; before, it never did.",
+  "5267": "`WithinDayTravelTime` counts vehicles still on a link, so blocked links no longer look free-flowing.",
+  "5241": "`NetworkCleaner` with turn restrictions no longer adds `car` to links that did not allow it.",
+  "5242": "Guice is used without its bundled ASM, which fixes errors with newer class file formats.",
+  "4806": "Accessibility can be computed per person instead of per measuring point.",
+  "5060": "New DRT service quality probes measure wait and ride times between stop pairs."
+ }
+}

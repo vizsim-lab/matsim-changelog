@@ -1,0 +1,345 @@
+{
+  "language": "en",
+  "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
+  "tldr": [
+    "**Scoring config:** the access to scoring parameters per subpopulation was reworked in three PRs. Old accessors are deprecated, a few subpopulation-specific ones removed, and the VSP consistency check expects one scoring parameter set per subpopulation plus a default set (#5115, #5116, #5120).",
+    "**DRT:** service times, stop networks and service areas can depend on the time of day (#5143); `maxWalkDistance` of non-default constraint sets now takes effect (#5142).",
+    "**Counts from BASt:** the hours were shifted by one, so observed profiles were an hour late (#5109). The command now aggregates by weekday and date range and writes one subdirectory per aggregation (#5110); a new command merges counts files (#5111).",
+    "**Pseudosimulation:** the contrib was revived, refactored, tested and accelerated (#5122).",
+    "**Breaking changes:** none flagged; possible for code and scripts that use the reworked scoring accessors, the counts-from-bast output path or the options of the commercial traffic generation (#5120, #5110, #5103)."
+  ],
+  "prs": {
+    "5097": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Chore"
+    },
+    "5094": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5095": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5096": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5098": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "API"
+      ]
+    },
+    "5101": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Feature"
+    },
+    "5102": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "5100": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5099": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5104": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5109": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "5110": {
+      "impact": "medium",
+      "breaking": "possible",
+      "affects": [
+        "Output",
+        "API"
+      ]
+    },
+    "5111": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "5113": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5112": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5108": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5103": {
+      "impact": "low",
+      "breaking": "possible",
+      "affects": [
+        "API"
+      ]
+    },
+    "5107": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Fix"
+    },
+    "5115": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "API",
+        "Config"
+      ]
+    },
+    "5116": {
+      "impact": "medium",
+      "breaking": "possible",
+      "affects": [
+        "Config"
+      ]
+    },
+    "5117": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5118": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5119": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "5120": {
+      "impact": "medium",
+      "breaking": "possible",
+      "affects": [
+        "API"
+      ]
+    },
+    "5124": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Chore"
+    },
+    "5123": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "5125": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Fix"
+    },
+    "5127": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5134": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Fix"
+    },
+    "5139": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Fix"
+    },
+    "5138": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5142": {
+      "impact": "medium",
+      "breaking": "possible",
+      "affects": [
+        "Results",
+        "API"
+      ]
+    },
+    "5143": {
+      "impact": "high",
+      "breaking": "no",
+      "affects": [
+        "Config"
+      ]
+    },
+    "5122": {
+      "impact": "medium",
+      "breaking": "possible",
+      "affects": [
+        "API",
+        "Config"
+      ]
+    }
+  },
+  "topics": [
+    {
+      "title": "Scoring parameters per subpopulation",
+      "prs": [
+        5115,
+        5116,
+        5120
+      ],
+      "summary": "One topic in three PRs, all about how scoring parameter sets for subpopulations are created and read.",
+      "items": [
+        {
+          "pr": 5115,
+          "text": "New accessors make clear when default values apply, for example `getModeParams()` instead of `getModes()` and `getAllScoringParameterSetsPerSubpopulation()` instead of `getScoringParametersPerSubpopulation()`. The old methods remain, deprecated."
+        },
+        {
+          "pr": 5116,
+          "text": "Scoring consistency checks look at each subpopulation. The VSP check reports a problem if there is only one scoring parameter set, or none per subpopulation; with `vspDefaultsCheckingLevel = abort` such configs stop the run."
+        },
+        {
+          "pr": 5120,
+          "text": "The subpopulation-specific shortcuts `getMarginalUtilityOfMoney(String)` and `getMarginalUtlOfWaiting_utils_hr(String)` were removed; the values are read from the parameter set of the subpopulation."
+        }
+      ],
+      "action": "Replace deprecated scoring accessors. Setups that use VSP checking at level abort need one scoring parameter set per subpopulation and a default set."
+    },
+    {
+      "title": "DRT: time-dependent service and walk distances",
+      "prs": [
+        5143,
+        5142
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 5143,
+          "text": "New repeatable parameter set `serviceConfiguration` (in `serviceConfigurations`) defines time windows in which the service can be booked, optionally with its own stop network and service area. Outside all windows the DRT route is empty and the trip falls back to walking."
+        },
+        {
+          "pr": 5142,
+          "text": "`maxWalkDistance` of the constraint set chosen for a trip is applied; before, only the default set counted. `AccessEgressFacilityFinder.findFacilities(…)` receives the whole routing request."
+        }
+      ],
+      "action": null
+    },
+    {
+      "title": "Counts from BASt",
+      "prs": [
+        5109,
+        5110,
+        5111,
+        5119
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 5109,
+          "text": "BASt numbers hours 1 to 24; the command now stores them as hours 0 to 23. Before, the profiles were shifted by one hour, which also affected count comparisons."
+        },
+        {
+          "pr": 5110,
+          "text": "The command aggregates by weekday and date range, can use link geometries to match stations, and `--output` is now a directory with one subdirectory per aggregation."
+        },
+        {
+          "pr": null,
+          "text": "A new `merge-counts` command combines several counts files (#5111); the BASt counts carry coordinates and original station IDs (#5119)."
+        }
+      ],
+      "action": "Recreate counts from BASt data and adjust scripts to the new output directory."
+    },
+    {
+      "title": "Pseudosimulation",
+      "prs": [
+        5122
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 5122,
+          "text": "The pseudosimulation contrib was rehabilitated: a test suite and quality checks were added, the master/slave code was split into smaller classes and the simulation was accelerated."
+        }
+      ],
+      "action": null
+    },
+    {
+      "title": "Commercial traffic",
+      "prs": [
+        5103
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 5103,
+          "text": "The small-scale commercial traffic generation uses builders instead of several constructors and simplifies its command-line handling: the options `--network` and `--pathOutput` are gone, and the output directory comes from the config."
+        }
+      ],
+      "action": null
+    }
+  ],
+  "dependencies_note": null
+}

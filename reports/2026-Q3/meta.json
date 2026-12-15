@@ -1,0 +1,20 @@
+{
+ "period": "Q3 2026",
+ "span": "July \u2013 September 2026",
+ "months": [
+  "2026-07",
+  "2026-08",
+  "2026-09"
+ ],
+ "since": "2026-07-01T00:00:00+02:00",
+ "until": "2026-10-01T00:00:00+02:00",
+ "preliminary": false,
+ "generated_at": "2026-12-15T13:46+01:00",
+ "prs": 112,
+ "contributors": 26,
+ "added": 39002,
+ "deleted": 19623,
+ "breaking": 2,
+ "breaking_flagged": 1,
+ "possible": 9
+}

@@ -1,0 +1,41 @@
+{
+ "language": "en",
+ "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
+ "highlights": [
+  "**Breaking changes:** nine PRs break code, configs or outputs, and none of them is flagged in its title. Two February changes affect almost every setup: output files are written as `.zst` instead of `.gz` (#4699), and the run aborts if storage and flow capacity factor differ (#4680).",
+  "**Events:** PT passengers produce the new events `PersonEntersPtVehicle` and `PersonLeavesPtVehicle`, which carry line and route; event parsers outside MATSim must handle them (#4738).",
+  "**Core API:** the lifecycle hooks of `MobsimEngine` were renamed twice within three days (#4820, #4825), and the long-deprecated person attribute helpers of `PopulationUtils` are gone (#4001).",
+  "**Routing:** SpeedyALT caches its graph (#4658). Fixes for turn restrictions (#4621), SwissRailRaptor transfer penalties (#4397), access/egress travel times (#4752) and freespeed teleportation (#4731) can change routes.",
+  "**DRT:** results with the parallel request inserter are deterministic again (#4616), the inserter was rebuilt with a benchmarking framework (#4713), and `lateDiversionthreshold` is now spelled `lateDiversionThreshold` (#4701).",
+  "**Distributed simulation (DSim):** experienced plans are collected across partitions (#4611), messages are serialized with Fory (#4723), and partition messaging was generalised (#4817, #4819)."
+ ],
+ "breaking": {
+  "3626": "The accessibility config holds a list of times of day: `getTimeOfDay()` returns a list, and `computeAccessibilities(…)` takes a list of departure times.",
+  "4680": "The run aborts if `storageCapacityFactor` differs from `flowCapacityFactor`. The tolerance became configurable in May (#4706); the comparison with the counts scale factor was wrong until June (#5016).",
+  "4699": "Output files are compressed with Zstandard and end in `.zst`. `controller.compressionType = gzip` restores `.gz` files.",
+  "4691": "`SimWrapperConfigGroup.Mode` is now `DefaultDashboardsMode`; config files stay the same.",
+  "4701": "The DRT parameter `lateDiversionthreshold` is spelled `lateDiversionThreshold`; configs with the old name no longer load.",
+  "4738": "PT passengers produce `PersonEntersPtVehicle`/`PersonLeavesPtVehicle` instead of `PersonEntersVehicle`/`PersonLeavesVehicle`; parsers that select events by type name miss PT boardings.",
+  "4820": "`MobsimEngine.onPrepareSim()` was renamed to `beforeSim()`, and three days later again (#4825).",
+  "4825": "Mobsim lifecycle hooks are `beforeMobsim()`/`afterMobsim()` in the new interfaces `BeforeMobsim`/`AfterMobsim`; custom engines must rename their overrides.",
+  "4001": "`PopulationUtils.getPersonAttribute(…)` and `putPersonAttribute(…)` were removed; `sampleDown(…)` samples each subpopulation separately.",
+  "4611": "Freight's `CarrierAgentTracker` was reworked for distributed scoring, e.g. `getCarriers()` was removed.",
+  "4456": "The VTTS analysis moved to `org.matsim.application.analysis.population` in the vsp contrib; `ExperiencedPlansServiceFactory` was removed from core.",
+  "4684": "`MATSimApplication` no longer implements picocli's `IDefaultValueProvider`.",
+  "4723": "DSim messages are serialized with Fory instead of Fury; the serializer classes changed.",
+  "4722": "Default SimWrapper dashboard for commercial traffic; some analysis classes were renamed.",
+  "4837": "The accidents contrib maps road types via enums with English names; a run fails for link types without a mapping.",
+  "4817": "DSim: synchronisation messages between partitions were generalised, and some internal message classes were removed.",
+  "4819": "DSim: components are notified when agents or vehicles cross partition boundaries; internal interfaces changed."
+ },
+ "notable": {
+  "4658": "SpeedyALT caches its routing graph; threads and landmarks can be set in the routing config.",
+  "4621": "Turn-restriction routing no longer returns non-optimal routes in some cases, so routes can change.",
+  "4616": "DRT runs with the parallel unplanned request inserter are deterministic again.",
+  "4711": "vsp: person-specific scoring parameters used a marginal utility of travelling 3600 times too large; scores change considerably.",
+  "4713": "The parallel unplanned request inserter was rebuilt around partitioning with conflict resolution, plus a DRT benchmarking framework.",
+  "4397": "SwissRailRaptor applies mode-specific transfer penalties correctly.",
+  "4752": "With access and egress routing, leg and route travel times agree; reference results of several tests changed.",
+  "4731": "Freespeed-teleported modes use the routed path distance; `beelineDistanceFactor` no longer affects them."
+ }
+}

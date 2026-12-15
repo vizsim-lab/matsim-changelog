@@ -1,0 +1,20 @@
+{
+ "period": "Q4 2026",
+ "span": "October \u2013 December 2026",
+ "months": [
+  "2026-10",
+  "2026-11",
+  "2026-12"
+ ],
+ "since": "2026-10-01T00:00:00+02:00",
+ "until": "2027-01-01T00:00:00+01:00",
+ "preliminary": true,
+ "generated_at": "2026-12-15T13:37+01:00",
+ "prs": 105,
+ "contributors": 22,
+ "added": 53498,
+ "deleted": 10122,
+ "breaking": 10,
+ "breaking_flagged": 1,
+ "possible": 3
+}

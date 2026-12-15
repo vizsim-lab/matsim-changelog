@@ -1,0 +1,491 @@
+{
+  "language": "en",
+  "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
+  "tldr": [
+    "**Breaking changes:** none of the 50 PRs is flagged, yet four break existing setups: output files are compressed with zst instead of gzip by default (#4699), configs abort when `storageCapacityFactor` differs from `flowCapacityFactor` (#4680), the DRT parameter `lateDiversionthreshold` is renamed (#4701), and `SimWrapperConfigGroup.Mode` is renamed (#4691).",
+    "**Outputs:** every run now writes `.zst` files, e.g. `output_events.xml.zst`, unless `controller.compressionType` is set back to `gzip` (#4699).",
+    "**DRT:** the parallel unplanned request inserter was rebuilt, with a benchmarking framework (#4713), plus fixes to the unscheduler and the prebooking queue (#4702, #4703).",
+    "**Scoring:** person-specific scoring parameters in the vsp contrib used a marginal utility of travelling 3600 times too large (#4711).",
+    "**Distributed simulation:** a busy thread pool (#4668), serialization with Fory instead of Fury (#4723) and events with inheritance (#4733)."
+  ],
+  "prs": {
+    "4674": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4668": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4676": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4681": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "4679": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4680": {
+      "impact": "high",
+      "breaking": "yes",
+      "affects": [
+        "Config",
+        "API"
+      ]
+    },
+    "4684": {
+      "impact": "low",
+      "breaking": "possible",
+      "affects": [
+        "API"
+      ]
+    },
+    "4690": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Refactoring"
+    },
+    "4689": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4687": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4691": {
+      "impact": "medium",
+      "breaking": "yes",
+      "affects": [
+        "API"
+      ]
+    },
+    "4696": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4697": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4699": {
+      "impact": "high",
+      "breaking": "yes",
+      "affects": [
+        "Output",
+        "Config"
+      ]
+    },
+    "4702": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ],
+      "type_label": "Fix"
+    },
+    "4701": {
+      "impact": "medium",
+      "breaking": "yes",
+      "affects": [
+        "Config",
+        "Results"
+      ],
+      "type_label": "Fix"
+    },
+    "4703": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ],
+      "type_label": "Fix"
+    },
+    "4693": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4692": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4685": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4708": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4711": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4717": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Tests"
+    },
+    "4705": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4707": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Input"
+      ]
+    },
+    "4709": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4720": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4719": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4456": {
+      "impact": "medium",
+      "breaking": "possible",
+      "affects": [
+        "API",
+        "Output"
+      ]
+    },
+    "4723": {
+      "impact": "low",
+      "breaking": "possible",
+      "affects": [
+        "API",
+        "Build"
+      ]
+    },
+    "4726": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "CI"
+    },
+    "4713": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4734": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4728": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4733": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4718": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4747": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ],
+      "type_label": "Feature"
+    },
+    "4748": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ],
+      "type_label": "Feature"
+    },
+    "4732": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4740": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4742": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4744": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4741": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4753": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4743": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4754": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "4758": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4756": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4761": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4760": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    }
+  },
+  "topics": [
+    {
+      "title": "Core: zst compression and a strict scale-factor check",
+      "prs": [
+        4699,
+        4680,
+        4696,
+        4697
+      ],
+      "summary": "Two core changes affect almost every run. Neither is flagged as breaking.",
+      "items": [
+        {
+          "pr": 4699,
+          "text": "Output files are compressed with Zstandard by default (`controller.compressionType = zst`, level 3) instead of gzip, so they end in `.zst` instead of `.gz`, e.g. `output_events.xml.zst`. Scripts and viewers that expect `.gz` files fail until they read zst or the config sets `compressionType` back to `gzip`."
+        },
+        {
+          "pr": 4680,
+          "text": "The global config check aborts the run when `storageCapacityFactor` differs from `flowCapacityFactor` and, if a counts file is set, from the counts scale factor. The latter comparison was wrong, since the counts scale factor is the inverse of the sample size; it was corrected in June (#5016). The tolerance is 0 and could not be changed in the config until May (#4706). Many config setters now return the config group, so calls can be chained."
+        },
+        {
+          "pr": null,
+          "text": "Applications fail when `App(config)` cannot be built instead of silently falling back to `App()` (#4696, #4697)."
+        }
+      ],
+      "action": "Make output readers handle `.zst`, or set `controller.compressionType` to `gzip`. Use the same value for `storageCapacityFactor` and `flowCapacityFactor`."
+    },
+    {
+      "title": "DRT: parameter rename, parallel insertion, fixes",
+      "prs": [
+        4701,
+        4713,
+        4702,
+        4703,
+        4681
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4701,
+          "text": "**Breaking (not flagged):** the constraint parameter `lateDiversionthreshold` is now spelled `lateDiversionThreshold`. Configs with the old spelling, including reused output configs, no longer load. The PR also fixes the max ride time in `DefaultDrtRouteConstraintsCalculator`."
+        },
+        {
+          "pr": 4713,
+          "text": "The parallel unplanned request inserter was refactored around a partitioning strategy with conflict resolution, and a DRT benchmarking framework with scenario and fleet generators was added."
+        },
+        {
+          "pr": null,
+          "text": "Fixes in the unscheduler (#4702) and the prebooking queue (#4703); DRT analysis computes the detour time from the ride time (#4681)."
+        }
+      ],
+      "action": "Rename `lateDiversionthreshold` to `lateDiversionThreshold` in DRT configs."
+    },
+    {
+      "title": "SimWrapper, VTTS and application API",
+      "prs": [
+        4691,
+        4456,
+        4684,
+        4748
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4691,
+          "text": "**Breaking (not flagged):** `SimWrapperConfigGroup.Mode` is now `SimWrapperConfigGroup.DefaultDashboardsMode`. Config files stay the same; code that sets the default dashboards must be adapted."
+        },
+        {
+          "pr": 4456,
+          "text": "The VTTS analysis moved from `playground.vsp.analysis.modules.VTTS` to `org.matsim.application.analysis.population` in the vsp contrib, with a new post-processing runner. `ExperiencedPlansServiceFactory` was removed from core."
+        },
+        {
+          "pr": 4684,
+          "text": "`MATSimApplication` no longer implements picocli's `IDefaultValueProvider`."
+        },
+        {
+          "pr": 4748,
+          "text": "SimWrapper Plotly plots can add traces and filters."
+        }
+      ],
+      "action": "Update code that uses `SimWrapperConfigGroup.Mode` or the old VTTS package."
+    },
+    {
+      "title": "Distributed simulation",
+      "prs": [
+        4723,
+        4668,
+        4733,
+        4705
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4723,
+          "text": "Messages are serialized with Fory instead of Fury, and the serializer classes changed accordingly."
+        },
+        {
+          "pr": null,
+          "text": "A busy thread pool that can pause between iterations (#4668), support for event class inheritance (#4733) and the message exchange at the end of the simulation (#4705)."
+        }
+      ],
+      "action": null
+    },
+    {
+      "title": "Other changes",
+      "prs": [
+        4711,
+        4732,
+        4747,
+        4707
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4711,
+          "text": "vsp: `PersonScoringParametersFromPersonAttributes` passed the marginal utility of travelling per hour where a value per second was expected. Scores of runs that use it change considerably."
+        },
+        {
+          "pr": 4732,
+          "text": "Routing falls back to `non_network_walk` as a last resort."
+        },
+        {
+          "pr": 4747,
+          "text": "Stop-based DRT services write their stop network in transit schedule format."
+        },
+        {
+          "pr": 4707,
+          "text": "`SupersonicOsmNetworkReader` merges links sequentially into the network."
+        }
+      ],
+      "action": null
+    }
+  ],
+  "dependencies_note": null
+}

@@ -1,0 +1,15 @@
+{
+ "period": "April 2026",
+ "since": "2026-04-01T00:00:00+02:00",
+ "until": "2026-05-01T00:00:00+02:00",
+ "preliminary": false,
+ "generated_at": "2026-12-15T13:46+01:00",
+ "prs": 52,
+ "contributors": 12,
+ "added": 36996,
+ "deleted": 7312,
+ "breaking": 0,
+ "breaking_flagged": 0,
+ "possible": 7,
+ "assessed": true
+}

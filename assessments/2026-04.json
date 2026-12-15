@@ -1,0 +1,495 @@
+{
+  "language": "en",
+  "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
+  "tldr": [
+    "**Breaking changes:** none of the PRs is flagged. Code that builds on the EV contrib (#4834, #4879), the sbb-extensions transit engine (#4896), custom `Scenario` implementations (#4830) or the small-scale commercial traffic API (#4890) may need adjustments.",
+    "**Routing:** a customizable, time-dependent contraction-hierarchies router is available as `routingAlgorithmType = CHRouter`; the default remains SpeedyALT (#4859).",
+    "**Config:** a new config is written in the current syntax by default; the old underscore syntax for scoring parameters is only accepted in v1 config files (#4519). The run also writes the initial config to the output directory (#4860).",
+    "**New contrib:** perceived safety (#4215).",
+    "**DRT and EV:** prebooking logic can be set per DRT mode in config.xml (#4852); EV and strategic charging run in the distributed simulation (#4834, #4879).",
+    "**Release:** the development version moved to `2027.0-SNAPSHOT` (#4853)."
+  ],
+  "prs": {
+    "4843": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Refactoring"
+    },
+    "4842": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Docs"
+    },
+    "4846": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Refactoring"
+    },
+    "4847": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4828": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4830": {
+      "impact": "medium",
+      "breaking": "possible",
+      "affects": [
+        "API"
+      ]
+    },
+    "4848": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4845": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4844": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "4215": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Config",
+        "Output"
+      ]
+    },
+    "4853": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4854": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4850": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4858": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4860": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "4852": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Config"
+      ]
+    },
+    "4859": {
+      "impact": "high",
+      "breaking": "no",
+      "affects": [
+        "Config",
+        "Results"
+      ]
+    },
+    "4862": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4519": {
+      "impact": "low",
+      "breaking": "possible",
+      "affects": [
+        "Config"
+      ]
+    },
+    "4121": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4865": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Fix"
+    },
+    "4866": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4863": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4867": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4868": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4872": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4873": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4834": {
+      "impact": "medium",
+      "breaking": "possible",
+      "affects": [
+        "API"
+      ]
+    },
+    "4870": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4874": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4875": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4878": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4877": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Input"
+      ]
+    },
+    "4881": {
+      "impact": "low",
+      "breaking": "possible",
+      "affects": [
+        "API"
+      ]
+    },
+    "4882": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4883": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Fix"
+    },
+    "4879": {
+      "impact": "medium",
+      "breaking": "possible",
+      "affects": [
+        "API"
+      ]
+    },
+    "4887": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4885": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Config"
+      ]
+    },
+    "4888": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Config"
+      ]
+    },
+    "4886": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4884": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4889": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "CI"
+    },
+    "4890": {
+      "impact": "low",
+      "breaking": "possible",
+      "affects": [
+        "API"
+      ]
+    },
+    "4891": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4893": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4895": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Fix"
+    },
+    "4899": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4900": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4897": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4896": {
+      "impact": "medium",
+      "breaking": "possible",
+      "affects": [
+        "API"
+      ]
+    },
+    "4902": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Events"
+      ]
+    }
+  },
+  "topics": [
+    {
+      "title": "Routing: contraction hierarchies",
+      "prs": [
+        4859
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4859,
+          "text": "A customizable contraction-hierarchies router with time-dependent queries (CATCHUp) joins the routing algorithms as `CHRouter`. It is opt-in: SpeedyALT stays the default. DRT can use it for insertion detour paths."
+        }
+      ],
+      "action": null
+    },
+    {
+      "title": "Core: config handling and scenario checks",
+      "prs": [
+        4519,
+        4860,
+        4830
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4519,
+          "text": "`insistingOnDeprecatedConfigVersion` now defaults to false. Configs created in code or read in the current format reject the old underscore syntax for scoring parameters (`activityType_0` etc.); v1 config files keep working."
+        },
+        {
+          "pr": 4860,
+          "text": "The controller writes the config as read at startup to `output_config_initial.xml`, next to the final `output_config.xml`."
+        },
+        {
+          "pr": 4830,
+          "text": "Scenario checks run as a pipeline before and after the run. `ScenarioChecker` became an interface in `org.matsim.core.scenario.checkers`, and the `Scenario` interface has new methods, so custom implementations no longer compile."
+        }
+      ],
+      "action": "If a config still uses `activityType_0`-style scoring parameters, convert it to parameter sets."
+    },
+    {
+      "title": "Distributed simulation: EV and sbb-extensions",
+      "prs": [
+        4834,
+        4879,
+        4896,
+        4866,
+        4873,
+        4854
+      ],
+      "summary": "Large parts of the EV contrib and the SBB transit engine were restructured for DSim.",
+      "items": [
+        {
+          "pr": 4834,
+          "text": "EV charging runs in the distributed simulation. `VehicleChargingHandler` was replaced by `ChargingActivityEngine`, `ChargerReservationManager` by `DistributedChargerReservationManager`, and the electric fleet comes in a distributed and a global variant."
+        },
+        {
+          "pr": 4879,
+          "text": "Strategic charging was made ready for DSim; the distributed reservation engine is now the default."
+        },
+        {
+          "pr": 4896,
+          "text": "The sbb-extensions transit engine was rewritten for DSim; `SBBTransitQSimEngine` is gone, the engine is now `SBBTransitEngine`."
+        },
+        {
+          "pr": null,
+          "text": "DSim also scans the class graph only once at startup (#4866), registers global event handlers correctly (#4854) and uses Fory 0.17 (#4873)."
+        }
+      ],
+      "action": "Code that uses the removed EV or SBB engine classes must switch to their replacements."
+    },
+    {
+      "title": "DRT, FISS and shared mobility",
+      "prs": [
+        4852,
+        4844,
+        4887,
+        4885,
+        4888,
+        4902,
+        4899
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4852,
+          "text": "Prebooking logic can be defined per DRT mode in config.xml (parameter sets `logic:probability` and `logic:attributes`), without programmatic installation."
+        },
+        {
+          "pr": 4844,
+          "text": "DRT sharing metrics are computed per mode."
+        },
+        {
+          "pr": null,
+          "text": "FISS: travel times match the QSim and respect the vehicle's maximum speed (#4887); the `wait` vehicle behavior and vehicles from vehicles data are supported (#4885, #4888); a new `VehicleTeleportationDepartureEvent` is written for teleported vehicles (#4902)."
+        }
+      ],
+      "action": null
+    },
+    {
+      "title": "New contrib: perceived safety",
+      "prs": [
+        4215
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4215,
+          "text": "The perceived-safety contrib extends the scoring so that travel disutility also depends on the perceived safety of the links used, a network link attribute. It is configured through `PerceivedSafetyConfigGroup`."
+        }
+      ],
+      "action": null
+    },
+    {
+      "title": "Freight and commercial traffic",
+      "prs": [
+        4872,
+        4893,
+        4878,
+        4881,
+        4900,
+        4874,
+        4890,
+        4868,
+        4895
+      ],
+      "summary": "A series of PRs on the jsprit integration and the carrier analysis.",
+      "items": [
+        {
+          "pr": 4872,
+          "text": "Fixed vehicle costs weigh more in the jsprit algorithm, which changes tour solutions."
+        },
+        {
+          "pr": null,
+          "text": "jsprit times were fixed (#4893), the jsprit algorithm is created via its builder (#4868), and a time-dependent network is used when configured (#4895)."
+        },
+        {
+          "pr": null,
+          "text": "Carrier analysis gained options (#4878, #4900), and the values of `CarrierAnalysisType` were renamed, e.g. `carriersPlans` to `carriersStats_solvedVRP` (#4881); the carrier dashboard was adjusted (#4874). Vehicle type selection in the small-scale commercial traffic generation was reorganised (#4890)."
+        }
+      ],
+      "action": "Code that selects a carrier analysis type must use the new enum names."
+    }
+  ],
+  "dependencies_note": null
+}

@@ -1,0 +1,40 @@
+{
+ "language": "en",
+ "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
+ "highlights": [
+  "**Results change:** since June, network modes other than car are routed with congested travel times again (#4981). Two May defaults also shift results: the time mutator no longer caps activity end times at 24:00 (#4908), and input trips without the required access and egress legs are rerouted (#4856).",
+  "**Breaking changes:** one confirmed, the parking search parameterization moving from core to the parking contrib (#4913), and twelve possible ones, mostly APIs restructured for the distributed simulation (#4834, #4879, #4896) and renamed DRT outputs (#5009, #5011). None is flagged.",
+  "**Config checks:** the scale-factor check from February got a configurable tolerance (#4706) and stopped aborting runs that use counts with a correct `countsScaleFactor` (#5016). Current-format configs reject the old underscore syntax for scoring parameters (#4519).",
+  "**Routing:** a customizable, time-dependent contraction-hierarchies router arrived as opt-in `CHRouter` (#4859) and was extended in June with bounded search, turn restrictions and lower memory use (#4985, #4986, #5001).",
+  "**Distributed simulation (DSim):** EV charging, strategic charging and the SBB transit engine run in DSim (#4834, #4879, #4896).",
+  "**Repository:** the development version is `2027.0-SNAPSHOT` (#4853), and the code examples are now a module of matsim-libs (#4876).",
+  "**New features:** the perceived-safety contrib (#4215), DRT prebooking logic per mode in config.xml (#4852), and freight VRPs that can be split and solved in parts (#4978, #4982)."
+ ],
+ "breaking": {
+  "4913": "The parking search parameterization moved from core to the parking contrib; in the QSim, `ParkingSearchTimeCalculator` became `ArrivalTimeCalculator`.",
+  "4830": "Scenario checks run as a pipeline: the `Scenario` interface has new methods, and `ScenarioChecker` is an interface in `org.matsim.core.scenario.checkers`.",
+  "4834": "EV contrib restructured for DSim: `VehicleChargingHandler` and `ChargerReservationManager` were replaced, and the fleet comes in a distributed and a global variant.",
+  "4879": "Strategic charging reworked for DSim: the distributed reservation engine is the default, and `StrategicChargingReservationEngine` is no longer a `MobsimEngine`.",
+  "4896": "`SBBTransitQSimEngine` was replaced by the DSim-ready `SBBTransitEngine`.",
+  "4519": "Configs created in code or read in the current format reject the underscore syntax for scoring parameters (`activityType_0` etc.).",
+  "4881": "The values of `CarrierAnalysisType` were renamed, e.g. `carriersPlans` to `carriersStats_solvedVRP`.",
+  "4890": "Commercial traffic generation: `VehicleSelection` became `OdMatrixEntryInformationProvider`.",
+  "5017": "The writer handlers for config, network, population and counts take a `Writer` instead of a `BufferedWriter`.",
+  "5007": "No free-speed fallback travel time for non-analyzed modes: with `filterModes = true`, every routed network mode must be in `analyzedModes`.",
+  "5000": "`SubpopulationDefaultNames` moved to `org.matsim.contrib.common.conventions.vsp`.",
+  "5009": "The columns of the DRT `od.csv` are `from_linkId`/`to_linkId` instead of `from_stop`/`to_stop`.",
+  "5011": "DRT stops are written to `output_drt_stops_<mode>.xml.gz`; the dashboard option `--stops-file` became `--with-stops`."
+ },
+ "notable": {
+  "4981": "With the default `filterModes = false`, all network modes get congested travel times; before, modes not in `analyzedModes` were routed at free speed.",
+  "4859": "New opt-in router `CHRouter`: contraction hierarchies with time-dependent queries, also usable for DRT detour paths.",
+  "4908": "`timeAllocationMutator.latestActivityEndTime` defaults to infinity instead of 24:00.",
+  "4856": "New `routing.accessEgressConsistencyCheck`; by default, input trips without the required access and egress legs are rerouted.",
+  "5016": "The scale-factor check compares the flow capacity factor with the inverse of `countsScaleFactor`, so runs with counts no longer abort wrongly.",
+  "4876": "The MATSim code examples are a module of matsim-libs (`code-examples`) and are built with it.",
+  "4215": "New perceived-safety contrib: the perceived safety of links enters the scoring.",
+  "4852": "DRT prebooking logic can be defined per mode in config.xml.",
+  "4872": "Fixed vehicle costs weigh more in jsprit, which changes carrier tours.",
+  "4094": "Reworked congestion index with an excess-travel-time index and dashboard."
+ }
+}

@@ -1,0 +1,395 @@
+{
+  "language": "en",
+  "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
+  "tldr": [
+    "**Results change:** network modes other than car are routed with congested travel times again; since about 2019 they had been routed with free-speed travel times unless listed in `analyzedModes` (#4981). Expect different results for scenarios with further network modes.",
+    "**Breaking changes:** none flagged. The parking search parameterization moved from core to the parking contrib (#4913); custom writer handlers have to accept a `Writer` instead of a `BufferedWriter` (#5017).",
+    "**Performance:** MATSim files are written with an unsynchronized buffered writer (#5017); the CH router uses less memory for static routing and supports bounded searches (#5001, #4985).",
+    "**Config:** runs with a counts file no longer abort when `countsScaleFactor` is set correctly; the check from February compared it with the flow capacity factor instead of its inverse (#5016).",
+    "**Freight and commercial traffic:** VRPs can be split and solved in parts, and the usable share of a vehicle's range can be limited (#4978, #4982, #4998)."
+  ],
+  "prs": {
+    "4913": {
+      "impact": "medium",
+      "breaking": "yes",
+      "affects": [
+        "API"
+      ]
+    },
+    "4978": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Feature"
+    },
+    "4982": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4983": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4981": {
+      "impact": "high",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4985": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "API"
+      ]
+    },
+    "4988": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Docs"
+    },
+    "4986": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4987": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4990": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4989": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "4995": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4997": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4998": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Config",
+        "Results"
+      ]
+    },
+    "5005": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5007": {
+      "impact": "low",
+      "breaking": "possible",
+      "affects": [
+        "Config"
+      ],
+      "type_label": "Fix"
+    },
+    "5000": {
+      "impact": "low",
+      "breaking": "possible",
+      "affects": [
+        "API"
+      ]
+    },
+    "5008": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5009": {
+      "impact": "low",
+      "breaking": "possible",
+      "affects": [
+        "Output"
+      ]
+    },
+    "5010": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5001": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5011": {
+      "impact": "low",
+      "breaking": "possible",
+      "affects": [
+        "Output",
+        "API"
+      ]
+    },
+    "5012": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5014": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "API"
+      ],
+      "type_label": "Refactoring"
+    },
+    "5018": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5019": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5022": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Fix"
+    },
+    "5024": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "5025": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ],
+      "type_label": "Feature"
+    },
+    "5017": {
+      "impact": "medium",
+      "breaking": "possible",
+      "affects": [
+        "API"
+      ]
+    },
+    "5020": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5015": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5023": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Events"
+      ]
+    },
+    "5016": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Config"
+      ]
+    },
+    "4869": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5031": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5033": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Config"
+      ],
+      "type_label": "Docs"
+    },
+    "5034": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "API"
+      ]
+    },
+    "5037": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5038": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5032": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    }
+  },
+  "topics": [
+    {
+      "title": "Travel times for non-car network modes",
+      "prs": [
+        4981,
+        5007
+      ],
+      "summary": "The most important change of the month for results.",
+      "items": [
+        {
+          "pr": 4981,
+          "text": "With the default `travelTimeCalculator.filterModes = false`, every network mode now gets a congested travel time. Before, network modes not listed in `analyzedModes` were given free-speed travel times, so for example trucks or bicycles on the network were routed without congestion. The regression tests were switched to the new results."
+        },
+        {
+          "pr": 5007,
+          "text": "The fallback that bound free-speed travel times to non-analyzed modes was removed. With `filterModes = true`, every routed network mode must be in `analyzedModes` or have its own travel time binding; otherwise the run warns and may fail later."
+        }
+      ],
+      "action": "Expect changed results for scenarios with network modes other than car, and recalibrate if necessary. With `filterModes = true`, list all network modes in `analyzedModes`."
+    },
+    {
+      "title": "Scale factor check fixed",
+      "prs": [
+        5016
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 5016,
+          "text": "Since February, the global config check compared the flow capacity factor with `countsScaleFactor` itself. The counts scale factor is the inverse of the sample size (10 for a 10% sample), so runs with a counts file and correct settings were aborted. The check now compares with the inverse."
+        }
+      ],
+      "action": "If you had set `countsScaleFactor` equal to the flow capacity factor to get past the check, set it back to the inverse of the sample size."
+    },
+    {
+      "title": "Core API: parking, writers, routers",
+      "prs": [
+        4913,
+        5017,
+        4985,
+        5001,
+        4986,
+        4987
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4913,
+          "text": "The parking search parameterization moved from `org.matsim.core.mobsim.qsim.qnetsimengine.parking` to `org.matsim.contrib.parking.parkingsearchparameterization`. In the QSim, `ParkingSearchTimeCalculator` became `ArrivalTimeCalculator`, with `DefaultArrivalTime` and `ConstantArrivalTime` as implementations."
+        },
+        {
+          "pr": 5017,
+          "text": "MATSim files are written with an unsynchronized `FastBufferedWriter`. The writer handlers for config, network, population and counts take a `Writer` instead of a `BufferedWriter`, so custom handlers need adjusting."
+        },
+        {
+          "pr": null,
+          "text": "Router: `LeastCostPathCalculator` has an optional bounded variant with a maximum cost (#4985). The CH router supports turn restrictions and accumulates network distance (#4986, #4987) and needs less memory for static routing (#5001)."
+        }
+      ],
+      "action": "Code that uses the parking search parameterization needs the parking contrib and the new package."
+    },
+    {
+      "title": "DRT analysis",
+      "prs": [
+        5011,
+        4995,
+        5009,
+        5005
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 5011,
+          "text": "The DRT stops are written per mode to `output_drt_stops_<mode>.xml.gz` (before: `output_drt_Stops.xml.gz`), and the DRT dashboard reads them from there: its option `--stops-file` was replaced by `--with-stops`."
+        },
+        {
+          "pr": 5009,
+          "text": "The columns of the DRT `od.csv` are called `from_linkId` and `to_linkId` instead of `from_stop` and `to_stop`."
+        },
+        {
+          "pr": null,
+          "text": "DRT post-processing handles several stops on the same link (#4995)."
+        }
+      ],
+      "action": "Update scripts that read the DRT stops output file or the `od.csv` columns."
+    },
+    {
+      "title": "Freight and commercial traffic",
+      "prs": [
+        4978,
+        4982,
+        4998,
+        4997,
+        5024,
+        5025,
+        5000
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4998,
+          "text": "New carriers config parameter `distanceConstraintUsableRange` limits the share of the vehicle range that jsprit may plan with (default 100 percent)."
+        },
+        {
+          "pr": null,
+          "text": "VRPs can be split and the commercial traffic model solved in parts (#4978, #4982); plan variants, activity locations and the cutting at boundary links were improved (#4997, #5024, #5025)."
+        },
+        {
+          "pr": 5000,
+          "text": "The default subpopulation names moved to `org.matsim.contrib.common.conventions.vsp.SubpopulationDefaultNames`."
+        }
+      ],
+      "action": null
+    }
+  ],
+  "dependencies_note": "GeoTools moved to version 35 (#5010); projects that use GeoTools classes directly should check its release notes. Fory, which serializes DSim messages, reached version 1.2 (#5015)."
+}

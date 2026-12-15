@@ -1,0 +1,344 @@
+{
+  "language": "en",
+  "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
+  "tldr": [
+    "**Breaking changes:** none. Two changed defaults can alter simulation results: the time allocation mutator no longer caps activity end times at 24:00 (#4908), and input plans whose trips lack access and egress legs are rerouted (#4856).",
+    "**Scale factors:** the tolerance of the February check between flow and storage capacity factor can now be set in the config as `relativeToleranceForSampleSizeFactors` (#4706).",
+    "**Code examples:** the code examples moved into matsim-libs as module `code-examples` (#4876).",
+    "**DSim:** `PersonStuckEvent` is also dispatched for passengers inside vehicles and for agents still under way when the simulation ends (#4918).",
+    "**Analysis:** a reworked congestion index with an excess-travel-time index (#4094) and emission grid maps per pollutant (#4967)."
+  ],
+  "prs": {
+    "4906": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4905": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4910": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4904": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Events"
+      ]
+    },
+    "4912": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4562": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "API"
+      ]
+    },
+    "4909": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "CI"
+    },
+    "4915": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "CI"
+    },
+    "4856": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Config",
+        "Results"
+      ]
+    },
+    "4914": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4916": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Events"
+      ]
+    },
+    "4917": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Events"
+      ],
+      "type_label": "Revert"
+    },
+    "4908": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Config",
+        "Results"
+      ]
+    },
+    "4706": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Config"
+      ]
+    },
+    "4876": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4918": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Events"
+      ]
+    },
+    "4950": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4951": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Docs"
+    },
+    "4952": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4953": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4956": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "4957": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ],
+      "type_label": "Fix"
+    },
+    "4958": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "API"
+      ]
+    },
+    "4960": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Fix"
+    },
+    "4961": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4954": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4964": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4966": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Events"
+      ]
+    },
+    "4967": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ],
+      "type_label": "Feature"
+    },
+    "4965": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4971": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4094": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "4972": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Feature"
+    },
+    "4974": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4975": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Chore"
+    },
+    "4976": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    }
+  },
+  "topics": [
+    {
+      "title": "Core: changed defaults and config",
+      "prs": [
+        4908,
+        4856,
+        4706,
+        4562
+      ],
+      "summary": "Two defaults changed this month that can shift results of existing setups.",
+      "items": [
+        {
+          "pr": 4908,
+          "text": "`timeAllocationMutator.latestActivityEndTime` defaults to infinity instead of 24:00, so mutated activity end times are no longer capped at midnight. The VSP consistency check now warns only if the value lies before the end of the QSim."
+        },
+        {
+          "pr": 4856,
+          "text": "New routing parameter `accessEgressConsistencyCheck` (`disable`, `reroute`, `abortOnInconsistency`). With the default `reroute`, trips of input plans that lack the access and egress legs required by the routing config are rerouted."
+        },
+        {
+          "pr": 4706,
+          "text": "The tolerance for the February check that flow and storage capacity factor are equal can be set in the global config group as `relativeToleranceForSampleSizeFactors`."
+        },
+        {
+          "pr": 4562,
+          "text": "`MATSimApplication.run(…)` and `runWithDefaults(…)` are deprecated in favour of `start(…)` and `startWithDefaults(…)`."
+        }
+      ],
+      "action": "To keep the old behaviour, set `latestActivityEndTime` to 24:00 explicitly and `accessEgressConsistencyCheck` to `disable`."
+    },
+    {
+      "title": "Stuck events and DSim fixes",
+      "prs": [
+        4916,
+        4917,
+        4918,
+        4910,
+        4904,
+        4975
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4918,
+          "text": "In DSim and the SBB transit engine, `PersonStuckEvent` is now also dispatched for passengers inside vehicles and for agents still under way when the simulation ends. A first attempt was merged and reverted the same day (#4916, #4917)."
+        },
+        {
+          "pr": null,
+          "text": "Further DSim fixes: node listeners are cleared before the next iteration (#4910), the SBB transit engine uses the sim-step time for link events (#4904), and startup logs less (#4975)."
+        }
+      ],
+      "action": null
+    },
+    {
+      "title": "Code examples now in matsim-libs",
+      "prs": [
+        4876
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4876,
+          "text": "The MATSim code examples were moved into this repository as module `code-examples` (more than 100,000 added lines) and are now built together with core and contribs."
+        }
+      ],
+      "action": null
+    },
+    {
+      "title": "Analysis and dashboards",
+      "prs": [
+        4094,
+        4967,
+        4956,
+        4976
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4094,
+          "text": "The congestion index calculation was updated and an excess-travel-time index was added, including the SimWrapper dashboard."
+        },
+        {
+          "pr": null,
+          "text": "Emission analysis writes grid maps for each pollutant (#4967); commercial analysis takes the maximum distance per vehicle type from attributes (#4956); long-distance freight cutting at the boundary was adjusted (#4976)."
+        }
+      ],
+      "action": null
+    }
+  ],
+  "dependencies_note": null
+}

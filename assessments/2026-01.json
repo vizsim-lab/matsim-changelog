@@ -1,0 +1,349 @@
+{
+  "language": "en",
+  "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
+  "tldr": [
+    "**Breaking changes:** none of the 37 PRs is flagged, but one breaks existing code: the accessibility config now holds a list of times of day, so `getTimeOfDay()` returns a list and `computeAccessibilities(…)` takes a list of departure times (#3626).",
+    "**Accessibility:** DRT accessibility is computed stop-based, and one run can cover several times of day (#3626).",
+    "**Distributed simulation (DSim):** experienced plans are collected across partitions and scored by a new backpack-based scoring module (#4611).",
+    "**Routing:** turn-restriction routing no longer returns non-optimal routes in some cases (#4621), and SpeedyALT caches its graph and gets configurable threads and landmarks (#4658).",
+    "**DRT:** runs with `ParallelUnplannedRequestInserter` and `RepeatedSelectiveInsertionSearch` are deterministic again (#4616)."
+  ],
+  "prs": {
+    "4606": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4610": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Docs"
+    },
+    "4608": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4613": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4616": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "3626": {
+      "impact": "medium",
+      "breaking": "yes",
+      "affects": [
+        "API",
+        "Config",
+        "Output"
+      ]
+    },
+    "4617": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4618": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4621": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4623": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4627": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Feature"
+    },
+    "4628": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4631": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "API"
+      ]
+    },
+    "4630": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "4629": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4633": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "API"
+      ],
+      "type_label": "Feature"
+    },
+    "4611": {
+      "impact": "medium",
+      "breaking": "possible",
+      "affects": [
+        "API",
+        "Results"
+      ],
+      "area": "core"
+    },
+    "4637": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4638": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4639": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "4644": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4643": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4645": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4640": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4647": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4649": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4650": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Chore"
+    },
+    "4651": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4653": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4655": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "4660": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4658": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Config"
+      ]
+    },
+    "4664": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4665": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4652": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Input"
+      ],
+      "type_label": "Feature"
+    },
+    "4671": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4669": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    }
+  },
+  "topics": [
+    {
+      "title": "Accessibility: DRT accessibility and several times of day",
+      "prs": [
+        3626
+      ],
+      "summary": "A long-running branch for DRT accessibility was merged. It changes the public API of the accessibility contrib without being flagged as breaking.",
+      "items": [
+        {
+          "pr": 3626,
+          "text": "DRT accessibility is computed stop-based, and the parameters of the DRT estimator are based on the travelled distance instead of the direct distance. The config accepts several times of day (`setTimeOfDay(List<Double>)`), and its setters return the config group."
+        },
+        {
+          "pr": null,
+          "text": "**Breaking (not flagged):** `AccessibilityConfigGroup.getTimeOfDay()` now returns a list, and `computeAccessibilities(…)` takes a list of departure times instead of a single one."
+        }
+      ],
+      "action": "Adapt code that reads `getTimeOfDay()` or calls `computeAccessibilities(…)` directly."
+    },
+    {
+      "title": "Distributed simulation: experienced plans and scoring",
+      "prs": [
+        4611
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4611,
+          "text": "Experienced plans are collected across partitions, and `BackpackScoringModule` scores them; the order of message processing and simulation steps in `SingleExecutor` was fixed on the way. Freight's `CarrierAgentTracker` was reworked for this (e.g. `getCarriers()` removed), so code that uses it directly may need changes."
+        }
+      ],
+      "action": null
+    },
+    {
+      "title": "Routing and core",
+      "prs": [
+        4621,
+        4658,
+        4631,
+        4633
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4621,
+          "text": "Turn restrictions: routing returned a non-optimal route in some cases, and `TurnRestrictionsNetworkCleaner` lost node attributes. Routes in networks with turn restrictions can change."
+        },
+        {
+          "pr": 4658,
+          "text": "SpeedyALT caches its routing graph, also for other router factories, and the number of threads and landmarks becomes configurable in the routing config."
+        },
+        {
+          "pr": null,
+          "text": "Clean-up helpers: `ScenarioUtils.cleanScenario(…)` (#4633), `cleanNetwork(Scenario)` and helpers for population and facilities, plus a config writer verbosity without activity parameters (#4631)."
+        }
+      ],
+      "action": null
+    },
+    {
+      "title": "DRT",
+      "prs": [
+        4616,
+        4665,
+        4651
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4616,
+          "text": "Results are deterministic again when `ParallelUnplannedRequestInserter` and `RepeatedSelectiveInsertionSearch` are used."
+        },
+        {
+          "pr": 4665,
+          "text": "Prebooking: planned vehicle schedules can be unscheduled again, with a validity check."
+        },
+        {
+          "pr": 4651,
+          "text": "drt-extensions: the reservation manager supports buffer times."
+        }
+      ],
+      "action": null
+    }
+  ],
+  "dependencies_note": "scala-library jumped from 2.13 to 3.8 (#4623); it is only used by drt-extensions."
+}

@@ -1,0 +1,419 @@
+{
+  "language": "en",
+  "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
+  "tldr": [
+    "**Breaking changes:** one flagged: the OSM bicycle reader stores the `bicycle=*` access value under the link attribute `bicycle` instead of `bike` (#5066). Unflagged: `LeastCostPathCalculator` has a new method `setNoPathBehavior(…)`, which custom implementations must provide (#4894).",
+    "**Scoring:** typical durations can be set per activity via the `typicalDuration` activity attribute; the default is unchanged (#5089).",
+    "**Config:** `scenario.simulationPeriodInDays` works as a config parameter; before, it caused an error in input configs (#5068).",
+    "**Performance:** faster PT skim matrices with SwissRailRaptor (#4992) and a faster `MultimodalNetworkCleaner` on large networks (#5050).",
+    "**Fixes:** `PersonPrepareForSim` rerouted plans more often than necessary (#5080); Hermes handles end times beyond 32 hours (#5092)."
+  ],
+  "prs": {
+    "5040": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5042": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5036": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4996": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ],
+      "type_label": "Fix"
+    },
+    "4999": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Input"
+      ]
+    },
+    "5048": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5043": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5049": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4970": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Events"
+      ]
+    },
+    "5047": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5052": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5051": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5054": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5055": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5050": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5056": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Chore"
+    },
+    "5053": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5021": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5057": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Feature"
+    },
+    "5058": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4698": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "4500": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Feature"
+    },
+    "5030": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4894": {
+      "impact": "medium",
+      "breaking": "yes",
+      "affects": [
+        "API"
+      ]
+    },
+    "5059": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5061": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Docs"
+    },
+    "5062": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Fix"
+    },
+    "5064": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Feature"
+    },
+    "5065": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Fix"
+    },
+    "5066": {
+      "impact": "medium",
+      "breaking": "yes",
+      "affects": [
+        "Input",
+        "Output"
+      ]
+    },
+    "5063": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5068": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Config"
+      ]
+    },
+    "5069": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5071": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5073": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5072": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5045": {
+      "impact": "low",
+      "breaking": "possible",
+      "affects": [
+        "API"
+      ],
+      "type_label": "Maintenance"
+    },
+    "4992": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5076": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5077": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5080": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "5079": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Docs"
+    },
+    "5078": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5087": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5088": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5089": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "API"
+      ]
+    },
+    "5090": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "5092": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "5091": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5093": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Tests"
+    },
+    "5085": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5086": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Feature"
+    }
+  },
+  "topics": [
+    {
+      "title": "Network: OSM bicycle attributes",
+      "prs": [
+        5066,
+        4999,
+        4996
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 5066,
+          "text": "The OSM bicycle reader writes the value of the OSM tag `bicycle=*` (yes, no, designated, …) to the link attribute `bicycle`. Before, it used `bike`, the name of the transport mode. Nothing in matsim-libs reads the attribute; the `bike` mode itself is unaffected."
+        },
+        {
+          "pr": 4999,
+          "text": "Cycleway tags with side information (`cycleway:left`, `cycleway:right`, …) are parsed."
+        },
+        {
+          "pr": 4996,
+          "text": "The bicycle contrib gives links of type `cycleway` an infrastructure factor of 1.0."
+        }
+      ],
+      "action": "Scripts that read the OSM bicycle access value from the `bike` link attribute must read `bicycle`; networks created earlier keep the old key."
+    },
+    {
+      "title": "Core API: routing and scoring",
+      "prs": [
+        4894,
+        5089,
+        5080,
+        5071
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4894,
+          "text": "The behaviour when no path is found can be set per router (`warning`, `exception` or `none`). `LeastCostPathCalculator` got the method `setNoPathBehavior(…)` without a default, so custom implementations no longer compile until they add it."
+        },
+        {
+          "pr": 5089,
+          "text": "A `TypicalDurationCalculator` strategy lets the Charypar-Nagel activity scoring use a typical duration per activity, read from the activity attribute `typicalDuration`. It is enabled by binding; there is no config switch."
+        },
+        {
+          "pr": 5080,
+          "text": "`PersonPrepareForSim` no longer triggers unnecessary reroutes."
+        },
+        {
+          "pr": 5071,
+          "text": "Missing scoring parameters for a mode produce a clear error message."
+        }
+      ],
+      "action": "Implement `setNoPathBehavior(…)` in custom least-cost path calculators."
+    },
+    {
+      "title": "Commercial traffic and freight",
+      "prs": [
+        5045,
+        5048,
+        5073,
+        5090
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 5045,
+          "text": "Maintenance of the commercial demand generation: static state became instance fields, and several classes were renamed, for example `TrafficVolumeGeneration` to `TrafficVolumesGenerator`."
+        },
+        {
+          "pr": 5048,
+          "text": "The vsp contrib has vehicle-type based scoring for commercial agents."
+        },
+        {
+          "pr": null,
+          "text": "Commercial analysis filters by plan start location and shows the analysed area in the dashboard (#5073); the out-of-the-box jsprit configuration was updated (#5090)."
+        }
+      ],
+      "action": null
+    }
+  ],
+  "dependencies_note": null
+}

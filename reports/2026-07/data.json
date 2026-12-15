@@ -1,0 +1,5364 @@
+{
+ "repo": "https://github.com/matsim-org/matsim-libs",
+ "ref": "origin/main",
+ "head": "dc8fc2231ea9d740d85ba7b39c0bef8e4c98984c",
+ "head_date": "2026-12-15T12:49+01:00",
+ "last_commit": "7ccfa67ac36e8cb56581f782dbc0d2c4389076d7",
+ "since": "2026-07-01T00:00:00+02:00",
+ "until": "2026-08-01T00:00:00+02:00",
+ "preliminary": false,
+ "generated_at": "2026-12-15T13:46+01:00",
+ "pom_version": "2027.0-SNAPSHOT",
+ "prs": [
+  {
+   "number": 5040,
+   "maven_version": "2027.0-PR5040",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5040",
+   "sha": "4773b67ed7418474b91cc65385dbee15fd2ceccb",
+   "merged_at": "2026-07-01T05:58:58+02:00",
+   "is_bot": true,
+   "title": "build(deps): bump the bag-of-cats group with 2 updates",
+   "description": "bump the bag-of-cats group with 2 updates",
+   "type": "build",
+   "scopes": [
+    "deps"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "analysis",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "application",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "aws",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    }
+   ],
+   "added": 3,
+   "deleted": 3,
+   "files_changed": 3,
+   "by_kind": {
+    "build": {
+     "added": 3,
+     "deleted": 3
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/analysis/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "analysis",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/application/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "application",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/aws/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "aws",
+     "area_kind": "contrib",
+     "kind": "build"
+    }
+   ],
+   "signals": {},
+   "dependencies": [
+    {
+     "name": "org.apache.httpcomponents.client5:httpclient5",
+     "from": "5.6.1",
+     "to": "5.6.2",
+     "major": false
+    },
+    {
+     "name": "software.amazon.awssdk:bom",
+     "from": "2.46.17",
+     "to": "2.46.18",
+     "major": false
+    }
+   ],
+   "author": "dependabot[bot]"
+  },
+  {
+   "number": 5042,
+   "maven_version": "2027.0-PR5042",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5042",
+   "sha": "b4cd7b39a7d57870d92b905115ead6f4c1a9e073",
+   "merged_at": "2026-07-03T09:57:46+02:00",
+   "is_bot": true,
+   "title": "build(deps): bump the bag-of-cats group across 1 directory with 5 updates",
+   "description": "bump the bag-of-cats group across 1 directory with 5 updates",
+   "type": "build",
+   "scopes": [
+    "deps"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "aws",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "distributed-simulation",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "build",
+     "kind": "infra",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    }
+   ],
+   "added": 3,
+   "deleted": 3,
+   "files_changed": 3,
+   "by_kind": {
+    "build": {
+     "added": 3,
+     "deleted": 3
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/aws/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "aws",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/distributed-simulation/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "distributed-simulation",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "build",
+     "area_kind": "infra",
+     "kind": "build"
+    }
+   ],
+   "signals": {},
+   "dependencies": [
+    {
+     "name": "org.apache.logging.log4j:log4j-api",
+     "from": "2.26.0",
+     "to": "2.26.1",
+     "major": false
+    },
+    {
+     "name": "org.apache.logging.log4j:log4j-core",
+     "from": "2.26.0",
+     "to": "2.26.1",
+     "major": false
+    },
+    {
+     "name": "org.apache.logging.log4j:log4j-slf4j2-impl",
+     "from": "2.26.0",
+     "to": "2.26.1",
+     "major": false
+    },
+    {
+     "name": "software.amazon.awssdk:bom",
+     "from": "2.46.18",
+     "to": "2.46.20",
+     "major": false
+    },
+    {
+     "name": "io.aeron:aeron-all",
+     "from": "1.51.0",
+     "to": "1.51.1",
+     "major": false
+    }
+   ],
+   "author": "dependabot[bot]"
+  },
+  {
+   "number": 5036,
+   "maven_version": "2027.0-PR5036",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5036",
+   "sha": "272b43c171e8777c7b2f608d2322c054669e19ca",
+   "merged_at": "2026-07-03T09:57:56+02:00",
+   "is_bot": true,
+   "title": "build(deps): bump fory.version from 1.2.0 to 1.3.0",
+   "description": "bump fory.version from 1.2.0 to 1.3.0",
+   "type": "build",
+   "scopes": [
+    "deps"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "build",
+     "kind": "infra",
+     "added": 3,
+     "deleted": 2,
+     "files": 1
+    },
+    {
+     "area": "distributed-simulation",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    }
+   ],
+   "added": 4,
+   "deleted": 3,
+   "files_changed": 2,
+   "by_kind": {
+    "docs": {
+     "added": 1,
+     "deleted": 1
+    },
+    "build": {
+     "added": 3,
+     "deleted": 2
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/distributed-simulation/README.md",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "distributed-simulation",
+     "area_kind": "contrib",
+     "kind": "docs"
+    },
+    {
+     "path": "pom.xml",
+     "old_path": null,
+     "added": 3,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "build",
+     "area_kind": "infra",
+     "kind": "build"
+    }
+   ],
+   "signals": {},
+   "dependencies": [
+    {
+     "name": "org.apache.fory:fory-core",
+     "from": "1.2.0",
+     "to": "1.3.0",
+     "major": false
+    },
+    {
+     "name": "org.apache.fory:fory-format",
+     "from": "1.2.0",
+     "to": "1.3.0",
+     "major": false
+    }
+   ],
+   "author": "dependabot[bot]"
+  },
+  {
+   "number": 4996,
+   "maven_version": "2027.0-PR4996",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/4996",
+   "sha": "fc5116814b2546f1610aee459effe6bd1b0c8eca",
+   "merged_at": "2026-07-06T14:21:52+02:00",
+   "is_bot": false,
+   "title": "Update BicycleParamsDefaultImpl.java -- infrastructure factor for highway cycleway",
+   "description": "Update BicycleParamsDefaultImpl.java -- infrastructure factor for highway cycleway",
+   "type": null,
+   "scopes": [],
+   "conventional": false,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "bicycle",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 0,
+     "files": 1
+    }
+   ],
+   "added": 1,
+   "deleted": 0,
+   "files_changed": 1,
+   "by_kind": {
+    "main": {
+     "added": 1,
+     "deleted": 0
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/bicycle/src/main/java/org/matsim/contrib/bicycle/BicycleParamsDefaultImpl.java",
+     "old_path": null,
+     "added": 1,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "bicycle",
+     "area_kind": "contrib",
+     "kind": "main"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "anezkap"
+  },
+  {
+   "number": 4999,
+   "maven_version": "2027.0-PR4999",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/4999",
+   "sha": "bd1cb05e5781b2d562628bf2bea3f31cc9e1ed72",
+   "merged_at": "2026-07-07T10:00:15+02:00",
+   "is_bot": false,
+   "title": "feat: parsing cycleway tags with side attributes in OsmBicycleReader",
+   "description": "parsing cycleway tags with side attributes in OsmBicycleReader",
+   "type": "feat",
+   "scopes": [],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "osm",
+     "kind": "contrib",
+     "added": 23,
+     "deleted": 3,
+     "files": 2
+    }
+   ],
+   "added": 23,
+   "deleted": 3,
+   "files_changed": 2,
+   "by_kind": {
+    "main": {
+     "added": 23,
+     "deleted": 3
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/osm/src/main/java/org/matsim/contrib/osm/networkReader/OsmBicycleReader.java",
+     "old_path": null,
+     "added": 20,
+     "deleted": 3,
+     "binary": false,
+     "status": "M",
+     "area": "osm",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/osm/src/main/java/org/matsim/contrib/osm/networkReader/OsmTags.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "osm",
+     "area_kind": "contrib",
+     "kind": "main"
+    }
+   ],
+   "signals": {
+    "io": true
+   },
+   "dependencies": [],
+   "author": "anezkap"
+  },
+  {
+   "number": 5048,
+   "maven_version": "2027.0-PR5048",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5048",
+   "sha": "12064f8f31c2c8e586c01726eba762d35f624958",
+   "merged_at": "2026-07-07T15:24:39+02:00",
+   "is_bot": false,
+   "title": "feat(scoringVSP): Introduce vehicle type based scoring for Commercial Agents",
+   "description": "Introduce vehicle type based scoring for Commercial Agents",
+   "type": "feat",
+   "scopes": [
+    "scoringVSP"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "vsp",
+     "kind": "contrib",
+     "added": 754,
+     "deleted": 0,
+     "files": 6
+    }
+   ],
+   "added": 754,
+   "deleted": 0,
+   "files_changed": 6,
+   "by_kind": {
+    "main": {
+     "added": 528,
+     "deleted": 0
+    },
+    "test": {
+     "added": 226,
+     "deleted": 0
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/vsp/src/main/java/org/matsim/core/scoring/functions/ActivityScoringForCommercialActivities.java",
+     "old_path": null,
+     "added": 219,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/vsp/src/main/java/org/matsim/core/scoring/functions/SubpopulationDelegatingScoringFunctionFactory.java",
+     "old_path": null,
+     "added": 51,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/vsp/src/main/java/org/matsim/core/scoring/functions/VehicleTypeBasedLegScoring.java",
+     "old_path": null,
+     "added": 181,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/vsp/src/main/java/org/matsim/core/scoring/functions/VehicleTypeBasedScoringFunctionFactory.java",
+     "old_path": null,
+     "added": 39,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/vsp/src/main/java/org/matsim/core/scoring/functions/VehicleTypeBasedScoringUtils.java",
+     "old_path": null,
+     "added": 38,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/vsp/src/test/java/org/matsim/core/scoring/functions/VehicleTypeBasedLegScoringTest.java",
+     "old_path": null,
+     "added": 226,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "test"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "rewertvsp"
+  },
+  {
+   "number": 5043,
+   "maven_version": "2027.0-PR5043",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5043",
+   "sha": "ce580494c06d5b88716d78fc89791475f297d365",
+   "merged_at": "2026-07-08T10:05:04+02:00",
+   "is_bot": false,
+   "title": "feat: add transfer wait time skim",
+   "description": "add transfer wait time skim",
+   "type": "feat",
+   "scopes": [],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "sbb-extensions",
+     "kind": "contrib",
+     "added": 27,
+     "deleted": 3,
+     "files": 2
+    }
+   ],
+   "added": 27,
+   "deleted": 3,
+   "files_changed": 2,
+   "by_kind": {
+    "main": {
+     "added": 27,
+     "deleted": 3
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/sbb-extensions/src/main/java/ch/sbb/matsim/analysis/skims/CalculateSkimMatrices.java",
+     "old_path": null,
+     "added": 2,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "sbb-extensions",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/sbb-extensions/src/main/java/ch/sbb/matsim/analysis/skims/PTSkimMatrices.java",
+     "old_path": null,
+     "added": 25,
+     "deleted": 3,
+     "binary": false,
+     "status": "M",
+     "area": "sbb-extensions",
+     "area_kind": "contrib",
+     "kind": "main"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "davibicudo"
+  },
+  {
+   "number": 5049,
+   "maven_version": "2027.0-PR5049",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5049",
+   "sha": "90f9e99f9e5e85d1f2cc92bef763e66bc736c8ed",
+   "merged_at": "2026-07-09T00:36:29+02:00",
+   "is_bot": true,
+   "title": "build(deps): bump the bag-of-cats group across 1 directory with 7 updates",
+   "description": "bump the bag-of-cats group across 1 directory with 7 updates",
+   "type": "build",
+   "scopes": [
+    "deps"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "core",
+     "kind": "core",
+     "added": 3,
+     "deleted": 3,
+     "files": 1
+    },
+    {
+     "area": "build",
+     "kind": "infra",
+     "added": 2,
+     "deleted": 2,
+     "files": 1
+    },
+    {
+     "area": "aws",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "distributed-simulation",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    }
+   ],
+   "added": 7,
+   "deleted": 7,
+   "files_changed": 4,
+   "by_kind": {
+    "build": {
+     "added": 7,
+     "deleted": 7
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/aws/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "aws",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/distributed-simulation/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "distributed-simulation",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "matsim/pom.xml",
+     "old_path": null,
+     "added": 3,
+     "deleted": 3,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "build"
+    },
+    {
+     "path": "pom.xml",
+     "old_path": null,
+     "added": 2,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "build",
+     "area_kind": "infra",
+     "kind": "build"
+    }
+   ],
+   "signals": {},
+   "dependencies": [
+    {
+     "name": "com.fasterxml.jackson:jackson-bom",
+     "from": "2.22.0",
+     "to": "2.22.1",
+     "major": false
+    },
+    {
+     "name": "net.bytebuddy:byte-buddy",
+     "from": "1.18.10",
+     "to": "1.18.11",
+     "major": false
+    },
+    {
+     "name": "org.hibernate.validator:hibernate-validator",
+     "from": "9.1.1.Final",
+     "to": "9.1.2.Final",
+     "major": false
+    },
+    {
+     "name": "org.hibernate.validator:hibernate-validator-annotation-processor",
+     "from": "9.1.1.Final",
+     "to": "9.1.2.Final",
+     "major": false
+    },
+    {
+     "name": "org.agrona:agrona",
+     "from": "2.4.1",
+     "to": "2.5.0",
+     "major": false
+    },
+    {
+     "name": "software.amazon.awssdk:bom",
+     "from": "2.46.20",
+     "to": "2.47.1",
+     "major": false
+    },
+    {
+     "name": "io.aeron:aeron-all",
+     "from": "1.51.1",
+     "to": "1.52.0",
+     "major": false
+    }
+   ],
+   "author": "dependabot[bot]"
+  },
+  {
+   "number": 4970,
+   "maven_version": "2027.0-PR4970",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/4970",
+   "sha": "a18e0fd8afc63fd3e896f50426de943079149e8a",
+   "merged_at": "2026-07-09T16:26:53+02:00",
+   "is_bot": false,
+   "title": "refactor(VehicleTeleportationDepartureEvent): remove HasPersonId implementation and update attributes",
+   "description": "remove HasPersonId implementation and update attributes",
+   "type": "refactor",
+   "scopes": [
+    "VehicleTeleportationDepartureEvent"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "core",
+     "kind": "core",
+     "added": 2,
+     "deleted": 2,
+     "files": 1
+    }
+   ],
+   "added": 2,
+   "deleted": 2,
+   "files_changed": 1,
+   "by_kind": {
+    "main": {
+     "added": 2,
+     "deleted": 2
+    }
+   },
+   "files": [
+    {
+     "path": "matsim/src/main/java/org/matsim/core/api/experimental/events/VehicleTeleportationDepartureEvent.java",
+     "old_path": null,
+     "added": 2,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    }
+   ],
+   "signals": {
+    "events": [
+     "VehicleTeleportationDepartureEvent"
+    ],
+    "public_signatures_changed": 1,
+    "public_signatures_examples": [
+     "public final class VehicleTeleportationDepartureEvent extends Event implements HasPersonId, HasVehicleId, HasLinkId {"
+    ]
+   },
+   "dependencies": [],
+   "author": "marecabo"
+  },
+  {
+   "number": 5047,
+   "maven_version": "2027.0-PR5047",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5047",
+   "sha": "0c79e2dc8ef9176ce31d7700432c49c7132c5855",
+   "merged_at": "2026-07-10T09:45:59+02:00",
+   "is_bot": false,
+   "title": "fix: update avg_speed calculation from km/h to m/s for clarity",
+   "description": "update avg_speed calculation from km/h to m/s for clarity",
+   "type": "fix",
+   "scopes": [],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "application",
+     "kind": "contrib",
+     "added": 2,
+     "deleted": 2,
+     "files": 1
+    }
+   ],
+   "added": 2,
+   "deleted": 2,
+   "files_changed": 1,
+   "by_kind": {
+    "main": {
+     "added": 2,
+     "deleted": 2
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/application/src/main/java/org/matsim/application/analysis/traffic/TrafficAnalysis.java",
+     "old_path": null,
+     "added": 2,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "application",
+     "area_kind": "contrib",
+     "kind": "main"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "paulheinr"
+  },
+  {
+   "number": 5052,
+   "maven_version": "2027.0-PR5052",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5052",
+   "sha": "331130a19c5cf75080860847b94b26d2c4b293ca",
+   "merged_at": "2026-07-10T14:07:28+02:00",
+   "is_bot": false,
+   "title": "fix: small bug fixes and enhancements in PersonPrepareForSim and Network Routing Module",
+   "description": "small bug fixes and enhancements in PersonPrepareForSim and Network Routing Module",
+   "type": "fix",
+   "scopes": [],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "core",
+     "kind": "core",
+     "added": 92,
+     "deleted": 1,
+     "files": 16
+    },
+    {
+     "area": "code-examples",
+     "kind": "other",
+     "added": 31,
+     "deleted": 9,
+     "files": 8
+    },
+    {
+     "area": "roadpricing",
+     "kind": "contrib",
+     "added": 21,
+     "deleted": 13,
+     "files": 4
+    },
+    {
+     "area": "vsp",
+     "kind": "contrib",
+     "added": 8,
+     "deleted": 1,
+     "files": 3
+    },
+    {
+     "area": "freight",
+     "kind": "contrib",
+     "added": 6,
+     "deleted": 1,
+     "files": 2
+    },
+    {
+     "area": "small-scale-traffic-generation",
+     "kind": "contrib",
+     "added": 3,
+     "deleted": 4,
+     "files": 1
+    },
+    {
+     "area": "accidents",
+     "kind": "contrib",
+     "added": 6,
+     "deleted": 0,
+     "files": 2
+    },
+    {
+     "area": "common",
+     "kind": "contrib",
+     "added": 6,
+     "deleted": 0,
+     "files": 2
+    },
+    {
+     "area": "decongestion",
+     "kind": "contrib",
+     "added": 5,
+     "deleted": 0,
+     "files": 1
+    },
+    {
+     "area": "pseudosimulation",
+     "kind": "contrib",
+     "added": 4,
+     "deleted": 0,
+     "files": 1
+    },
+    {
+     "area": "cadytsIntegration",
+     "kind": "contrib",
+     "added": 3,
+     "deleted": 0,
+     "files": 1
+    },
+    {
+     "area": "parking",
+     "kind": "contrib",
+     "added": 3,
+     "deleted": 0,
+     "files": 1
+    },
+    {
+     "area": "simwrapper",
+     "kind": "contrib",
+     "added": 3,
+     "deleted": 0,
+     "files": 1
+    },
+    {
+     "area": "drt-extensions",
+     "kind": "contrib",
+     "added": 2,
+     "deleted": 0,
+     "files": 1
+    },
+    {
+     "area": "signals",
+     "kind": "contrib",
+     "added": 2,
+     "deleted": 0,
+     "files": 1
+    }
+   ],
+   "added": 195,
+   "deleted": 29,
+   "files_changed": 45,
+   "by_kind": {
+    "main": {
+     "added": 15,
+     "deleted": 6
+    },
+    "test": {
+     "added": 169,
+     "deleted": 12
+    },
+    "testdata": {
+     "added": 11,
+     "deleted": 11
+    }
+   },
+   "files": [
+    {
+     "path": "code-examples/src/main/java/org/matsim/codeexamples/extensions/roadpricing/RunRoadpricingExample.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "code-examples",
+     "area_kind": "other",
+     "kind": "main"
+    },
+    {
+     "path": "code-examples/src/test/java/org/matsim/codeexamples/RunAbcSimpleExampleTest.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "code-examples",
+     "area_kind": "other",
+     "kind": "test"
+    },
+    {
+     "path": "code-examples/src/test/java/org/matsim/codeexamples/extensions/discrete_mode_choice/RunDiscreteModeChoiceExampleTest.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "code-examples",
+     "area_kind": "other",
+     "kind": "test"
+    },
+    {
+     "path": "code-examples/src/test/java/org/matsim/codeexamples/scoring/aaAddToScoring/RunAddToScoringExampleTest.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "code-examples",
+     "area_kind": "other",
+     "kind": "test"
+    },
+    {
+     "path": "code-examples/src/test/java/org/matsim/codeexamples/scoring/aaIncomeDependentScoring/RunIncomeDependentScoringExampleTest.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "code-examples",
+     "area_kind": "other",
+     "kind": "test"
+    },
+    {
+     "path": "code-examples/src/test/java/org/matsim/codeexamples/scoring/customscoring/RunCustomScoringExampleTest.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "code-examples",
+     "area_kind": "other",
+     "kind": "test"
+    },
+    {
+     "path": "code-examples/src/test/java/org/matsim/codeexamples/scoring/individualizedScoringParameters/RunIndividualizedScoringExampleTest.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "code-examples",
+     "area_kind": "other",
+     "kind": "test"
+    },
+    {
+     "path": "code-examples/src/test/java/org/matsim/codeexamples/scoring/ownMoneyScoring/RunOwnMoneyScoringExampleTest.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "code-examples",
+     "area_kind": "other",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/accidents/src/test/java/org/matsim/contrib/accidents/RunEquilTest.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "accidents",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/accidents/src/test/java/org/matsim/contrib/accidents/RunTest.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "accidents",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/cadytsIntegration/src/test/java/org/matsim/contrib/cadyts/car/CadytsCarIT.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "cadytsIntegration",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/common/src/test/java/org/matsim/integration/always/BetaTravelTest66IT.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "common",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/common/src/test/java/org/matsim/integration/always/BetaTravelTest6IT.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "common",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/decongestion/src/test/java/org/matsim/contrib/decongestion/DecongestionPricingTestIT.java",
+     "old_path": null,
+     "added": 5,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "decongestion",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/drt-extensions/src/test/java/org/matsim/contrib/drt/extension/fiss/RunFissDrtScenarioIT.java",
+     "old_path": null,
+     "added": 2,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "drt-extensions",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/freight/src/main/java/org/matsim/freight/carriers/usecases/chessboard/RunChessboard.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "freight",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/freight/src/test/java/org/matsim/freight/carriers/usecases/chessboard/RunChessboardIT.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "freight",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/parking/src/test/java/org/matsim/contrib/parking/parkingsearchparameterization/ParkingTest.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "parking",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/pseudosimulation/src/test/java/org/matsim/contrib/pseudosimulation/RunPSimTest.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "pseudosimulation",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/roadpricing/src/test/java/org/matsim/contrib/roadpricing/RoadPricingControlerIT.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "roadpricing",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/roadpricing/src/test/java/org/matsim/contrib/roadpricing/run/RoadPricingByConfigfileTest.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "roadpricing",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/roadpricing/src/test/java/org/matsim/contrib/roadpricing/run/RunRoadPricingExampleIT.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "roadpricing",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/roadpricing/test/input/org/matsim/contrib/roadpricing/CalcPaidTollTest/roadpricing1.xml",
+     "old_path": null,
+     "added": 11,
+     "deleted": 11,
+     "binary": false,
+     "status": "M",
+     "area": "roadpricing",
+     "area_kind": "contrib",
+     "kind": "testdata"
+    },
+    {
+     "path": "contribs/signals/src/main/java/org/matsim/codeexamples/fixedTimeSignals/RunSignalSystemsExampleWithHoles.java",
+     "old_path": null,
+     "added": 2,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "signals",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/simwrapper/src/main/java/org/matsim/simwrapper/SimWrapperConfigGroup.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "simwrapper",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/GenerateSmallScaleCommercialTrafficDemand.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 4,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/vsp/src/test/java/org/matsim/core/scoring/functions/PersonScoringParametersFromPersonAttributesIT.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/vsp/src/test/java/playground/vsp/congestion/MultipleSpillbackCausingLinksTest.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/vsp/src/test/java/playground/vsp/ev/CreateUrbanEVTestScenario.java",
+     "old_path": null,
+     "added": 2,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/population/algorithms/PersonPrepareForSim.java",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/core/controler/ControlerIT.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/core/controler/MobsimListenerTest.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/core/mobsim/hermes/TravelTimeTest.java",
+     "old_path": null,
+     "added": 7,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/core/mobsim/qsim/TravelTimeTest.java",
+     "old_path": null,
+     "added": 7,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/core/mobsim/qsim/qnetsimengine/QSimComponentsTest.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/core/replanning/planInheritance/PlanInheritanceTest.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/core/router/NetworkRoutingInclAccessEgressModuleTest.java",
+     "old_path": null,
+     "added": 41,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/core/router/old/PlanRouterTest.java",
+     "old_path": null,
+     "added": 2,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/examples/EquilTest.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/examples/ModeRestrictionTest.java",
+     "old_path": null,
+     "added": 2,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/examples/OnePercentBerlin10sIT.java",
+     "old_path": null,
+     "added": 5,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/integration/EquilTwoAgentsTest.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/integration/replanning/ReRoutingIT.java",
+     "old_path": null,
+     "added": 2,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/modules/ScoreStatsModuleTest.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/withinday/trafficmonitoring/WithinDayTravelTimeTest.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    }
+   ],
+   "signals": {
+    "config_groups": [
+     "SimWrapperConfigGroup"
+    ]
+   },
+   "dependencies": [],
+   "author": "paulheinr"
+  },
+  {
+   "number": 5051,
+   "maven_version": "2027.0-PR5051",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5051",
+   "sha": "3e90fe414bb85f7b2f8274a26a5e55b432454bf7",
+   "merged_at": "2026-07-10T15:56:12+02:00",
+   "is_bot": true,
+   "title": "build(deps): bump the bag-of-cats group with 2 updates",
+   "description": "bump the bag-of-cats group with 2 updates",
+   "type": "build",
+   "scopes": [
+    "deps"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "aws",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "distributed-simulation",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    }
+   ],
+   "added": 2,
+   "deleted": 2,
+   "files_changed": 2,
+   "by_kind": {
+    "build": {
+     "added": 2,
+     "deleted": 2
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/aws/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "aws",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/distributed-simulation/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "distributed-simulation",
+     "area_kind": "contrib",
+     "kind": "build"
+    }
+   ],
+   "signals": {},
+   "dependencies": [
+    {
+     "name": "software.amazon.awssdk:bom",
+     "from": "2.47.1",
+     "to": "2.47.3",
+     "major": false
+    },
+    {
+     "name": "io.aeron:aeron-all",
+     "from": "1.52.0",
+     "to": "1.52.1",
+     "major": false
+    }
+   ],
+   "author": "dependabot[bot]"
+  },
+  {
+   "number": 5054,
+   "maven_version": "2027.0-PR5054",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5054",
+   "sha": "da5d6d2be5f32c5fbe2fa2b19f00b612be1a114f",
+   "merged_at": "2026-07-11T20:11:23+02:00",
+   "is_bot": false,
+   "title": "fix(vsp): resolve analysis input files regardless of compression (gz/lz4/zst)",
+   "description": "resolve analysis input files regardless of compression (gz/lz4/zst)",
+   "type": "fix",
+   "scopes": [
+    "vsp"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "vsp",
+     "kind": "contrib",
+     "added": 26,
+     "deleted": 24,
+     "files": 4
+    },
+    {
+     "area": "application",
+     "kind": "contrib",
+     "added": 5,
+     "deleted": 4,
+     "files": 1
+    }
+   ],
+   "added": 31,
+   "deleted": 28,
+   "files_changed": 5,
+   "by_kind": {
+    "main": {
+     "added": 31,
+     "deleted": 28
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/application/src/main/java/org/matsim/application/analysis/population/ExperiencedPlansWriter.java",
+     "old_path": null,
+     "added": 5,
+     "deleted": 4,
+     "binary": false,
+     "status": "M",
+     "area": "application",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/vsp/src/main/java/org/matsim/application/analysis/population/AddPersonAttribsToExperiencedPlans.java",
+     "old_path": null,
+     "added": 6,
+     "deleted": 7,
+     "binary": false,
+     "status": "M",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/vsp/src/main/java/org/matsim/application/analysis/population/AddVttsEtcToActivities.java",
+     "old_path": null,
+     "added": 12,
+     "deleted": 10,
+     "binary": false,
+     "status": "M",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/vsp/src/main/java/org/matsim/application/analysis/population/AgentWiseComparisonKN.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 3,
+     "binary": false,
+     "status": "M",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/vsp/src/main/java/org/matsim/application/analysis/population/AgentWiseComparisonKNUtils.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 4,
+     "binary": false,
+     "status": "M",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "main"
+    }
+   ],
+   "signals": {
+    "io": true
+   },
+   "dependencies": [],
+   "author": "michaz"
+  },
+  {
+   "number": 5055,
+   "maven_version": "2027.0-PR5055",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5055",
+   "sha": "fae74ecd3b6c1437edb3fbae94deb7263e321acb",
+   "merged_at": "2026-07-11T20:39:52+02:00",
+   "is_bot": false,
+   "title": "ci: retry transient Maven Central HTTP failures in verify-push",
+   "description": "retry transient Maven Central HTTP failures in verify-push",
+   "type": "ci",
+   "scopes": [],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "ci",
+     "kind": "infra",
+     "added": 4,
+     "deleted": 2,
+     "files": 1
+    }
+   ],
+   "added": 4,
+   "deleted": 2,
+   "files_changed": 1,
+   "by_kind": {
+    "build": {
+     "added": 4,
+     "deleted": 2
+    }
+   },
+   "files": [
+    {
+     "path": ".github/workflows/verify-push.yaml",
+     "old_path": null,
+     "added": 4,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "ci",
+     "area_kind": "infra",
+     "kind": "build"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "michaz"
+  },
+  {
+   "number": 5050,
+   "maven_version": "2027.0-PR5050",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5050",
+   "sha": "20ee4f99ea6f68af11adafa542fc1bde669a6a90",
+   "merged_at": "2026-07-13T10:49:14+02:00",
+   "is_bot": false,
+   "title": "perf(network): speed up `MultimodalNetworkCleaner` on large networks",
+   "description": "speed up `MultimodalNetworkCleaner` on large networks",
+   "type": "perf",
+   "scopes": [
+    "network"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "core",
+     "kind": "core",
+     "added": 40,
+     "deleted": 36,
+     "files": 1
+    }
+   ],
+   "added": 40,
+   "deleted": 36,
+   "files_changed": 1,
+   "by_kind": {
+    "main": {
+     "added": 40,
+     "deleted": 36
+    }
+   },
+   "files": [
+    {
+     "path": "matsim/src/main/java/org/matsim/core/network/algorithms/MultimodalNetworkCleaner.java",
+     "old_path": null,
+     "added": 40,
+     "deleted": 36,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "marecabo"
+  },
+  {
+   "number": 5056,
+   "maven_version": "2027.0-PR5056",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5056",
+   "sha": "59b14b9aaa9aa7e13bc11844b38e81be99990b2c",
+   "merged_at": "2026-07-13T11:18:17+02:00",
+   "is_bot": false,
+   "title": "add plan",
+   "description": "add plan",
+   "type": null,
+   "scopes": [],
+   "conventional": false,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "core",
+     "kind": "core",
+     "added": 2,
+     "deleted": 4,
+     "files": 1
+    }
+   ],
+   "added": 2,
+   "deleted": 4,
+   "files_changed": 1,
+   "by_kind": {
+    "main": {
+     "added": 2,
+     "deleted": 4
+    }
+   },
+   "files": [
+    {
+     "path": "matsim/src/main/java/org/matsim/core/population/PopulationUtils.java",
+     "old_path": null,
+     "added": 2,
+     "deleted": 4,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "jfbischoff"
+  },
+  {
+   "number": 5053,
+   "maven_version": "2027.0-PR5053",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5053",
+   "sha": "b589197915095f8fe702c0c0698e37b30895effb",
+   "merged_at": "2026-07-13T11:52:18+02:00",
+   "is_bot": true,
+   "title": "build(deps): bump the bag-of-cats group with 6 updates",
+   "description": "bump the bag-of-cats group with 6 updates",
+   "type": "build",
+   "scopes": [
+    "deps"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "aws",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "hybridsim",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    }
+   ],
+   "added": 2,
+   "deleted": 2,
+   "files_changed": 2,
+   "by_kind": {
+    "build": {
+     "added": 2,
+     "deleted": 2
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/aws/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "aws",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/hybridsim/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "hybridsim",
+     "area_kind": "contrib",
+     "kind": "build"
+    }
+   ],
+   "signals": {},
+   "dependencies": [
+    {
+     "name": "software.amazon.awssdk:bom",
+     "from": "2.47.3",
+     "to": "2.47.4",
+     "major": false
+    },
+    {
+     "name": "io.grpc:grpc-all",
+     "from": "1.82.1",
+     "to": "1.82.2",
+     "major": false
+    },
+    {
+     "name": "io.grpc:grpc-protobuf",
+     "from": "1.82.1",
+     "to": "1.82.2",
+     "major": false
+    },
+    {
+     "name": "io.grpc:grpc-netty",
+     "from": "1.82.1",
+     "to": "1.82.2",
+     "major": false
+    },
+    {
+     "name": "io.grpc:grpc-api",
+     "from": "1.82.1",
+     "to": "1.82.2",
+     "major": false
+    },
+    {
+     "name": "io.grpc:grpc-stub",
+     "from": "1.82.1",
+     "to": "1.82.2",
+     "major": false
+    }
+   ],
+   "author": "dependabot[bot]"
+  },
+  {
+   "number": 5021,
+   "maven_version": "2027.0-PR5021",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5021",
+   "sha": "1f4862c7eb08a4dba2e32b4ffb2a360d6d4d69bb",
+   "merged_at": "2026-07-13T11:54:30+02:00",
+   "is_bot": false,
+   "title": "feat: re-allow using the --max-typical-duration parameter for \"prepare split-activity-types-duration\"",
+   "description": "re-allow using the --max-typical-duration parameter for \"prepare split-activity-types-duration\"",
+   "type": "feat",
+   "scopes": [],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "application",
+     "kind": "contrib",
+     "added": 366,
+     "deleted": 38,
+     "files": 2
+    }
+   ],
+   "added": 366,
+   "deleted": 38,
+   "files_changed": 2,
+   "by_kind": {
+    "main": {
+     "added": 0,
+     "deleted": 16
+    },
+    "test": {
+     "added": 366,
+     "deleted": 22
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/application/src/main/java/org/matsim/application/prepare/population/SplitActivityTypesDuration.java",
+     "old_path": null,
+     "added": 0,
+     "deleted": 16,
+     "binary": false,
+     "status": "M",
+     "area": "application",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/application/src/test/java/org/matsim/application/prepare/population/SplitActivityTypesDurationTest.java",
+     "old_path": null,
+     "added": 366,
+     "deleted": 22,
+     "binary": false,
+     "status": "M",
+     "area": "application",
+     "area_kind": "contrib",
+     "kind": "test"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "michaz"
+  },
+  {
+   "number": 5057,
+   "maven_version": "2027.0-PR5057",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5057",
+   "sha": "fc092d72c90e67906e535e3906becbcedc788db3",
+   "merged_at": "2026-07-13T16:21:48+02:00",
+   "is_bot": false,
+   "title": "add parking cost for dsim",
+   "description": "add parking cost for dsim",
+   "type": null,
+   "scopes": [],
+   "conventional": false,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "parking",
+     "kind": "contrib",
+     "added": 2,
+     "deleted": 1,
+     "files": 1
+    }
+   ],
+   "added": 2,
+   "deleted": 1,
+   "files_changed": 1,
+   "by_kind": {
+    "main": {
+     "added": 2,
+     "deleted": 1
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/parking/src/main/java/org/matsim/contrib/parking/parkingcost/module/ParkingCostModule.java",
+     "old_path": null,
+     "added": 2,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "parking",
+     "area_kind": "contrib",
+     "kind": "main"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "jfbischoff"
+  },
+  {
+   "number": 5058,
+   "maven_version": "2027.0-PR5058",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5058",
+   "sha": "5139af3a115b737ab10cd790dcf97cd501735ee8",
+   "merged_at": "2026-07-14T06:50:31+02:00",
+   "is_bot": true,
+   "title": "build(deps): bump the bag-of-cats group with 7 updates",
+   "description": "bump the bag-of-cats group with 7 updates",
+   "type": "build",
+   "scopes": [
+    "deps"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "aws",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "distributed-simulation",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "hybridsim",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "build",
+     "kind": "infra",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    }
+   ],
+   "added": 4,
+   "deleted": 4,
+   "files_changed": 4,
+   "by_kind": {
+    "build": {
+     "added": 4,
+     "deleted": 4
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/aws/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "aws",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/distributed-simulation/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "distributed-simulation",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/hybridsim/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "hybridsim",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "build",
+     "area_kind": "infra",
+     "kind": "build"
+    }
+   ],
+   "signals": {},
+   "dependencies": [
+    {
+     "name": "org.junit.jupiter:junit-jupiter-engine",
+     "from": "6.1.1",
+     "to": "6.1.2",
+     "major": false
+    },
+    {
+     "name": "org.junit.jupiter:junit-jupiter-api",
+     "from": "6.1.1",
+     "to": "6.1.2",
+     "major": false
+    },
+    {
+     "name": "org.junit.jupiter:junit-jupiter-params",
+     "from": "6.1.1",
+     "to": "6.1.2",
+     "major": false
+    },
+    {
+     "name": "org.junit.jupiter:junit-jupiter",
+     "from": "6.1.1",
+     "to": "6.1.2",
+     "major": false
+    },
+    {
+     "name": "software.amazon.awssdk:bom",
+     "from": "2.47.4",
+     "to": "2.47.5",
+     "major": false
+    },
+    {
+     "name": "io.aeron:aeron-all",
+     "from": "1.52.1",
+     "to": "1.52.2",
+     "major": false
+    },
+    {
+     "name": "io.opentelemetry:opentelemetry-sdk",
+     "from": "1.63.0",
+     "to": "1.64.0",
+     "major": false
+    }
+   ],
+   "author": "dependabot[bot]"
+  },
+  {
+   "number": 4698,
+   "maven_version": "2027.0-PR4698",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/4698",
+   "sha": "cf809a4df37ea5f6259b5f69f8ef87caf556b0c2",
+   "merged_at": "2026-07-14T07:00:01+02:00",
+   "is_bot": false,
+   "title": "feat: add StuckAgentsWriter for population analysis",
+   "description": "add StuckAgentsWriter for population analysis",
+   "type": "feat",
+   "scopes": [],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "application",
+     "kind": "contrib",
+     "added": 326,
+     "deleted": 0,
+     "files": 3
+    }
+   ],
+   "added": 326,
+   "deleted": 0,
+   "files_changed": 3,
+   "by_kind": {
+    "main": {
+     "added": 173,
+     "deleted": 0
+    },
+    "test": {
+     "added": 148,
+     "deleted": 0
+    },
+    "testdata": {
+     "added": 5,
+     "deleted": 0
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/application/src/main/java/org/matsim/application/analysis/population/StuckAgentsWriter.java",
+     "old_path": null,
+     "added": 173,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "application",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/application/src/test/java/org/matsim/application/analysis/population/StuckAgentsWriterTest.java",
+     "old_path": null,
+     "added": 148,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "application",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/application/test/input/org/matsim/application/analysis/population/StuckAgentsWriterTest/testCommandLineExecution/events.xml",
+     "old_path": null,
+     "added": 5,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "application",
+     "area_kind": "contrib",
+     "kind": "testdata"
+    }
+   ],
+   "signals": {
+    "io": true
+   },
+   "dependencies": [],
+   "author": "gac55"
+  },
+  {
+   "number": 4500,
+   "maven_version": "2027.0-PR4500",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/4500",
+   "sha": "21296cbc21c21e9b00ac25b1632b8dc4828fc89b",
+   "merged_at": "2026-07-14T07:55:12+02:00",
+   "is_bot": false,
+   "title": "towards a first design idea.  at this point, it looks easier than maybe expected",
+   "description": "towards a first design idea.  at this point, it looks easier than maybe expected",
+   "type": null,
+   "scopes": [],
+   "conventional": false,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "vsp",
+     "kind": "contrib",
+     "added": 186,
+     "deleted": 0,
+     "files": 1
+    }
+   ],
+   "added": 186,
+   "deleted": 0,
+   "files_changed": 1,
+   "by_kind": {
+    "main": {
+     "added": 186,
+     "deleted": 0
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/vsp/src/main/java/playground/vsp/scoring/PersonSpecificScoringParameters.java",
+     "old_path": null,
+     "added": 186,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "main"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "kainagel"
+  },
+  {
+   "number": 5030,
+   "maven_version": "2027.0-PR5030",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5030",
+   "sha": "d13062886a14f2e349e71c63ef928771fc35700d",
+   "merged_at": "2026-07-14T09:43:32+02:00",
+   "is_bot": true,
+   "title": "build(deps): bump the github-actions group across 1 directory with 3 updates",
+   "description": "bump the github-actions group across 1 directory with 3 updates",
+   "type": "build",
+   "scopes": [
+    "deps"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "ci",
+     "kind": "infra",
+     "added": 10,
+     "deleted": 10,
+     "files": 8
+    }
+   ],
+   "added": 10,
+   "deleted": 10,
+   "files_changed": 8,
+   "by_kind": {
+    "build": {
+     "added": 10,
+     "deleted": 10
+    }
+   },
+   "files": [
+    {
+     "path": ".github/workflows/code-coverage.yaml",
+     "old_path": null,
+     "added": 2,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "ci",
+     "area_kind": "infra",
+     "kind": "build"
+    },
+    {
+     "path": ".github/workflows/codeql.yml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "ci",
+     "area_kind": "infra",
+     "kind": "build"
+    },
+    {
+     "path": ".github/workflows/deploy-dtds.yaml",
+     "old_path": null,
+     "added": 2,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "ci",
+     "area_kind": "infra",
+     "kind": "build"
+    },
+    {
+     "path": ".github/workflows/deploy-on-pr-merge.yaml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "ci",
+     "area_kind": "infra",
+     "kind": "build"
+    },
+    {
+     "path": ".github/workflows/deploy-on-release-created.yaml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "ci",
+     "area_kind": "infra",
+     "kind": "build"
+    },
+    {
+     "path": ".github/workflows/deploy-weekly.yaml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "ci",
+     "area_kind": "infra",
+     "kind": "build"
+    },
+    {
+     "path": ".github/workflows/full-integration.yaml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "ci",
+     "area_kind": "infra",
+     "kind": "build"
+    },
+    {
+     "path": ".github/workflows/verify-push.yaml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "ci",
+     "area_kind": "infra",
+     "kind": "build"
+    }
+   ],
+   "signals": {},
+   "dependencies": [
+    {
+     "name": "actions/checkout",
+     "from": "6",
+     "to": "7",
+     "major": true
+    },
+    {
+     "name": "codecov/codecov-action",
+     "from": "6",
+     "to": "7",
+     "major": true
+    },
+    {
+     "name": "burnett01/rsync-deployments",
+     "from": "8",
+     "to": "9",
+     "major": true
+    }
+   ],
+   "author": "dependabot[bot]"
+  },
+  {
+   "number": 4894,
+   "maven_version": "2027.0-PR4894",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/4894",
+   "sha": "02c4a33fa9cd80685d425e8290dc1d9ef51ab635",
+   "merged_at": "2026-07-14T11:21:46+02:00",
+   "is_bot": false,
+   "title": "feat: set verbosity of least-cost path calculator",
+   "description": "set verbosity of least-cost path calculator",
+   "type": "feat",
+   "scopes": [],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "core",
+     "kind": "core",
+     "added": 127,
+     "deleted": 58,
+     "files": 8
+    },
+    {
+     "area": "code-examples",
+     "kind": "other",
+     "added": 8,
+     "deleted": 82,
+     "files": 2
+    },
+    {
+     "area": "locationchoice",
+     "kind": "contrib",
+     "added": 3,
+     "deleted": 6,
+     "files": 1
+    },
+    {
+     "area": "matrixbasedptrouter",
+     "kind": "contrib",
+     "added": 6,
+     "deleted": 0,
+     "files": 1
+    }
+   ],
+   "added": 144,
+   "deleted": 146,
+   "files_changed": 12,
+   "by_kind": {
+    "main": {
+     "added": 144,
+     "deleted": 146
+    }
+   },
+   "files": [
+    {
+     "path": "code-examples/src/main/java/org/matsim/codeexamples/programming/leastCostPath/MatsimClassDijkstra.java",
+     "old_path": null,
+     "added": 8,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "code-examples",
+     "area_kind": "other",
+     "kind": "main"
+    },
+    {
+     "path": "code-examples/src/main/java/org/matsim/codeexamples/programming/leastCostPath/MatsimClassRouter.java",
+     "old_path": null,
+     "added": 0,
+     "deleted": 80,
+     "binary": false,
+     "status": "D",
+     "area": "code-examples",
+     "area_kind": "other",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/locationchoice/src/main/java/org/matsim/core/router/MultiNodeDijkstra.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 6,
+     "binary": false,
+     "status": "M",
+     "area": "locationchoice",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/matrixbasedptrouter/src/main/java/org/matsim/contrib/matrixbasedptrouter/PtMatrix.java",
+     "old_path": null,
+     "added": 6,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "matrixbasedptrouter",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/router/Dijkstra.java",
+     "old_path": null,
+     "added": 9,
+     "deleted": 21,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/router/InvertedLeastPathCalculator.java",
+     "old_path": null,
+     "added": 5,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/router/speedy/CHRouter.java",
+     "old_path": null,
+     "added": 10,
+     "deleted": 9,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/router/speedy/CHRouterTimeDep.java",
+     "old_path": null,
+     "added": 11,
+     "deleted": 9,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/router/speedy/SpeedyALT.java",
+     "old_path": null,
+     "added": 10,
+     "deleted": 12,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/router/speedy/SpeedyDijkstra.java",
+     "old_path": null,
+     "added": 10,
+     "deleted": 7,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/router/util/LeastCostPathCalculator.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/router/util/LeastCostPathUtils.java",
+     "old_path": null,
+     "added": 69,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    }
+   ],
+   "signals": {
+    "deleted_classes": [
+     "MatsimClassRouter.java"
+    ],
+    "public_signatures_changed": 2,
+    "public_signatures_examples": [
+     "public class MatsimClassRouter implements LeastCostPathCalculator {",
+     "public Path calcLeastCostPath(Node fromNode, Node toNode, double starttime,"
+    ]
+   },
+   "dependencies": [],
+   "author": "sebhoerl"
+  },
+  {
+   "number": 5059,
+   "maven_version": "2027.0-PR5059",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5059",
+   "sha": "87fcbabe8db3332ef24b6e71e2c6836340fb2bbc",
+   "merged_at": "2026-07-15T17:14:29+02:00",
+   "is_bot": true,
+   "title": "build(deps): bump software.amazon.awssdk:bom in the bag-of-cats group",
+   "description": "bump software.amazon.awssdk:bom in the bag-of-cats group",
+   "type": "build",
+   "scopes": [
+    "deps"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "aws",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    }
+   ],
+   "added": 1,
+   "deleted": 1,
+   "files_changed": 1,
+   "by_kind": {
+    "build": {
+     "added": 1,
+     "deleted": 1
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/aws/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "aws",
+     "area_kind": "contrib",
+     "kind": "build"
+    }
+   ],
+   "signals": {},
+   "dependencies": [
+    {
+     "name": "software.amazon.awssdk:bom",
+     "from": "2.47.5",
+     "to": "2.47.6",
+     "major": false
+    }
+   ],
+   "author": "dependabot[bot]"
+  },
+  {
+   "number": 5061,
+   "maven_version": "2027.0-PR5061",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5061",
+   "sha": "7c433320267f91fbbaa52461a4935df1e8501616",
+   "merged_at": "2026-07-15T17:41:12+02:00",
+   "is_bot": false,
+   "title": "add comments to SwissRailRaptorCore",
+   "description": "add comments to SwissRailRaptorCore",
+   "type": null,
+   "scopes": [],
+   "conventional": false,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "core",
+     "kind": "core",
+     "added": 20,
+     "deleted": 0,
+     "files": 1
+    }
+   ],
+   "added": 20,
+   "deleted": 0,
+   "files_changed": 1,
+   "by_kind": {
+    "main": {
+     "added": 20,
+     "deleted": 0
+    }
+   },
+   "files": [
+    {
+     "path": "matsim/src/main/java/ch/sbb/matsim/routing/pt/raptor/SwissRailRaptorCore.java",
+     "old_path": null,
+     "added": 20,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "vsp-gleich"
+  },
+  {
+   "number": 5062,
+   "maven_version": "2027.0-PR5062",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5062",
+   "sha": "d10df62c96c1dbc9ca1d3fd08de6b73b4b68f13f",
+   "merged_at": "2026-07-15T17:42:43+02:00",
+   "is_bot": false,
+   "title": "move consistency check from mobsim start to where it belongs",
+   "description": "move consistency check from mobsim start to where it belongs",
+   "type": null,
+   "scopes": [],
+   "conventional": false,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "sbb-extensions",
+     "kind": "contrib",
+     "added": 75,
+     "deleted": 20,
+     "files": 3
+    }
+   ],
+   "added": 75,
+   "deleted": 20,
+   "files_changed": 3,
+   "by_kind": {
+    "main": {
+     "added": 41,
+     "deleted": 20
+    },
+    "test": {
+     "added": 34,
+     "deleted": 0
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/sbb-extensions/src/main/java/ch/sbb/matsim/config/SBBTransitConfigGroup.java",
+     "old_path": null,
+     "added": 41,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "sbb-extensions",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/sbb-extensions/src/main/java/ch/sbb/matsim/mobsim/qsim/pt/SBBTransitEngine.java",
+     "old_path": null,
+     "added": 0,
+     "deleted": 20,
+     "binary": false,
+     "status": "M",
+     "area": "sbb-extensions",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/sbb-extensions/src/test/java/ch/sbb/matsim/config/SBBTransitConfigGroupTest.java",
+     "old_path": null,
+     "added": 34,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "sbb-extensions",
+     "area_kind": "contrib",
+     "kind": "test"
+    }
+   ],
+   "signals": {
+    "config_groups": [
+     "SBBTransitConfigGroup"
+    ]
+   },
+   "dependencies": [],
+   "author": "jfbischoff"
+  },
+  {
+   "number": 5064,
+   "maven_version": "2027.0-PR5064",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5064",
+   "sha": "26baca25e2dbd2e9aad278b300415d2fce5401f9",
+   "merged_at": "2026-07-15T19:27:27+02:00",
+   "is_bot": false,
+   "title": "add script that sets unifornly distributed person specific asc as modeTasteVariations",
+   "description": "add script that sets unifornly distributed person specific asc as modeTasteVariations",
+   "type": null,
+   "scopes": [],
+   "conventional": false,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "vsp",
+     "kind": "contrib",
+     "added": 92,
+     "deleted": 0,
+     "files": 1
+    }
+   ],
+   "added": 92,
+   "deleted": 0,
+   "files_changed": 1,
+   "by_kind": {
+    "main": {
+     "added": 92,
+     "deleted": 0
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/vsp/src/main/java/org/matsim/contrib/vsp/scoring/AddPersonSpecifcAscsToPopulation.java",
+     "old_path": null,
+     "added": 92,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "main"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "vsp-gleich"
+  },
+  {
+   "number": 5065,
+   "maven_version": "2027.0-PR5065",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5065",
+   "sha": "e87037cb83819cf337de7109ec756273403ca202",
+   "merged_at": "2026-07-16T14:56:08+02:00",
+   "is_bot": false,
+   "title": "adjust class to also read and ignore multi-trip plans and change output person id creation",
+   "description": "adjust class to also read and ignore multi-trip plans and change output person id creation",
+   "type": null,
+   "scopes": [],
+   "conventional": false,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "application",
+     "kind": "contrib",
+     "added": 74,
+     "deleted": 13,
+     "files": 1
+    }
+   ],
+   "added": 74,
+   "deleted": 13,
+   "files_changed": 1,
+   "by_kind": {
+    "main": {
+     "added": 74,
+     "deleted": 13
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/application/src/main/java/org/matsim/application/prepare/longDistanceFreightGER/tripExtraction/ExtractRelevantFreightTrips.java",
+     "old_path": null,
+     "added": 74,
+     "deleted": 13,
+     "binary": false,
+     "status": "M",
+     "area": "application",
+     "area_kind": "contrib",
+     "kind": "main"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "rewertvsp"
+  },
+  {
+   "number": 5066,
+   "maven_version": "2027.0-PR5066",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5066",
+   "sha": "607ac932d9cccd748c8b1ced528366ffa6accdbd",
+   "merged_at": "2026-07-16T17:01:49+02:00",
+   "is_bot": false,
+   "title": "fix(osm)!: store OSM bicycle=* access value under \"bicycle\" attribute key",
+   "description": "store OSM bicycle=* access value under \"bicycle\" attribute key",
+   "type": "fix",
+   "scopes": [
+    "osm"
+   ],
+   "conventional": true,
+   "breaking_marker": true,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "osm",
+     "kind": "contrib",
+     "added": 2,
+     "deleted": 2,
+     "files": 3
+    }
+   ],
+   "added": 2,
+   "deleted": 2,
+   "files_changed": 3,
+   "by_kind": {
+    "main": {
+     "added": 1,
+     "deleted": 1
+    },
+    "test": {
+     "added": 1,
+     "deleted": 1
+    },
+    "testdata": {
+     "added": 0,
+     "deleted": 0
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/osm/src/main/java/org/matsim/contrib/osm/networkReader/OsmBicycleReader.java",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "osm",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/osm/src/test/java/org/matsim/contrib/osm/networkReader/OsmBicycleReaderTest.java",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "osm",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/osm/test/input/org/matsim/contrib/osm/networkReader/OsmBicycleReaderIT/test_andorra/expected-result-stepRamps.xml.gz",
+     "old_path": null,
+     "added": 0,
+     "deleted": 0,
+     "binary": true,
+     "status": "M",
+     "area": "osm",
+     "area_kind": "contrib",
+     "kind": "testdata"
+    }
+   ],
+   "signals": {
+    "io": true
+   },
+   "dependencies": [],
+   "author": "vizsim"
+  },
+  {
+   "number": 5063,
+   "maven_version": "2027.0-PR5063",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5063",
+   "sha": "9f7a0bdc0112611bda929836001856bad0f8b982",
+   "merged_at": "2026-07-16T17:16:14+02:00",
+   "is_bot": false,
+   "title": "feat: add default params for intermodal walk access/egress to pt for urban and rural regions",
+   "description": "add default params for intermodal walk access/egress to pt for urban and rural regions",
+   "type": "feat",
+   "scopes": [],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "vsp",
+     "kind": "contrib",
+     "added": 94,
+     "deleted": 0,
+     "files": 1
+    }
+   ],
+   "added": 94,
+   "deleted": 0,
+   "files_changed": 1,
+   "by_kind": {
+    "main": {
+     "added": 94,
+     "deleted": 0
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/vsp/src/main/java/org/matsim/contrib/vsp/pt/intermodal/VspDefaultIntermodalWalkAccessEgressParams.java",
+     "old_path": null,
+     "added": 94,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "main"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "simei94"
+  },
+  {
+   "number": 5068,
+   "maven_version": "2027.0-PR5068",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5068",
+   "sha": "9a28ec8fab7ecf79c537c5a31346ae5d9e3a4511",
+   "merged_at": "2026-07-17T01:14:36+02:00",
+   "is_bot": false,
+   "title": "fix(config): make simulationPeriodInDays a normal config parameter",
+   "description": "make simulationPeriodInDays a normal config parameter",
+   "type": "fix",
+   "scopes": [
+    "config"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "common",
+     "kind": "contrib",
+     "added": 0,
+     "deleted": 1528,
+     "files": 7
+    },
+    {
+     "area": "core",
+     "kind": "core",
+     "added": 4,
+     "deleted": 43,
+     "files": 1
+    },
+    {
+     "area": "socnetsim",
+     "kind": "contrib",
+     "added": 3,
+     "deleted": 7,
+     "files": 1
+    }
+   ],
+   "added": 7,
+   "deleted": 1578,
+   "files_changed": 9,
+   "by_kind": {
+    "test": {
+     "added": 0,
+     "deleted": 1528
+    },
+    "other": {
+     "added": 3,
+     "deleted": 7
+    },
+    "main": {
+     "added": 4,
+     "deleted": 43
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/common/src/test/resources/test/input/org/matsim/contrib/common/randomizingtransitrouter/Network_RandomizedPt.pdf",
+     "old_path": null,
+     "added": 0,
+     "deleted": 0,
+     "binary": true,
+     "status": "D",
+     "area": "common",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/common/src/test/resources/test/input/org/matsim/contrib/common/randomizingtransitrouter/kn100config.xml",
+     "old_path": null,
+     "added": 0,
+     "deleted": 148,
+     "binary": false,
+     "status": "D",
+     "area": "common",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/common/src/test/resources/test/input/org/matsim/contrib/common/randomizingtransitrouter/knconfig.xml",
+     "old_path": null,
+     "added": 0,
+     "deleted": 180,
+     "binary": false,
+     "status": "D",
+     "area": "common",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/common/src/test/resources/test/input/org/matsim/contrib/common/randomizingtransitrouter/network.xml",
+     "old_path": null,
+     "added": 0,
+     "deleted": 67,
+     "binary": false,
+     "status": "D",
+     "area": "common",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/common/src/test/resources/test/input/org/matsim/contrib/common/randomizingtransitrouter/population.xml",
+     "old_path": null,
+     "added": 0,
+     "deleted": 904,
+     "binary": false,
+     "status": "D",
+     "area": "common",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/common/src/test/resources/test/input/org/matsim/contrib/common/randomizingtransitrouter/transitVehicles.xml",
+     "old_path": null,
+     "added": 0,
+     "deleted": 51,
+     "binary": false,
+     "status": "D",
+     "area": "common",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/common/src/test/resources/test/input/org/matsim/contrib/common/randomizingtransitrouter/transitschedule.xml",
+     "old_path": null,
+     "added": 0,
+     "deleted": 178,
+     "binary": false,
+     "status": "D",
+     "area": "common",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/socnetsim/examples/siouxfalls-socialnetwork/config.xml",
+     "old_path": null,
+     "added": 3,
+     "deleted": 7,
+     "binary": false,
+     "status": "M",
+     "area": "socnetsim",
+     "area_kind": "contrib",
+     "kind": "other"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/config/groups/ScenarioConfigGroup.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 43,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    }
+   ],
+   "signals": {
+    "public_signatures_changed": 5,
+    "public_signatures_examples": [
+     "public final class ScenarioConfigGroup extends ConfigGroup {",
+     "public Map<String, String> getComments() {",
+     "public void addParam(final String paramName, final String value) {",
+     "public String getValue(final String param_name) {",
+     "public Map<String, String> getParams() {"
+    ],
+    "config_params_changed": [
+     "private static final String SIMULATION_PERIOD_DAYS = \"simulationPeriodInDays\"; // is not yet written to log-output so we can still rename it internally",
+     "@StringSetter( SIMULATION_PERIOD_DAYS )",
+     "@StringGetter( SIMULATION_PERIOD_DAYS )"
+    ],
+    "config_groups": [
+     "ScenarioConfigGroup"
+    ]
+   },
+   "dependencies": [],
+   "author": "michaz"
+  },
+  {
+   "number": 5069,
+   "maven_version": "2027.0-PR5069",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5069",
+   "sha": "757a49fcb9dce27a1831fb43aa42c31a5b638ffd",
+   "merged_at": "2026-07-21T08:56:33+02:00",
+   "is_bot": true,
+   "title": "build(deps): bump fory.version from 1.3.0 to 1.4.0",
+   "description": "bump fory.version from 1.3.0 to 1.4.0",
+   "type": "build",
+   "scopes": [
+    "deps"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "build",
+     "kind": "infra",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    }
+   ],
+   "added": 1,
+   "deleted": 1,
+   "files_changed": 1,
+   "by_kind": {
+    "build": {
+     "added": 1,
+     "deleted": 1
+    }
+   },
+   "files": [
+    {
+     "path": "pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "build",
+     "area_kind": "infra",
+     "kind": "build"
+    }
+   ],
+   "signals": {},
+   "dependencies": [
+    {
+     "name": "org.apache.fory:fory-core",
+     "from": "1.3.0",
+     "to": "1.4.0",
+     "major": false
+    },
+    {
+     "name": "org.apache.fory:fory-format",
+     "from": "1.3.0",
+     "to": "1.4.0",
+     "major": false
+    }
+   ],
+   "author": "dependabot[bot]"
+  },
+  {
+   "number": 5071,
+   "maven_version": "2027.0-PR5071",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5071",
+   "sha": "efb9c610124f2f11cb2770214d114b47b6076bf4",
+   "merged_at": "2026-07-21T10:03:01+02:00",
+   "is_bot": false,
+   "title": "fix(scoring): add meaningful error message if no scoring parameters are present for certain (network) modes",
+   "description": "add meaningful error message if no scoring parameters are present for certain (network) modes",
+   "type": "fix",
+   "scopes": [
+    "scoring"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "core",
+     "kind": "core",
+     "added": 133,
+     "deleted": 11,
+     "files": 4
+    }
+   ],
+   "added": 133,
+   "deleted": 11,
+   "files_changed": 4,
+   "by_kind": {
+    "main": {
+     "added": 14,
+     "deleted": 11
+    },
+    "test": {
+     "added": 119,
+     "deleted": 0
+    }
+   },
+   "files": [
+    {
+     "path": "matsim/src/main/java/org/matsim/core/replanning/GenericStrategyManagerImpl.java",
+     "old_path": null,
+     "added": 2,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/router/costcalculators/RandomizingTimeDistanceTravelDisutilityFactory.java",
+     "old_path": null,
+     "added": 8,
+     "deleted": 7,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/scoring/functions/CharyparNagelLegScoring.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 3,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/run/RunMatsimTest.java",
+     "old_path": null,
+     "added": 119,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "paulheinr"
+  },
+  {
+   "number": 5073,
+   "maven_version": "2027.0-PR5073",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5073",
+   "sha": "276cbbf89c931cce25357eaec8778f2166ce8634",
+   "merged_at": "2026-07-22T09:09:26+02:00",
+   "is_bot": false,
+   "title": "feat(Application): Update commercial analysis",
+   "description": "Update commercial analysis",
+   "type": "feat",
+   "scopes": [
+    "Application"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "application",
+     "kind": "contrib",
+     "added": 111,
+     "deleted": 27,
+     "files": 3
+    },
+    {
+     "area": "simwrapper",
+     "kind": "contrib",
+     "added": 15,
+     "deleted": 6,
+     "files": 1
+    }
+   ],
+   "added": 126,
+   "deleted": 33,
+   "files_changed": 4,
+   "by_kind": {
+    "main": {
+     "added": 126,
+     "deleted": 33
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/application/src/main/java/org/matsim/application/analysis/commercialTraffic/CommercialAnalysis.java",
+     "old_path": null,
+     "added": 17,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "application",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/application/src/main/java/org/matsim/application/analysis/commercialTraffic/CommercialTrafficAnalysisEventHandler.java",
+     "old_path": null,
+     "added": 64,
+     "deleted": 13,
+     "binary": false,
+     "status": "M",
+     "area": "application",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/application/src/main/java/org/matsim/application/analysis/population/TripAnalysis.java",
+     "old_path": null,
+     "added": 30,
+     "deleted": 12,
+     "binary": false,
+     "status": "M",
+     "area": "application",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/simwrapper/src/main/java/org/matsim/simwrapper/dashboard/CommercialTrafficDashboard.java",
+     "old_path": null,
+     "added": 15,
+     "deleted": 6,
+     "binary": false,
+     "status": "M",
+     "area": "simwrapper",
+     "area_kind": "contrib",
+     "kind": "main"
+    }
+   ],
+   "signals": {
+    "io": true
+   },
+   "dependencies": [],
+   "author": "rewertvsp"
+  },
+  {
+   "number": 5072,
+   "maven_version": "2027.0-PR5072",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5072",
+   "sha": "ca5970f46138cd0c3b46e233b7c5e467a30a8e05",
+   "merged_at": "2026-07-22T11:36:24+02:00",
+   "is_bot": false,
+   "title": "feat: resurrect location choice frozen epsilons example code",
+   "description": "resurrect location choice frozen epsilons example code",
+   "type": "feat",
+   "scopes": [],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "locationchoice",
+     "kind": "contrib",
+     "added": 133,
+     "deleted": 0,
+     "files": 2
+    },
+    {
+     "area": "code-examples",
+     "kind": "other",
+     "added": 40,
+     "deleted": 28,
+     "files": 1
+    }
+   ],
+   "added": 173,
+   "deleted": 28,
+   "files_changed": 3,
+   "by_kind": {
+    "main": {
+     "added": 173,
+     "deleted": 28
+    }
+   },
+   "files": [
+    {
+     "path": "code-examples/src/main/java/org/matsim/codeexamples/extensions/locationChoice/RunLocationChoiceFrozenEpsilonsExample.java",
+     "old_path": null,
+     "added": 40,
+     "deleted": 28,
+     "binary": false,
+     "status": "M",
+     "area": "code-examples",
+     "area_kind": "other",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/locationchoice/src/main/java/org/matsim/contrib/locationchoice/frozenepsilons/DCScoringFunctionFactory.java",
+     "old_path": null,
+     "added": 99,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "locationchoice",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/locationchoice/src/main/java/org/matsim/contrib/locationchoice/frozenepsilons/FrozenTastes.java",
+     "old_path": null,
+     "added": 34,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "locationchoice",
+     "area_kind": "contrib",
+     "kind": "main"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "kainagel"
+  },
+  {
+   "number": 5045,
+   "maven_version": "2027.0-PR5045",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5045",
+   "sha": "408c439c377ed8bf8a3c08aee52c21a5f639bc2b",
+   "merged_at": "2026-07-22T17:05:32+02:00",
+   "is_bot": false,
+   "title": "maintenance: commercial demand generation",
+   "description": "commercial demand generation",
+   "type": "maintenance",
+   "scopes": [],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "small-scale-traffic-generation",
+     "kind": "contrib",
+     "added": 1981,
+     "deleted": 1653,
+     "files": 29
+    },
+    {
+     "area": "application",
+     "kind": "contrib",
+     "added": 2,
+     "deleted": 2,
+     "files": 1
+    }
+   ],
+   "added": 1983,
+   "deleted": 1655,
+   "files_changed": 30,
+   "by_kind": {
+    "test": {
+     "added": 272,
+     "deleted": 222
+    },
+    "build": {
+     "added": 5,
+     "deleted": 0
+    },
+    "main": {
+     "added": 1706,
+     "deleted": 1433
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/application/src/test/java/org/matsim/application/analysis/population/TripAnalysisTest.java",
+     "old_path": null,
+     "added": 2,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "application",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/pom.xml",
+     "old_path": null,
+     "added": 5,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/CreateDifferentPlansForFreightPopulation.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/DefaultIntegrateExistingTrafficToSmallScaleCommercialImpl.java",
+     "old_path": null,
+     "added": 23,
+     "deleted": 19,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/DefaultOdMatrixEntryInformationProvider.java",
+     "old_path": null,
+     "added": 47,
+     "deleted": 48,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/DefaultUnhandledServicesSolution.java",
+     "old_path": null,
+     "added": 22,
+     "deleted": 17,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/DefaultVehicleTypeSelection.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 4,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/GenerateSmallScaleCommercialTrafficDemand.java",
+     "old_path": null,
+     "added": 335,
+     "deleted": 458,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/IntegrateExistingTrafficToSmallScaleCommercial.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 4,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/JspritOptimization.java",
+     "old_path": null,
+     "added": 188,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/MATSimIterations.java",
+     "old_path": null,
+     "added": 137,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/OdMatrixEntryInformationProvider.java",
+     "old_path": null,
+     "added": 6,
+     "deleted": 6,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/SmallScaleCommercialTrafficUtils.java",
+     "old_path": null,
+     "added": 57,
+     "deleted": 37,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/TrafficVolumeGeneration.java",
+     "old_path": null,
+     "added": 0,
+     "deleted": 231,
+     "binary": false,
+     "status": "D",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/TrafficVolumesGenerator.java",
+     "old_path": null,
+     "added": 240,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/TripDistributionMatrix.java",
+     "old_path": null,
+     "added": 47,
+     "deleted": 45,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/VehicleTypeSelection.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 3,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/data/CommercialTourSpecifications.java",
+     "old_path": null,
+     "added": 4,
+     "deleted": 3,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/data/DefaultTourSpecificationsByUsingKID2002.java",
+     "old_path": null,
+     "added": 98,
+     "deleted": 94,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/data/GetGenerationRates.java",
+     "old_path": null,
+     "added": 415,
+     "deleted": 394,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/prepare/CreateDataDistributionOfStructureData.java",
+     "old_path": null,
+     "added": 6,
+     "deleted": 6,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/prepare/LanduseBuildingAnalysis.java",
+     "old_path": null,
+     "added": 53,
+     "deleted": 51,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/prepare/LanduseDataConnectionCreator.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 3,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/main/java/org/matsim/smallScaleCommercialTrafficGeneration/prepare/LanduseDataConnectionCreatorForOSM_Data.java",
+     "old_path": null,
+     "added": 10,
+     "deleted": 10,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/test/java/org/matsim/smallScaleCommercialTrafficGeneration/CommercialTrafficIT.java",
+     "old_path": null,
+     "added": 12,
+     "deleted": 4,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/test/java/org/matsim/smallScaleCommercialTrafficGeneration/DefaultOdMatrixEntryInformationProviderTest.java",
+     "old_path": null,
+     "added": 2,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/test/java/org/matsim/smallScaleCommercialTrafficGeneration/SmallScaleCommercialTrafficUtilsTest.java",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/test/java/org/matsim/smallScaleCommercialTrafficGeneration/TrafficVolumesGeneratorTest.java",
+     "old_path": "contribs/small-scale-traffic-generation/src/test/java/org/matsim/smallScaleCommercialTrafficGeneration/TrafficVolumeGenerationTest.java",
+     "added": 102,
+     "deleted": 70,
+     "binary": false,
+     "status": "R",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/test/java/org/matsim/smallScaleCommercialTrafficGeneration/TripDistributionMatrixTest.java",
+     "old_path": null,
+     "added": 39,
+     "deleted": 28,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/src/test/java/org/matsim/smallScaleCommercialTrafficGeneration/prepare/LanduseBuildingAnalysisTest.java",
+     "old_path": null,
+     "added": 114,
+     "deleted": 115,
+     "binary": false,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "test"
+    }
+   ],
+   "signals": {
+    "deleted_classes": [
+     "TrafficVolumeGeneration.java"
+    ],
+    "public_signatures_changed": 20,
+    "public_signatures_examples": [
+     "public List<StructuralAttribute> getAllCategories() {",
+     "public OdMatrixEntryInformation getOdMatrixEntryInformation(int purpose, String modeORvehType, SmallScaleCommercialTrafficType smallScaleCommercialTrafficType) {",
+     "public class DefaultUnhandledServicesSolution implements UnhandledServicesSolution {",
+     "public enum SmallScaleCommercialTrafficType {",
+     "public void createCarriers(Scenario scenario,",
+     "public Map<SmallScaleCommercialTrafficType, EnumeratedDistribution<TourStartAndDuration>> getTourDistribution() {"
+    ]
+   },
+   "dependencies": [],
+   "author": "kainagel"
+  },
+  {
+   "number": 4992,
+   "maven_version": "2027.0-PR4992",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/4992",
+   "sha": "80c1cb6d3b84ab87978948445bc39c4d373d1e9b",
+   "merged_at": "2026-07-23T17:19:51+02:00",
+   "is_bot": false,
+   "title": "perf(raptor): improve raptor performance for pt skim matrices",
+   "description": "improve raptor performance for pt skim matrices",
+   "type": "perf",
+   "scopes": [
+    "raptor"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "sbb-extensions",
+     "kind": "contrib",
+     "added": 158,
+     "deleted": 0,
+     "files": 1
+    },
+    {
+     "area": "core",
+     "kind": "core",
+     "added": 94,
+     "deleted": 28,
+     "files": 2
+    }
+   ],
+   "added": 252,
+   "deleted": 28,
+   "files_changed": 3,
+   "by_kind": {
+    "test": {
+     "added": 158,
+     "deleted": 0
+    },
+    "main": {
+     "added": 94,
+     "deleted": 28
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/sbb-extensions/src/test/java/ch/sbb/matsim/analysis/skims/PTSkimBenchmark.java",
+     "old_path": null,
+     "added": 158,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "sbb-extensions",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/main/java/ch/sbb/matsim/routing/pt/raptor/SwissRailRaptorCore.java",
+     "old_path": null,
+     "added": 89,
+     "deleted": 28,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/main/java/ch/sbb/matsim/routing/pt/raptor/SwissRailRaptorData.java",
+     "old_path": null,
+     "added": 5,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "marecabo"
+  },
+  {
+   "number": 5076,
+   "maven_version": "2027.0-PR5076",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5076",
+   "sha": "f5e3c510106d768bdd6db2030adfdf56697a3845",
+   "merged_at": "2026-07-24T10:34:20+02:00",
+   "is_bot": true,
+   "title": "build(deps): bump the bag-of-cats group across 1 directory with 12 updates",
+   "description": "bump the bag-of-cats group across 1 directory with 12 updates",
+   "type": "build",
+   "scopes": [
+    "deps"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "vsp",
+     "kind": "contrib",
+     "added": 2,
+     "deleted": 2,
+     "files": 1
+    },
+    {
+     "area": "build",
+     "kind": "infra",
+     "added": 2,
+     "deleted": 2,
+     "files": 1
+    },
+    {
+     "area": "aws",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "common",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "drt",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "dvrp",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "ev",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "hybridsim",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "taxi",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    }
+   ],
+   "added": 11,
+   "deleted": 11,
+   "files_changed": 9,
+   "by_kind": {
+    "build": {
+     "added": 11,
+     "deleted": 11
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/aws/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "aws",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/common/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "common",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/drt/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "drt",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/dvrp/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "dvrp",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/ev/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "ev",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/hybridsim/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "hybridsim",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/taxi/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "taxi",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/vsp/pom.xml",
+     "old_path": null,
+     "added": 2,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "pom.xml",
+     "old_path": null,
+     "added": 2,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "build",
+     "area_kind": "infra",
+     "kind": "build"
+    }
+   ],
+   "signals": {},
+   "dependencies": [
+    {
+     "name": "it.unimi.dsi:fastutil",
+     "from": "8.5.18",
+     "to": "8.5.19",
+     "major": false
+    },
+    {
+     "name": "it.unimi.dsi:fastutil-core",
+     "from": "8.5.18",
+     "to": "8.5.19",
+     "major": false
+    },
+    {
+     "name": "org.apache.maven.plugins:maven-jar-plugin",
+     "from": "3.5.0",
+     "to": "3.5.1",
+     "major": false
+    },
+    {
+     "name": "software.amazon.awssdk:bom",
+     "from": "2.47.6",
+     "to": "2.49.1",
+     "major": false
+    },
+    {
+     "name": "one.util:streamex",
+     "from": "0.8.4",
+     "to": "0.9.0",
+     "major": false
+    },
+    {
+     "name": "io.grpc:grpc-all",
+     "from": "1.82.2",
+     "to": "1.83.0",
+     "major": false
+    },
+    {
+     "name": "io.grpc:grpc-protobuf",
+     "from": "1.82.2",
+     "to": "1.83.0",
+     "major": false
+    },
+    {
+     "name": "io.grpc:grpc-netty",
+     "from": "1.82.2",
+     "to": "1.83.0",
+     "major": false
+    },
+    {
+     "name": "io.grpc:grpc-api",
+     "from": "1.82.2",
+     "to": "1.83.0",
+     "major": false
+    },
+    {
+     "name": "io.grpc:grpc-stub",
+     "from": "1.82.2",
+     "to": "1.83.0",
+     "major": false
+    },
+    {
+     "name": "org.openjfx:javafx-graphics",
+     "from": "26.0.1",
+     "to": "26.0.2",
+     "major": false
+    },
+    {
+     "name": "org.openjfx:javafx-base",
+     "from": "26.0.1",
+     "to": "26.0.2",
+     "major": false
+    }
+   ],
+   "author": "dependabot[bot]"
+  },
+  {
+   "number": 5077,
+   "maven_version": "2027.0-PR5077",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5077",
+   "sha": "31f4e54e39b94e3e01e348c99207618145174596",
+   "merged_at": "2026-07-24T11:51:12+02:00",
+   "is_bot": false,
+   "title": "feat(hermes): Small improvements",
+   "description": "Small improvements",
+   "type": "feat",
+   "scopes": [
+    "hermes"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "core",
+     "kind": "core",
+     "added": 51,
+     "deleted": 43,
+     "files": 2
+    }
+   ],
+   "added": 51,
+   "deleted": 43,
+   "files_changed": 2,
+   "by_kind": {
+    "main": {
+     "added": 51,
+     "deleted": 43
+    }
+   },
+   "files": [
+    {
+     "path": "matsim/src/main/java/org/matsim/core/mobsim/hermes/Agent.java",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/mobsim/hermes/Realm.java",
+     "old_path": null,
+     "added": 50,
+     "deleted": 42,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "jfbischoff"
+  },
+  {
+   "number": 5080,
+   "maven_version": "2027.0-PR5080",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5080",
+   "sha": "b44754bda6c32dc47a41e5ed352e97b40cb20b18",
+   "merged_at": "2026-07-27T14:03:36+02:00",
+   "is_bot": false,
+   "title": "fix(core): PersonPrepareSim triggered reroutes too often",
+   "description": "PersonPrepareSim triggered reroutes too often",
+   "type": "fix",
+   "scopes": [
+    "core"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "core",
+     "kind": "core",
+     "added": 91,
+     "deleted": 25,
+     "files": 2
+    }
+   ],
+   "added": 91,
+   "deleted": 25,
+   "files_changed": 2,
+   "by_kind": {
+    "main": {
+     "added": 21,
+     "deleted": 25
+    },
+    "test": {
+     "added": 70,
+     "deleted": 0
+    }
+   },
+   "files": [
+    {
+     "path": "matsim/src/main/java/org/matsim/core/population/algorithms/PersonPrepareForSim.java",
+     "old_path": null,
+     "added": 21,
+     "deleted": 25,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/core/population/algorithms/PersonPrepareForSimTest.java",
+     "old_path": null,
+     "added": 70,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "jfbischoff"
+  },
+  {
+   "number": 5079,
+   "maven_version": "2027.0-PR5079",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5079",
+   "sha": "cafabc735688520168fc4b928f0670dd602075e5",
+   "merged_at": "2026-07-27T14:17:03+02:00",
+   "is_bot": false,
+   "title": "I've created \"CONTRIBUTING.md\" because I realised",
+   "description": "I've created \"CONTRIBUTING.md\" because I realised",
+   "type": null,
+   "scopes": [],
+   "conventional": false,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "build",
+     "kind": "infra",
+     "added": 204,
+     "deleted": 0,
+     "files": 1
+    }
+   ],
+   "added": 204,
+   "deleted": 0,
+   "files_changed": 1,
+   "by_kind": {
+    "docs": {
+     "added": 204,
+     "deleted": 0
+    }
+   },
+   "files": [
+    {
+     "path": "CONTRIBUTING.md",
+     "old_path": null,
+     "added": 204,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "build",
+     "area_kind": "infra",
+     "kind": "docs"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "TensorTrouble"
+  },
+  {
+   "number": 5078,
+   "maven_version": "2027.0-PR5078",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5078",
+   "sha": "991a8e9448c02114e1d05f33ddd28c3764a27adc",
+   "merged_at": "2026-07-27T14:17:19+02:00",
+   "is_bot": true,
+   "title": "build(deps): bump software.amazon.awssdk:bom in the bag-of-cats group",
+   "description": "bump software.amazon.awssdk:bom in the bag-of-cats group",
+   "type": "build",
+   "scopes": [
+    "deps"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "aws",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    }
+   ],
+   "added": 1,
+   "deleted": 1,
+   "files_changed": 1,
+   "by_kind": {
+    "build": {
+     "added": 1,
+     "deleted": 1
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/aws/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "aws",
+     "area_kind": "contrib",
+     "kind": "build"
+    }
+   ],
+   "signals": {},
+   "dependencies": [
+    {
+     "name": "software.amazon.awssdk:bom",
+     "from": "2.49.1",
+     "to": "2.49.2",
+     "major": false
+    }
+   ],
+   "author": "dependabot[bot]"
+  },
+  {
+   "number": 5087,
+   "maven_version": "2027.0-PR5087",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5087",
+   "sha": "1f9e5661c294a88242ef2098c70b0f495068c49f",
+   "merged_at": "2026-07-29T11:42:02+02:00",
+   "is_bot": false,
+   "title": "feat(emissions): add HbefaUtils and scenario check for emissionConcept",
+   "description": "add HbefaUtils and scenario check for emissionConcept",
+   "type": "feat",
+   "scopes": [
+    "emissions"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "emissions",
+     "kind": "contrib",
+     "added": 192,
+     "deleted": 1,
+     "files": 4
+    }
+   ],
+   "added": 192,
+   "deleted": 1,
+   "files_changed": 4,
+   "by_kind": {
+    "main": {
+     "added": 75,
+     "deleted": 1
+    },
+    "test": {
+     "added": 117,
+     "deleted": 0
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/emissions/src/main/java/org/matsim/contrib/emissions/scenarioCheckers/Hbefa41ScenarioChecker.java",
+     "old_path": null,
+     "added": 17,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "emissions",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/emissions/src/main/java/org/matsim/contrib/emissions/utils/HbefaUtils.java",
+     "old_path": null,
+     "added": 58,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "emissions",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/emissions/src/test/java/org/matsim/contrib/emissions/Hbefa41ScenarioCheckerTest.java",
+     "old_path": null,
+     "added": 47,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "emissions",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "contribs/emissions/src/test/java/org/matsim/contrib/emissions/HbefaUtilsTest.java",
+     "old_path": null,
+     "added": 70,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "emissions",
+     "area_kind": "contrib",
+     "kind": "test"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "simei94"
+  },
+  {
+   "number": 5088,
+   "maven_version": "2027.0-PR5088",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5088",
+   "sha": "b4e74493f3d8a8fb6eac492a074287f962cdf452",
+   "merged_at": "2026-07-29T13:49:32+02:00",
+   "is_bot": false,
+   "title": "fix(emissions): handle null values when correcting hbefa technology",
+   "description": "handle null values when correcting hbefa technology",
+   "type": "fix",
+   "scopes": [
+    "emissions"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "emissions",
+     "kind": "contrib",
+     "added": 36,
+     "deleted": 5,
+     "files": 2
+    }
+   ],
+   "added": 36,
+   "deleted": 5,
+   "files_changed": 2,
+   "by_kind": {
+    "main": {
+     "added": 10,
+     "deleted": 2
+    },
+    "test": {
+     "added": 26,
+     "deleted": 3
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/emissions/src/main/java/org/matsim/contrib/emissions/utils/HbefaUtils.java",
+     "old_path": null,
+     "added": 10,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "emissions",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/emissions/src/test/java/org/matsim/contrib/emissions/HbefaUtilsTest.java",
+     "old_path": null,
+     "added": 26,
+     "deleted": 3,
+     "binary": false,
+     "status": "M",
+     "area": "emissions",
+     "area_kind": "contrib",
+     "kind": "test"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "simei94"
+  },
+  {
+   "number": 5089,
+   "maven_version": "2027.0-PR5089",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5089",
+   "sha": "d6001fff404e06c7836dd06f0a7844d53e1a5840",
+   "merged_at": "2026-07-30T11:08:56+02:00",
+   "is_bot": false,
+   "title": "feat(core): per-activity typical durations in CharyparNagelActivityScoring",
+   "description": "per-activity typical durations in CharyparNagelActivityScoring",
+   "type": "feat",
+   "scopes": [
+    "core"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "core",
+     "kind": "core",
+     "added": 399,
+     "deleted": 15,
+     "files": 5
+    },
+    {
+     "area": "vsp",
+     "kind": "contrib",
+     "added": 202,
+     "deleted": 11,
+     "files": 3
+    }
+   ],
+   "added": 601,
+   "deleted": 26,
+   "files_changed": 8,
+   "by_kind": {
+    "main": {
+     "added": 276,
+     "deleted": 26
+    },
+    "test": {
+     "added": 325,
+     "deleted": 0
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/vsp/src/main/java/org/matsim/application/analysis/population/MarginalSumScoringFunction.java",
+     "old_path": null,
+     "added": 20,
+     "deleted": 9,
+     "binary": false,
+     "status": "M",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/vsp/src/main/java/org/matsim/application/analysis/population/VTTSHandler.java",
+     "old_path": null,
+     "added": 76,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/vsp/src/test/java/org/matsim/application/analysis/population/VTTSHandlerPerActivityTypicalDurationTest.java",
+     "old_path": null,
+     "added": 106,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "test"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/scoring/functions/ActivityAttributeTypicalDurationCalculator.java",
+     "old_path": null,
+     "added": 35,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/scoring/functions/ActivityUtilityParameters.java",
+     "old_path": null,
+     "added": 14,
+     "deleted": 0,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/scoring/functions/CharyparNagelActivityScoring.java",
+     "old_path": null,
+     "added": 111,
+     "deleted": 15,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/scoring/functions/TypicalDurationCalculator.java",
+     "old_path": null,
+     "added": 20,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/test/java/org/matsim/core/scoring/functions/CharyparNagelActivityScoringTypicalDurationTest.java",
+     "old_path": null,
+     "added": 219,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "test"
+    }
+   ],
+   "signals": {
+    "io": true
+   },
+   "dependencies": [],
+   "author": "michaz"
+  },
+  {
+   "number": 5090,
+   "maven_version": "2027.0-PR5090",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5090",
+   "sha": "1d8841c0ab6942ff6ec9c96bbc0ed73b117e7e86",
+   "merged_at": "2026-07-30T13:23:24+02:00",
+   "is_bot": false,
+   "title": "feat(carriers): update Jsprit out of the box configuration",
+   "description": "update Jsprit out of the box configuration",
+   "type": "feat",
+   "scopes": [
+    "carriers"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "freight",
+     "kind": "contrib",
+     "added": 13,
+     "deleted": 2,
+     "files": 1
+    },
+    {
+     "area": "small-scale-traffic-generation",
+     "kind": "contrib",
+     "added": 0,
+     "deleted": 0,
+     "files": 3
+    }
+   ],
+   "added": 13,
+   "deleted": 2,
+   "files_changed": 4,
+   "by_kind": {
+    "main": {
+     "added": 13,
+     "deleted": 2
+    },
+    "testdata": {
+     "added": 0,
+     "deleted": 0
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/freight/src/main/java/org/matsim/freight/carriers/jsprit/MatsimJspritFactory.java",
+     "old_path": null,
+     "added": 13,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "freight",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/test/input/org/matsim/commercialDemandGenerationBasic/output_carriers.xml.gz",
+     "old_path": null,
+     "added": 0,
+     "deleted": 0,
+     "binary": true,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "testdata"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/test/input/org/matsim/commercialDemandGenerationBasic/output_events.xml.gz",
+     "old_path": null,
+     "added": 0,
+     "deleted": 0,
+     "binary": true,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "testdata"
+    },
+    {
+     "path": "contribs/small-scale-traffic-generation/test/input/org/matsim/smallScaleCommercialTrafficGeneration/test.output_events.xml.gz",
+     "old_path": null,
+     "added": 0,
+     "deleted": 0,
+     "binary": true,
+     "status": "M",
+     "area": "small-scale-traffic-generation",
+     "area_kind": "contrib",
+     "kind": "testdata"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "rewertvsp"
+  },
+  {
+   "number": 5092,
+   "maven_version": "2027.0-PR5092",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5092",
+   "sha": "1d252d34d62b6037709ecb35f8ea0edc451d3821",
+   "merged_at": "2026-07-31T07:10:13+02:00",
+   "is_bot": false,
+   "title": "fix(Hermes): End Times over 32hrs",
+   "description": "End Times over 32hrs",
+   "type": "fix",
+   "scopes": [
+    "Hermes"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "core",
+     "kind": "core",
+     "added": 4,
+     "deleted": 3,
+     "files": 2
+    }
+   ],
+   "added": 4,
+   "deleted": 3,
+   "files_changed": 2,
+   "by_kind": {
+    "main": {
+     "added": 4,
+     "deleted": 3
+    }
+   },
+   "files": [
+    {
+     "path": "matsim/src/main/java/org/matsim/core/mobsim/hermes/Realm.java",
+     "old_path": null,
+     "added": 3,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    },
+    {
+     "path": "matsim/src/main/java/org/matsim/core/mobsim/hermes/ScenarioImporter.java",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "main"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "jfbischoff"
+  },
+  {
+   "number": 5091,
+   "maven_version": "2027.0-PR5091",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5091",
+   "sha": "36cbb26a8c7415fcd8663c53bbc93d7562c825d4",
+   "merged_at": "2026-07-31T08:30:08+02:00",
+   "is_bot": true,
+   "title": "build(deps): bump the bag-of-cats group across 1 directory with 11 updates",
+   "description": "bump the bag-of-cats group across 1 directory with 11 updates",
+   "type": "build",
+   "scopes": [
+    "deps"
+   ],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "core",
+     "kind": "core",
+     "added": 3,
+     "deleted": 3,
+     "files": 1
+    },
+    {
+     "area": "build",
+     "kind": "infra",
+     "added": 2,
+     "deleted": 2,
+     "files": 1
+    },
+    {
+     "area": "aws",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    },
+    {
+     "area": "hybridsim",
+     "kind": "contrib",
+     "added": 1,
+     "deleted": 1,
+     "files": 1
+    }
+   ],
+   "added": 7,
+   "deleted": 7,
+   "files_changed": 4,
+   "by_kind": {
+    "build": {
+     "added": 7,
+     "deleted": 7
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/aws/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "aws",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "contribs/hybridsim/pom.xml",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "hybridsim",
+     "area_kind": "contrib",
+     "kind": "build"
+    },
+    {
+     "path": "matsim/pom.xml",
+     "old_path": null,
+     "added": 3,
+     "deleted": 3,
+     "binary": false,
+     "status": "M",
+     "area": "core",
+     "area_kind": "core",
+     "kind": "build"
+    },
+    {
+     "path": "pom.xml",
+     "old_path": null,
+     "added": 2,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "build",
+     "area_kind": "infra",
+     "kind": "build"
+    }
+   ],
+   "signals": {},
+   "dependencies": [
+    {
+     "name": "commons-codec:commons-codec",
+     "from": "1.22.0",
+     "to": "1.22.1",
+     "major": false
+    },
+    {
+     "name": "io.github.classgraph:classgraph",
+     "from": "4.8.184",
+     "to": "4.8.186",
+     "major": false
+    },
+    {
+     "name": "com.github.luben:zstd-jni",
+     "from": "1.5.7-11",
+     "to": "1.5.7-12",
+     "major": false
+    },
+    {
+     "name": "org.hibernate.validator:hibernate-validator",
+     "from": "9.1.2.Final",
+     "to": "9.1.3.Final",
+     "major": false
+    },
+    {
+     "name": "org.hibernate.validator:hibernate-validator-annotation-processor",
+     "from": "9.1.2.Final",
+     "to": "9.1.3.Final",
+     "major": false
+    },
+    {
+     "name": "software.amazon.awssdk:bom",
+     "from": "2.49.2",
+     "to": "2.49.6",
+     "major": false
+    },
+    {
+     "name": "io.grpc:grpc-all",
+     "from": "1.83.0",
+     "to": "1.83.1",
+     "major": false
+    },
+    {
+     "name": "io.grpc:grpc-protobuf",
+     "from": "1.83.0",
+     "to": "1.83.1",
+     "major": false
+    },
+    {
+     "name": "io.grpc:grpc-netty",
+     "from": "1.83.0",
+     "to": "1.83.1",
+     "major": false
+    },
+    {
+     "name": "io.grpc:grpc-api",
+     "from": "1.83.0",
+     "to": "1.83.1",
+     "major": false
+    },
+    {
+     "name": "io.grpc:grpc-stub",
+     "from": "1.83.0",
+     "to": "1.83.1",
+     "major": false
+    }
+   ],
+   "author": "dependabot[bot]"
+  },
+  {
+   "number": 5093,
+   "maven_version": "2027.0-PR5093",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5093",
+   "sha": "6a4af5e2bd078334c2ffed09b6e7d77a4c03927d",
+   "merged_at": "2026-07-31T10:03:47+02:00",
+   "is_bot": false,
+   "title": "remoce MatsimFileTypeGuesserSignalsTest.java",
+   "description": "remoce MatsimFileTypeGuesserSignalsTest.java",
+   "type": null,
+   "scopes": [],
+   "conventional": false,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "signals",
+     "kind": "contrib",
+     "added": 0,
+     "deleted": 62,
+     "files": 1
+    }
+   ],
+   "added": 0,
+   "deleted": 62,
+   "files_changed": 1,
+   "by_kind": {
+    "test": {
+     "added": 0,
+     "deleted": 62
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/signals/src/test/java/org/matsim/contrib/io/MatsimFileTypeGuesserSignalsTest.java",
+     "old_path": null,
+     "added": 0,
+     "deleted": 62,
+     "binary": false,
+     "status": "D",
+     "area": "signals",
+     "area_kind": "contrib",
+     "kind": "test"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "jfbischoff"
+  },
+  {
+   "number": 5085,
+   "maven_version": "2027.0-PR5085",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5085",
+   "sha": "e39cace76f4108ea164c1360b455a8457bdaba48",
+   "merged_at": "2026-07-31T10:16:09+02:00",
+   "is_bot": false,
+   "title": "fix: adapt parking search time at zero parking availability and updated co…",
+   "description": "adapt parking search time at zero parking availability and updated co…",
+   "type": "fix",
+   "scopes": [],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "parking",
+     "kind": "contrib",
+     "added": 11,
+     "deleted": 3,
+     "files": 2
+    }
+   ],
+   "added": 11,
+   "deleted": 3,
+   "files_changed": 2,
+   "by_kind": {
+    "main": {
+     "added": 10,
+     "deleted": 2
+    },
+    "test": {
+     "added": 1,
+     "deleted": 1
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/parking/src/main/java/org/matsim/contrib/parking/parkingsearchparameterization/BellochePenaltyFunction.java",
+     "old_path": null,
+     "added": 10,
+     "deleted": 2,
+     "binary": false,
+     "status": "M",
+     "area": "parking",
+     "area_kind": "contrib",
+     "kind": "main"
+    },
+    {
+     "path": "contribs/parking/src/test/java/org/matsim/contrib/parking/parkingsearchparameterization/BellochePenaltyFunctionTest.java",
+     "old_path": null,
+     "added": 1,
+     "deleted": 1,
+     "binary": false,
+     "status": "M",
+     "area": "parking",
+     "area_kind": "contrib",
+     "kind": "test"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "GregorRyb"
+  },
+  {
+   "number": 5086,
+   "maven_version": "2027.0-PR5086",
+   "url": "https://github.com/matsim-org/matsim-libs/pull/5086",
+   "sha": "7ccfa67ac36e8cb56581f782dbc0d2c4389076d7",
+   "merged_at": "2026-07-31T16:43:46+02:00",
+   "is_bot": false,
+   "title": "feat: policies",
+   "description": "policies",
+   "type": "feat",
+   "scopes": [],
+   "conventional": true,
+   "breaking_marker": false,
+   "breaking_text": null,
+   "areas": [
+    {
+     "area": "vsp",
+     "kind": "contrib",
+     "added": 282,
+     "deleted": 0,
+     "files": 1
+    }
+   ],
+   "added": 282,
+   "deleted": 0,
+   "files_changed": 1,
+   "by_kind": {
+    "main": {
+     "added": 282,
+     "deleted": 0
+    }
+   },
+   "files": [
+    {
+     "path": "contribs/vsp/src/main/java/org/matsim/contrib/vsp/scenario/CornerCases.java",
+     "old_path": null,
+     "added": 282,
+     "deleted": 0,
+     "binary": false,
+     "status": "A",
+     "area": "vsp",
+     "area_kind": "contrib",
+     "kind": "main"
+    }
+   ],
+   "signals": {},
+   "dependencies": [],
+   "author": "GregorRyb"
+  }
+ ],
+ "metadata_fetched_at": "2026-12-15T13:45+01:00"
+}

@@ -1,0 +1,608 @@
+{
+  "language": "en",
+  "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
+  "tldr": [
+    "**Breaking changes:** none of the 71 PRs is flagged, yet four break code or outputs: PT passengers produce `PersonEntersPtVehicle`/`PersonLeavesPtVehicle` events instead of `PersonEntersVehicle`/`PersonLeavesVehicle` (#4738), the lifecycle hooks of `MobsimEngine` were renamed (#4820, #4825), and `PopulationUtils.getPersonAttribute`/`putPersonAttribute` were removed (#4001).",
+    "**Events:** the new PT boarding events carry the transit line and route. MATSim's own readers know them; external event parsers and viewers need an update (#4738).",
+    "**Routing:** mode-specific transfer penalties in SwissRailRaptor work (#4397), leg and route travel times agree when access and egress are routed (#4752), and freespeed-teleported modes use the routed path distance (#4731).",
+    "**Population:** `sampleDown` samples each subpopulation separately (#4001).",
+    "**Distributed simulation:** partition messaging was generalised and DRT moves towards DSim support (#4817, #4819, #4773).",
+    "**Commercial traffic:** a default SimWrapper dashboard (#4722)."
+  ],
+  "prs": {
+    "4397": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4730": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4757": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4763": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4764": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4765": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4755": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4759": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4767": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4738": {
+      "impact": "high",
+      "breaking": "yes",
+      "affects": [
+        "Events",
+        "API"
+      ]
+    },
+    "4768": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Refactoring"
+    },
+    "4770": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Docs"
+    },
+    "4727": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "API"
+      ]
+    },
+    "4772": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Tests"
+    },
+    "4773": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4771": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Events"
+      ]
+    },
+    "4776": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4775": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4777": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4778": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4780": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4752": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4782": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "4784": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Config"
+      ],
+      "area": "discrete_mode_choice"
+    },
+    "4731": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Results",
+        "Config"
+      ]
+    },
+    "4786": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4785": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4788": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Performance"
+    },
+    "4722": {
+      "impact": "medium",
+      "breaking": "possible",
+      "affects": [
+        "Output",
+        "API"
+      ]
+    },
+    "4787": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4783": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4789": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4790": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Chore"
+    },
+    "4791": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4796": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Feature"
+    },
+    "4794": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4793": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4799": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4797": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4805": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4802": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4804": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4808": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Fix"
+    },
+    "4812": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4810": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4809": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4813": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Docs"
+    },
+    "4814": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4815": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4817": {
+      "impact": "low",
+      "breaking": "possible",
+      "affects": [
+        "API"
+      ]
+    },
+    "4818": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4811": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4820": {
+      "impact": "medium",
+      "breaking": "yes",
+      "affects": [
+        "API"
+      ],
+      "type_label": "Refactoring"
+    },
+    "4822": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4823": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4821": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4824": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4825": {
+      "impact": "medium",
+      "breaking": "yes",
+      "affects": [
+        "API"
+      ]
+    },
+    "4819": {
+      "impact": "low",
+      "breaking": "possible",
+      "affects": [
+        "API"
+      ]
+    },
+    "4826": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4832": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "4833": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4831": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "4835": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4836": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4001": {
+      "impact": "medium",
+      "breaking": "yes",
+      "affects": [
+        "API",
+        "Results"
+      ]
+    },
+    "4657": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Docs"
+    },
+    "4838": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "4745": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    },
+    "4840": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "4837": {
+      "impact": "medium",
+      "breaking": "possible",
+      "affects": [
+        "Input",
+        "API"
+      ]
+    }
+  },
+  "topics": [
+    {
+      "title": "Core events: PT boardings get their own event types",
+      "prs": [
+        4738,
+        4771
+      ],
+      "summary": "The most consequential change of the month for anyone who reads event files outside MATSim.",
+      "items": [
+        {
+          "pr": 4738,
+          "text": "Passengers entering or leaving a PT vehicle now produce `PersonEntersPtVehicle` and `PersonLeavesPtVehicle` events, which also carry the transit line and route. They replace `PersonEntersVehicle` and `PersonLeavesVehicle` for PT passengers. Java handlers of the base events still receive them, and MATSim's XML and JSON readers know them, but external parsers that select events by type name miss all PT boardings. The PR also makes the building of experienced routes modular."
+        },
+        {
+          "pr": 4771,
+          "text": "`PersonInitializedEvent` carries additional attributes."
+        }
+      ],
+      "action": "Update event parsers and visualisations outside MATSim to handle `PersonEntersPtVehicle` and `PersonLeavesPtVehicle`."
+    },
+    {
+      "title": "Core API: mobsim lifecycle hooks and population utilities",
+      "prs": [
+        4820,
+        4825,
+        4001
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4820,
+          "text": "`MobsimEngine.onPrepareSim()` was renamed to `beforeSim()`, to match `afterSim()`."
+        },
+        {
+          "pr": 4825,
+          "text": "Three days later the hooks moved into the interfaces `BeforeMobsim` and `AfterMobsim`, now called `beforeMobsim()` and `afterMobsim()` with empty defaults; message processing got its own interface. Custom engines that override the old names no longer compile, or are silently no longer called if they lack `@Override`."
+        },
+        {
+          "pr": 4001,
+          "text": "`PopulationUtils.sampleDown(…)` samples each subpopulation separately. The long-deprecated `PopulationUtils.getPersonAttribute(…)` and `putPersonAttribute(…)` were removed."
+        }
+      ],
+      "action": "Rename the lifecycle methods of custom mobsim engines to `beforeMobsim()`/`afterMobsim()`, and read person attributes via `person.getAttributes()`."
+    },
+    {
+      "title": "Routing",
+      "prs": [
+        4397,
+        4752,
+        4731,
+        4730
+      ],
+      "summary": "Four fixes that change routing results.",
+      "items": [
+        {
+          "pr": 4397,
+          "text": "SwissRailRaptor applies mode-specific transfer penalties correctly."
+        },
+        {
+          "pr": 4752,
+          "text": "With access and egress routing, the travel times of leg and route are consistent. Reference results of several tests (bicycle, EV, top-k choices) changed."
+        },
+        {
+          "pr": 4731,
+          "text": "Freespeed-teleported modes use the distance of the routed path. A `beelineDistanceFactor` has no effect for them and now triggers a warning."
+        },
+        {
+          "pr": 4730,
+          "text": "Freespeed teleportation is thread-safe."
+        }
+      ],
+      "action": null
+    },
+    {
+      "title": "Distributed simulation",
+      "prs": [
+        4817,
+        4819,
+        4773,
+        4811,
+        4789
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": null,
+          "text": "Messages between partitions were generalised (#4817), components are notified when agents or vehicles cross partition boundaries (#4819), and DRT moves towards DSim compatibility (#4773). Hazelcast's CP subsystem is no longer used at startup (#4789), and Fory was updated to 0.16 (#4811). The internal DSim classes changed considerably."
+        }
+      ],
+      "action": null
+    },
+    {
+      "title": "Commercial traffic, accidents, SimWrapper",
+      "prs": [
+        4722,
+        4837,
+        4832
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 4722,
+          "text": "A default SimWrapper dashboard for commercial traffic; some analysis classes were renamed."
+        },
+        {
+          "pr": 4837,
+          "text": "Accidents contrib: road types are looked up through enums with English names instead of integer codes, and the run fails for a link type without a mapping."
+        },
+        {
+          "pr": 4832,
+          "text": "Trip and commercial traffic dashboards no longer share their analysis arguments."
+        }
+      ],
+      "action": "Accidents users: check that every link type of the network maps to a road type."
+    }
+  ],
+  "dependencies_note": "JavaFX moved to version 26 (#4809); it is only used by the vsp contrib."
+}

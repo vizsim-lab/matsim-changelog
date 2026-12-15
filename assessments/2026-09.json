@@ -1,0 +1,275 @@
+{
+  "language": "en",
+  "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
+  "tldr": [
+    "**Breaking changes:** none flagged. Users of the distributed simulation must rename `threadScheduling` to `taskScheduling` in the DSim config (#5181); the small-scale commercial traffic generation exposes fewer public classes (#5152).",
+    "**Network change events:** several change events on the same link with the same start time are all kept; before, the last one replaced the others (#5153).",
+    "**Fixes with effect on results:** decongestion pricing charges tolls by link enter time (#5176).",
+    "**DRT:** min-cost-flow rebalancing is faster and can cap the relocation distance (#5156).",
+    "**Distributed simulation:** configurable idle strategy, faster modules and partitioning after the first routing (#5150, #5189, #5167)."
+  ],
+  "prs": {
+    "5150": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Config"
+      ]
+    },
+    "5148": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5149": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5144": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5156": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Config"
+      ]
+    },
+    "5152": {
+      "impact": "low",
+      "breaking": "possible",
+      "affects": [
+        "API"
+      ]
+    },
+    "5155": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5158": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5153": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "5159": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5163": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Input"
+      ]
+    },
+    "5164": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5166": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5167": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": []
+    },
+    "5169": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "API"
+      ]
+    },
+    "5175": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5174": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5173": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5176": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": [
+        "Results"
+      ]
+    },
+    "5178": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [],
+      "type_label": "Docs"
+    },
+    "5179": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5177": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Build"
+      ]
+    },
+    "5181": {
+      "impact": "low",
+      "breaking": "possible",
+      "affects": [
+        "Config"
+      ],
+      "type_label": "Refactoring"
+    },
+    "5185": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ],
+      "type_label": "Fix"
+    },
+    "5189": {
+      "impact": "medium",
+      "breaking": "no",
+      "affects": []
+    },
+    "5193": {
+      "impact": "low",
+      "breaking": "no",
+      "affects": [
+        "Output"
+      ]
+    }
+  },
+  "topics": [
+    {
+      "title": "Core fixes with effect on results",
+      "prs": [
+        5153,
+        5176
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 5153,
+          "text": "Network change events are kept even when several on the same link share a start time. Before, a second event at the same second replaced the first; the run then failed or, worse, kept invalid link values such as a lane count of zero at all times."
+        },
+        {
+          "pr": 5176,
+          "text": "Decongestion pricing charges tolls by link enter time, the same time base on which congestion is measured; before, the link leave time was used."
+        }
+      ],
+      "action": "Scenarios with several network change events per link and start time should be rerun."
+    },
+    {
+      "title": "DRT rebalancing",
+      "prs": [
+        5156
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 5156,
+          "text": "Min-cost-flow rebalancing builds its transport problem faster. New parameter `maxRelocationDistance` limits the straight-line distance of relocations; it is unlimited by default."
+        }
+      ],
+      "action": null
+    },
+    {
+      "title": "Distributed simulation",
+      "prs": [
+        5150,
+        5181,
+        5189,
+        5167
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 5150,
+          "text": "The idle strategy of the thread pool can be configured; `BusyThreadpool` was renamed to `DSimThreadpool`."
+        },
+        {
+          "pr": 5181,
+          "text": "The DSim config parameter `threadScheduling` is now `taskScheduling` (values `eager`, `backoff`)."
+        },
+        {
+          "pr": 5189,
+          "text": "Several modules were sped up for DSim, and partitioning happens in the first iteration after the population has been routed."
+        },
+        {
+          "pr": 5167,
+          "text": "The message type registry was separated from serialization."
+        }
+      ],
+      "action": "Rename `threadScheduling` to `taskScheduling` in DSim configs."
+    },
+    {
+      "title": "Small-scale commercial traffic and samples",
+      "prs": [
+        5152,
+        5193,
+        5185
+      ],
+      "summary": null,
+      "items": [
+        {
+          "pr": 5152,
+          "text": "Maintenance: fewer public classes and methods, renamed variables and methods, more documentation."
+        },
+        {
+          "pr": 5193,
+          "text": "Sample size labels in file names are created by `PopulationUtils.getSampleLabel(…)` (for example `0.1pct` for a 0.1 percent sample) and used consistently."
+        }
+      ],
+      "action": null
+    }
+  ],
+  "dependencies_note": null
+}
