@@ -1,6 +1,6 @@
 # matsim-libs change digest: Q4 2026 (October – December 2026) (preliminary)
 
-> **Preliminary.** Quarter in progress: December is covered up to Dec 15, 2026, 13:37 CET. The final report follows after the quarter ends.
+> **Preliminary.** Quarter in progress: this report covers merges up to Dec 15, 2026, 13:37 CET. The final report follows after the quarter ends.
 
 `main` up to `dc8fc22` · generated Dec 15, 2026
 

@@ -20,7 +20,7 @@ import io
 import json
 import sys
 from collections import defaultdict
-from datetime import datetime
+from datetime import datetime, timedelta
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -51,11 +51,15 @@ def month_name(month: str, fmt: str = "%B") -> str:
 
 
 def load(quarter: str) -> tuple[list[dict], dict]:
-    months = []
+    """Months of the quarter that have a report. Trailing months may be missing (quarter in progress)."""
+    months, missing = [], []
     for m in quarter_months(quarter):
         data_file = ROOT / "reports" / m / "data.json"
         if not data_file.exists():
-            raise SystemExit(f"missing {data_file.relative_to(ROOT)}: create the monthly report first")
+            missing.append(m)
+            continue
+        if missing:
+            raise SystemExit(f"missing reports/{missing[0]}/data.json: create the monthly report first")
         data = json.loads(data_file.read_text(encoding="utf-8"))
         a_file = ROOT / "assessments" / f"{m}.json"
         a = json.loads(a_file.read_text(encoding="utf-8")) if a_file.exists() else {}
@@ -63,6 +67,8 @@ def load(quarter: str) -> tuple[list[dict], dict]:
         for p in prs:
             p["month"] = m
         months.append({"month": m, "data": data, "a": a, "prs": prs, "s": R.stats(prs)})
+    if not months:
+        raise SystemExit(f"no monthly report for {quarter} yet")
     q_file = ROOT / "assessments" / f"{quarter}.json"
     qa = json.loads(q_file.read_text(encoding="utf-8")) if q_file.exists() else {}
     return months, qa
@@ -91,15 +97,20 @@ def check(months: list[dict], qa: dict, strict: bool) -> list[str]:
 
 def quarter_info(quarter: str, months: list[dict], site: str) -> dict:
     year, q = quarter.split("-Q")
+    all_months = quarter_months(quarter)
     last = months[-1]["data"]
-    prelim = [m for m in months if m["data"].get("preliminary")]
     generated = max(m["data"]["generated_at"] for m in months)
+    preliminary = bool(last.get("preliminary")) or len(months) < len(all_months)
+    if last.get("preliminary"):  # covered up to the time of the preliminary run
+        covered = R.long_date(last["generated_at"], with_time=True)
+    else:  # covered up to the end of the last reported month
+        covered = R.long_date((datetime.fromisoformat(last["until"]) - timedelta(days=1)).isoformat())
     return {
-        "quarter": quarter, "label": f"Q{q} {year}",
-        "span": f"{month_name(months[0]['month'])} – {month_name(months[-1]['month'])} {year}",
+        "quarter": quarter, "label": f"Q{q} {year}", "all_months": all_months,
+        "span": f"{month_name(all_months[0])} – {month_name(all_months[-1])} {year}",
         "repo": last["repo"], "last_commit": last.get("last_commit") or last["head"],
         "since": months[0]["data"]["since"], "until": last["until"],
-        "preliminary": bool(prelim), "prelim_month": prelim[0]["month"] if prelim else None,
+        "preliminary": preliminary, "covered": covered,
         "generated_at": generated, "site": site.rstrip("/"),
     }
 
@@ -113,6 +124,13 @@ def months_table(months: list[dict], info: dict) -> Table:
     heads = ["Month", "PRs", "Contributors", "Lines +/−", "Breaking (flagged)", "Possible", "Monthly report"]
     right = {"PRs", "Contributors", "Lines +/−", "Breaking (flagged)", "Possible"}
     rows = [[Paragraph(h, R.ST["th_r"] if h in right else R.ST["th"]) for h in heads]]
+    reported = {m["month"] for m in months}
+    for name in info["all_months"]:
+        if name not in reported:
+            dash = '<font color="#5c5c5c">–</font>'
+            rows.append([Paragraph(f'<b>{month_name(name)}</b> <font size="6.8" color="#5c5c5c">no report yet</font>',
+                                   R.ST["td"])] + [Paragraph(dash, R.ST["td_r"]) for _ in range(5)]
+                        + [Paragraph(dash, R.ST["td"])])
     for m in months:
         s = m["s"]
         label = f"<b>{month_name(m['month'])}</b>"
@@ -129,6 +147,10 @@ def months_table(months: list[dict], info: dict) -> Table:
             Paragraph(f'<a href="{report_url(info, m["month"], "pdf")}" color="{R.LINK}">PDF</a> · '
                       f'<a href="{report_url(info, m["month"], "md")}" color="{R.LINK}">Markdown</a>', R.ST["td"]),
         ])
+    order = {name: i for i, name in enumerate(info["all_months"])}
+    head, body = rows[:1], rows[1:]
+    keys = [n for n in info["all_months"] if n not in reported] + [m["month"] for m in months]
+    rows = head + [r for _, r in sorted(zip(keys, body), key=lambda kr: order[kr[0]])]
     widths = [42 * mm, 13 * mm, 21 * mm, 33 * mm, 27 * mm, 16 * mm, 0]
     widths[-1] = R.CONTENT_W - sum(widths[:-1])
     t = Table(rows, colWidths=widths)
@@ -142,9 +164,8 @@ def months_table(months: list[dict], info: dict) -> Table:
 
 def preliminary_banner(info: dict) -> Table:
     pill = R.Badge("PRELIMINARY", colors.HexColor(R.WARNING), R.TEXT, width=24 * mm, size=7.4)
-    text = Paragraph(f"Quarter in progress: {month_name(info['prelim_month'])} is covered up to "
-                     f"{R.long_date(info['generated_at'], with_time=True)}. The final quarterly report follows "
-                     "after the end of the quarter.", R.ST["banner"])
+    text = Paragraph(f"Quarter in progress: this report covers merges up to {info['covered']}. The final quarterly "
+                     "report follows after the end of the quarter.", R.ST["banner"])
     t = Table([[pill, text]], colWidths=[27 * mm, R.CONTENT_W - 27 * mm])
     t.setStyle(TableStyle([("VALIGN", (0, 0), (-1, -1), "MIDDLE"),
                            ("BACKGROUND", (0, 0), (-1, -1), colors.HexColor("#fff7e3")),
@@ -276,7 +297,8 @@ def lib_name(e: dict) -> str:
 
 
 def method_points(info: dict, qa: dict, months: list[dict]) -> list[str]:
-    names = ", ".join(month_name(m["month"]) for m in months)
+    names = ", ".join(month_name(m["month"]) for m in months).rsplit(", ", 1)
+    names = " and ".join(names)
     pts = [
         f"<b>Source:</b> the monthly digests for {names}, which list every merged pull request with area, type, "
         "impact, breaking status and changed lines, and explain the legend in full. Lines include tests.",
@@ -290,8 +312,7 @@ def method_points(info: dict, qa: dict, months: list[dict]) -> list[str]:
         pts.append(f"<b>Assessments and texts:</b> {html.escape(by)}. Generated automatically; check the linked PR "
                    "before relying on a statement.")
     if info["preliminary"]:
-        pts.append(f"<b>Preliminary:</b> {month_name(info['prelim_month'])} is not over yet. The final report "
-                   "replaces this one.")
+        pts.append("<b>Preliminary:</b> the quarter is not over yet. The final report replaces this one.")
     return pts
 
 
@@ -381,8 +402,8 @@ def build_md(info: dict, months: list[dict], qa: dict) -> str:
     L = [f"# matsim-libs change digest: {info['label']} ({info['span']})"
          + (" (preliminary)" if info["preliminary"] else ""), ""]
     if info["preliminary"]:
-        L += [f"> **Preliminary.** Quarter in progress: {month_name(info['prelim_month'])} is covered up to "
-              f"{R.long_date(info['generated_at'], with_time=True)}. The final report follows after the quarter ends.", ""]
+        L += [f"> **Preliminary.** Quarter in progress: this report covers merges up to {info['covered']}. "
+              "The final report follows after the quarter ends.", ""]
     L += [f"`main` up to `{info['last_commit'][:7]}` · generated {R.long_date(info['generated_at'])}", "",
           f"**{s['n']}** merged PRs · **{len(s['authors'])}** contributors · "
           f"**+{R.num(s['added'])} / −{R.num(s['deleted'])}** lines · "
@@ -390,7 +411,12 @@ def build_md(info: dict, months: list[dict], qa: dict) -> str:
           f"**{len(s['possible'])}** possibly breaking", "",
           "| Month | PRs | Contributors | Lines +/− | Breaking (flagged) | Possible | Monthly report |",
           "|---|---:|---:|---:|---:|---:|---|"]
-    for m in months:
+    by_month = {m["month"]: m for m in months}
+    for name in info["all_months"]:
+        if name not in by_month:
+            L.append(f"| {month_name(name)} (no report yet) | – | – | – | – | – | – |")
+            continue
+        m = by_month[name]
         ms = m["s"]
         label = month_name(m["month"]) + (" (preliminary)" if m["data"].get("preliminary") else "")
         L.append(f"| {label} | {ms['n']} | {len(ms['authors'])} | +{R.num(ms['added'])} / −{R.num(ms['deleted'])} | "

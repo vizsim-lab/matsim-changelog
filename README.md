@@ -44,10 +44,11 @@ replaced by the final version after the period ends.
 
 ## Schedule
 
-- **1st of each month:** final report for the previous month. On January 1,
-  April 1, July 1 and October 1 also the final report for the previous quarter.
-- **15th of each month:** preliminary report for the running month, and a
-  preliminary report for the running quarter.
+- **1st of each month:** final report for the previous month, and the
+  quarterly report of its quarter (final on January 1, April 1, July 1 and
+  October 1, otherwise preliminary).
+- **15th of each month:** preliminary report for the running month, and the
+  preliminary report of the running quarter.
 
 The reports are currently produced by a scheduled Claude task that runs the
 steps below, reviews the diffs and commits the result. The workflow
