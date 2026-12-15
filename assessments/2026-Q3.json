@@ -2,7 +2,7 @@
  "language": "en",
  "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
  "highlights": [
-  "**Breaking changes:** two confirmed, one of them flagged: the OSM bicycle reader stores the `bicycle=*` access value in the link attribute `bicycle` instead of `bike` (#5066), and custom least-cost path calculators must implement `setNoPathBehavior(…)` (#4894). Nine more are possible, mostly in the access to scoring parameters and in the commercial traffic tools.",
+  "**Breaking changes:** four, one of them flagged: the OSM bicycle reader stores the `bicycle=*` access value in the link attribute `bicycle` instead of `bike` (#5066), custom least-cost path calculators must implement `setNoPathBehavior(…)` (#4894), `counts-from-bast` writes a directory instead of a file (#5110), and the small-scale commercial traffic generation dropped two command-line options (#5103). Seven more are possible, mostly in the access to scoring parameters.",
   "**Scoring:** scoring parameter sets per subpopulation got clearer accessors and stricter VSP checks (#5115, #5116, #5120), and typical durations can be set per activity (#5089).",
   "**DRT:** service times, stop networks and service areas can depend on the time of day (#5143); walk distances of all constraint sets take effect (#5142); rebalancing is faster (#5156).",
   "**Fixes with effect on results:** BASt counts were shifted by one hour (#5109), network change events with the same start time on a link got lost (#5153), and decongestion tolls used the link leave time (#5176).",
@@ -23,12 +23,10 @@
  },
  "notable": {
   "5143": "Time-dependent DRT service: booking windows, each optionally with its own stop network and service area.",
-  "5115": "New accessors for scoring parameters per subpopulation; `getModes()` and `getScoringParametersPerSubpopulation()` are deprecated.",
   "5089": "Per-activity typical durations in the Charypar-Nagel activity scoring, from the activity attribute `typicalDuration`.",
   "5109": "Counts from BASt were shifted by one hour; they now use hours 0 to 23.",
   "5153": "All network change events on a link with the same start time are kept; before, runs failed or used invalid link values.",
   "5176": "Decongestion pricing charges tolls by link enter time instead of link leave time.",
-  "5156": "Faster min-cost-flow rebalancing in DRT, with an optional `maxRelocationDistance`.",
-  "5189": "Several DSim modules were sped up; partitioning happens after the first routing."
+  "5156": "Faster min-cost-flow rebalancing in DRT, with an optional `maxRelocationDistance`."
  }
 }

@@ -21,7 +21,7 @@
 | [#4830](https://github.com/matsim-org/matsim-libs/pull/4830) | core | implement pipeline and first implementation for a ScenarioChecker | Feature | Medium | Possible | API | +418 / −84 | Apr 2 |
 | [#4854](https://github.com/matsim-org/matsim-libs/pull/4854) | core | Correctly register global event handlers in distributed setup | Fix | Low | – | – | +83 / −5 | Apr 10 |
 | [#4860](https://github.com/matsim-org/matsim-libs/pull/4860) | core | Add initial config to output | Feature | Low | – | Output | +5 / −1 | Apr 14 |
-| [#4859](https://github.com/matsim-org/matsim-libs/pull/4859) | core | Implement customizable, time dependend CH router | Feature | High | – | Config, Results | +13,282 / −305 | Apr 14 |
+| [#4859](https://github.com/matsim-org/matsim-libs/pull/4859) | core | Implement customizable, time dependend CH router | Feature | Medium | – | Config, Results | +13,282 / −305 | Apr 14 |
 | [#4866](https://github.com/matsim-org/matsim-libs/pull/4866) | core | Scan class graph only once | Refactoring | Low | – | – | +46 / −55 | Apr 16 |
 | [#4863](https://github.com/matsim-org/matsim-libs/pull/4863) | core | Comment in trip dashboard | Docs | Low | – | – | +49 / −20 | Apr 16 |
 | [#4873](https://github.com/matsim-org/matsim-libs/pull/4873) | core | Bump Fory from 0.16 to 0.17. | Other | Low | – | Build | +30 / −25 | Apr 21 |

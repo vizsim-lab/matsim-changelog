@@ -8,8 +8,8 @@
  "contributors": 9,
  "added": 10932,
  "deleted": 1598,
- "breaking": 2,
+ "breaking": 1,
  "breaking_flagged": 0,
- "possible": 0,
+ "possible": 1,
  "assessed": true
 }

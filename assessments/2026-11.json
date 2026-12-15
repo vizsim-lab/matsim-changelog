@@ -1,511 +1,511 @@
 {
-  "language": "en",
-  "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
-  "tldr": [
-    "**Breaking changes:** none of the 46 PRs is flagged as breaking, but three break existing code or configs: DSim rejects a storage capacity factor that differs from the flow capacity factor (#5249), the deprecated `PromisedPickupTimeWindowDrtOfferAcceptor` is gone (#5253), and the freight logistics API was reworked (#5297).",
-    "**DRT:** the busiest area with 15 PRs in drt and drt-extensions: stop candidates for prebooked requests (#5264, #5237), a minimum trip distance (#5247), pickup/dropoff area restrictions (#5261), and fixes to slack computation and prebooking that change dispatching results (#5255, #5256, #5268).",
-    "**Analysis and SimWrapper:** an impact analysis joins the default SimWrapper dashboards (#5245), a VTTS dashboard was added (#5250), and a new command writes trips and legs CSVs from a finished run (#5260).",
-    "**Core:** `NetworkCleaner` no longer adds `car` to links when turn restrictions are present (#5241), and Guice now ships without its outdated shaded ASM, which fixes errors with newer class file formats (#5242).",
-    "**Railsim, OSM and EV:** two railsim fixes and a speed-up (#5273, #5276, #5278); the OSM bicycle reader now builds bike-reverse links correctly (#5300); EV charging is aligned to the charge time step (#5235)."
-  ],
-  "prs": {
-    "5241": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Input",
-        "Results"
-      ]
-    },
-    "5242": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Build"
-      ],
-      "type_label": "Build"
-    },
-    "5246": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [],
-      "type_label": "Docs"
-    },
-    "5221": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Config"
-      ]
-    },
-    "5248": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5251": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": []
-    },
-    "5252": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": []
-    },
-    "5247": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Config"
-      ]
-    },
-    "5249": {
-      "impact": "medium",
-      "breaking": "yes",
-      "affects": [
-        "Config"
-      ]
-    },
-    "5254": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": []
-    },
-    "5253": {
-      "impact": "low",
-      "breaking": "yes",
-      "affects": [
-        "API"
-      ]
-    },
-    "5233": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": []
-    },
-    "5250": {
-      "impact": "medium",
-      "breaking": "possible",
-      "affects": [
-        "Output",
-        "API"
-      ]
-    },
-    "5260": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Output"
-      ]
-    },
-    "5256": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5237": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Events"
-      ]
-    },
-    "5255": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5261": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Config"
-      ]
-    },
-    "5269": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5279": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5291": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5280": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5273": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5294": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": []
-    },
-    "5235": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Events",
-        "Results"
-      ]
-    },
-    "5300": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Input"
-      ]
-    },
-    "5292": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5302": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [],
-      "type_label": "Tests"
-    },
-    "5304": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": []
-    },
-    "5305": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Input"
-      ],
-      "type_label": "Fix"
-    },
-    "5297": {
-      "impact": "medium",
-      "breaking": "yes",
-      "affects": [
-        "API",
-        "Results"
-      ]
-    },
-    "5308": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5296": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Build"
-      ]
-    },
-    "5307": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "API"
-      ]
-    },
-    "5268": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5311": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Build"
-      ]
-    },
-    "5264": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Config"
-      ]
-    },
-    "5276": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5314": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Build"
-      ]
-    },
-    "5312": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": []
-    },
-    "5278": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": []
-    },
-    "5315": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": []
-    },
-    "5318": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": []
-    },
-    "5245": {
-      "impact": "medium",
-      "breaking": "possible",
-      "affects": [
-        "Output",
-        "Config",
-        "API"
-      ]
-    },
-    "5320": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": []
-    },
-    "5303": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Build"
-      ]
-    }
+ "language": "en",
+ "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
+ "tldr": [
+  "**Breaking changes:** none of the 46 PRs is flagged as breaking, but two break existing code: the deprecated `PromisedPickupTimeWindowDrtOfferAcceptor` is gone (#5253), and the freight logistics API was reworked (#5297). In addition, DSim now rejects a storage capacity factor that differs from the flow capacity factor (#5249).",
+  "**DRT:** the busiest area with 15 PRs in drt and drt-extensions: stop candidates for prebooked requests (#5264, #5237), a minimum trip distance (#5247), pickup/dropoff area restrictions (#5261), and fixes to slack computation and prebooking that change dispatching results (#5255, #5256, #5268).",
+  "**Analysis and SimWrapper:** an impact analysis joins the default SimWrapper dashboards (#5245), a VTTS dashboard was added (#5250), and a new command writes trips and legs CSVs from a finished run (#5260).",
+  "**Core:** `NetworkCleaner` no longer adds `car` to links when turn restrictions are present (#5241), and Guice now ships without its outdated shaded ASM, which fixes errors with newer class file formats (#5242).",
+  "**Railsim, OSM and EV:** two railsim fixes and a speed-up (#5273, #5276, #5278); the OSM bicycle reader now builds bike-reverse links correctly (#5300); EV charging is aligned to the charge time step (#5235)."
+ ],
+ "prs": {
+  "5241": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Input",
+    "Results"
+   ]
   },
-  "topics": [
+  "5242": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ],
+   "type_label": "Build"
+  },
+  "5246": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [],
+   "type_label": "Docs"
+  },
+  "5221": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Config"
+   ]
+  },
+  "5248": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5251": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5252": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5247": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Config"
+   ]
+  },
+  "5249": {
+   "impact": "low",
+   "breaking": "possible",
+   "affects": [
+    "Config"
+   ]
+  },
+  "5254": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5253": {
+   "impact": "low",
+   "breaking": "yes",
+   "affects": [
+    "API"
+   ]
+  },
+  "5233": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5250": {
+   "impact": "medium",
+   "breaking": "possible",
+   "affects": [
+    "Output",
+    "API"
+   ]
+  },
+  "5260": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Output"
+   ]
+  },
+  "5256": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5237": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Events"
+   ]
+  },
+  "5255": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5261": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Config"
+   ]
+  },
+  "5269": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5279": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5291": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5280": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5273": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5294": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5235": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Events",
+    "Results"
+   ]
+  },
+  "5300": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Input"
+   ]
+  },
+  "5292": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5302": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [],
+   "type_label": "Tests"
+  },
+  "5304": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5305": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Input"
+   ],
+   "type_label": "Fix"
+  },
+  "5297": {
+   "impact": "medium",
+   "breaking": "yes",
+   "affects": [
+    "API",
+    "Results"
+   ]
+  },
+  "5308": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5296": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ]
+  },
+  "5307": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "API"
+   ]
+  },
+  "5268": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5311": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ]
+  },
+  "5264": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Config"
+   ]
+  },
+  "5276": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5314": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ]
+  },
+  "5312": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5278": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5315": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5318": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5245": {
+   "impact": "medium",
+   "breaking": "possible",
+   "affects": [
+    "Output",
+    "Config",
+    "API"
+   ]
+  },
+  "5320": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5303": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ]
+  }
+ },
+ "topics": [
+  {
+   "title": "DRT: stop candidates, new constraints, prebooking fixes",
+   "prs": [
+    5264,
+    5237,
+    5247,
+    5261,
+    5255,
+    5256,
+    5268,
+    5269,
+    5253
+   ],
+   "summary": "Most of the month's work went into DRT. Prebooked requests can now choose among several stops, and several fixes change dispatching results.",
+   "items": [
     {
-      "title": "DRT: stop candidates, new constraints, prebooking fixes",
-      "prs": [
-        5264,
-        5237,
-        5247,
-        5261,
-        5255,
-        5256,
-        5268,
-        5269,
-        5253
-      ],
-      "summary": "Most of the month's work went into DRT. Prebooked requests can now choose among several stops, and several fixes change dispatching results.",
-      "items": [
-        {
-          "pr": 5264,
-          "text": "Prebooked requests can be served at one of several candidate stops (`maxStopCandidates`, default 1 = unchanged). Access/egress facility finders return the preferred stops plus alternatives."
-        },
-        {
-          "pr": 5237,
-          "text": "The insertion search evaluates stop candidates as request variants. `PassengerRequestScheduledEvent` gains the attributes `pickupLink` and `dropoffLink`."
-        },
-        {
-          "pr": 5247,
-          "text": "New constraint `minimumTripDistance` (beeline between access and egress link, default 0 = off): routing returns no DRT route for shorter trips."
-        },
-        {
-          "pr": 5261,
-          "text": "New optional `pickupDropoffRestriction`: pickup and/or dropoff must lie inside the service area, for door-to-door and stop-based service. Rebalancing takes it into account."
-        },
-        {
-          "pr": 5255,
-          "text": "Slack computation: the ride-duration slack of a request now limits only insertions after its pickup, and the reported slack of late vehicles is capped at 0. Both previously rejected feasible insertions, so results of runs with ride-duration limits or late vehicles can change."
-        },
-        {
-          "pr": null,
-          "text": "Prebooking fixes: group members are identified on the booked leg (#5256), a prebooked request submitted in the departure time step no longer gets a duplicate immediate request (#5268), and a vehicle waits for the earliest start before a pickup at the end of its current drive (#5269)."
-        },
-        {
-          "pr": 5253,
-          "text": "**Breaking (not flagged):** the deprecated `PromisedPickupTimeWindowDrtOfferAcceptor` was removed."
-        }
-      ],
-      "action": "Replace `PromisedPickupTimeWindowDrtOfferAcceptor` if you still use it. Expect changed DRT results where ride-duration limits apply or vehicles run late."
+     "pr": 5264,
+     "text": "Prebooked requests can be served at one of several candidate stops (`maxStopCandidates`, default 1 = unchanged). Access/egress facility finders return the preferred stops plus alternatives."
     },
     {
-      "title": "DRT shifts and operation facilities",
-      "prs": [
-        5291,
-        5279,
-        5280,
-        5292,
-        5308,
-        5315,
-        5312
-      ],
-      "summary": "Fixes for shift-based DRT (drt-extensions) and the reservation logic of operation facilities in the common contrib.",
-      "items": [
-        {
-          "pr": 5291,
-          "text": "Vehicles of ending shifts can be reused for follow-up shifts. With the default look-ahead settings this never happened before."
-        },
-        {
-          "pr": null,
-          "text": "Shift ends check facility availability up to the vehicle's service end as an absolute time (#5279), and the reservation of a vehicle waiting at a facility is shortened to its next shift start (#5280)."
-        },
-        {
-          "pr": null,
-          "text": "Reservations: an overlap with a shared end time is detected, and reservations are counted by peak occupancy (#5292); the buffer time pads stored reservations, so back-to-back reservations conflict as intended (#5308)."
-        },
-        {
-          "pr": null,
-          "text": "Speed-ups: bounded facility search and less frequent shift break updates (#5315), H3 zone lookups without creating ids (#5312)."
-        }
-      ],
-      "action": null
+     "pr": 5237,
+     "text": "The insertion search evaluates stop candidates as request variants. `PassengerRequestScheduledEvent` gains the attributes `pickupLink` and `dropoffLink`."
     },
     {
-      "title": "Analysis and SimWrapper",
-      "prs": [
-        5245,
-        5250,
-        5260
-      ],
-      "summary": "Three additions for analysing runs. One of them changes what every run with the SimWrapper default dashboards produces.",
-      "items": [
-        {
-          "pr": 5245,
-          "text": "New impact analysis with its own SimWrapper dashboard, now part of the default dashboards. New global options `defaultDelimiter` (default `;`) and `baseCasePathName` for comparing against a base case. The constructor of `ImpactAnalysisDashboard` changed."
-        },
-        {
-          "pr": 5250,
-          "text": "VTTS analysis with a SimWrapper dashboard (vsp contrib). Several existing analysis classes, e.g. `AgentWiseComparisonKN` and `AddVttsEtcToActivities`, moved to the sub-package `org.matsim.application.analysis.population.kn`."
-        },
-        {
-          "pr": 5260,
-          "text": "New command `write-trips-and-legs` writes the trips and legs CSVs from the output files of a finished run, without a config."
-        }
-      ],
-      "action": "Runs with the SimWrapper default dashboards now produce an additional impact analysis dashboard. Update imports of the moved analysis classes."
+     "pr": 5247,
+     "text": "New constraint `minimumTripDistance` (beeline between access and egress link, default 0 = off): routing returns no DRT route for shorter trips."
     },
     {
-      "title": "Core and DSim",
-      "prs": [
-        5241,
-        5242,
-        5249,
-        5248,
-        5307,
-        5305
-      ],
-      "summary": null,
-      "items": [
-        {
-          "pr": 5241,
-          "text": "`NetworkCleaner` with turn restrictions no longer adds `car` to links that did not allow it, and it keeps `disallowedNextLinks` in cyclic graphs."
-        },
-        {
-          "pr": 5242,
-          "text": "Guice is now used in its `classes` variant, with ASM 9.10.1 provided separately, because the ASM bundled with Guice failed on newer class file formats. This changes the dependency tree of downstream projects."
-        },
-        {
-          "pr": 5249,
-          "text": "**Breaking (not flagged):** DSim rejects configs whose storage capacity factor differs from the flow capacity factor. DSim ignored the storage capacity factor so far; such configs now fail at startup."
-        },
-        {
-          "pr": 5248,
-          "text": "DSim handles stuck vehicles and blocked buffers like the QSim. A new test compares the link dynamics of both on a sampled corridor."
-        },
-        {
-          "pr": null,
-          "text": "Smaller: `ControllerUtils.createAdhocInjector` accepts overriding modules (#5307), and file endings are also recognised in upper case (#5305)."
-        }
-      ],
-      "action": "DSim configs: set `storageCapacityFactor` equal to `flowCapacityFactor`."
+     "pr": 5261,
+     "text": "New optional `pickupDropoffRestriction`: pickup and/or dropoff must lie inside the service area, for door-to-door and stop-based service. Rebalancing takes it into account."
     },
     {
-      "title": "Freight: logistics maintenance",
-      "prs": [
-        5297,
-        5320,
-        5251,
-        5252
-      ],
-      "summary": "A large clean-up of the logistics package, plus documentation and test work.",
-      "items": [
-        {
-          "pr": 5297,
-          "text": "Remaining \"solution\" names became LogisticChain names, `ForwardLogisticChainSchedulerImpl` was removed, and many signatures changed. Fixes: shipments are loaded with the pickup service time and unloaded with the delivery service time, and `LSPImpl.copyPlan` sets the LSP back-pointer and copies chain attributes."
-        },
-        {
-          "pr": null,
-          "text": "Logging instead of `System.out` (#5320), Javadoc for the logistics package (#5251) and test clean-up (#5252)."
-        }
-      ],
-      "action": "Code that uses the logistics API must be adapted. Logistics results can shift because of the service-time fix."
+     "pr": 5255,
+     "text": "Slack computation: the ride-duration slack of a request now limits only insertions after its pickup, and the reported slack of late vehicles is capped at 0. Both previously rejected feasible insertions, so results of runs with ride-duration limits or late vehicles can change."
     },
     {
-      "title": "Railsim, OSM, EV, parking",
-      "prs": [
-        5273,
-        5276,
-        5278,
-        5300,
-        5235,
-        5221
-      ],
-      "summary": null,
-      "items": [
-        {
-          "pr": null,
-          "text": "Railsim: the tail keeps its overshoot at link boundaries (#5273), and trains no longer brake for a phantom stop at the end of the reserved window (#5276). #5278 stops a search that walked the whole route at every link change."
-        },
-        {
-          "pr": 5300,
-          "text": "OSM bicycle reader: for ways with `oneway:bicycle=no` or `cycleway=opposite*`, the bike-reverse link now gets its own callback and geometry instead of a copy of the forward link. Networks generated this way change."
-        },
-        {
-          "pr": 5235,
-          "text": "EV: charging is now triggered at time steps that are multiples of `chargeTimeStep`, one second later than before."
-        },
-        {
-          "pr": 5221,
-          "text": "Parking: new `ParkingSearchParameterizationModule` for parking search times, configurable per vehicle mode."
-        }
-      ],
-      "action": "Regenerate bicycle networks from OSM if you rely on bike-reverse links."
+     "pr": null,
+     "text": "Prebooking fixes: group members are identified on the booked leg (#5256), a prebooked request submitted in the departure time step no longer gets a duplicate immediate request (#5268), and a vehicle waits for the earliest start before a pickup at the end of its current drive (#5269)."
+    },
+    {
+     "pr": 5253,
+     "text": "**Breaking (not flagged):** the deprecated `PromisedPickupTimeWindowDrtOfferAcceptor` was removed."
     }
-  ],
-  "dependencies_note": null
+   ],
+   "action": "Replace `PromisedPickupTimeWindowDrtOfferAcceptor` if you still use it. Expect changed DRT results where ride-duration limits apply or vehicles run late."
+  },
+  {
+   "title": "DRT shifts and operation facilities",
+   "prs": [
+    5291,
+    5279,
+    5280,
+    5292,
+    5308,
+    5315,
+    5312
+   ],
+   "summary": "Fixes for shift-based DRT (drt-extensions) and the reservation logic of operation facilities in the common contrib.",
+   "items": [
+    {
+     "pr": 5291,
+     "text": "Vehicles of ending shifts can be reused for follow-up shifts. With the default look-ahead settings this never happened before."
+    },
+    {
+     "pr": null,
+     "text": "Shift ends check facility availability up to the vehicle's service end as an absolute time (#5279), and the reservation of a vehicle waiting at a facility is shortened to its next shift start (#5280)."
+    },
+    {
+     "pr": null,
+     "text": "Reservations: an overlap with a shared end time is detected, and reservations are counted by peak occupancy (#5292); the buffer time pads stored reservations, so back-to-back reservations conflict as intended (#5308)."
+    },
+    {
+     "pr": null,
+     "text": "Speed-ups: bounded facility search and less frequent shift break updates (#5315), H3 zone lookups without creating ids (#5312)."
+    }
+   ],
+   "action": null
+  },
+  {
+   "title": "Analysis and SimWrapper",
+   "prs": [
+    5245,
+    5250,
+    5260
+   ],
+   "summary": "Three additions for analysing runs. One of them changes what every run with the SimWrapper default dashboards produces.",
+   "items": [
+    {
+     "pr": 5245,
+     "text": "New impact analysis with its own SimWrapper dashboard, now part of the default dashboards. New global options `defaultDelimiter` (default `;`) and `baseCasePathName` for comparing against a base case. The constructor of `ImpactAnalysisDashboard` changed."
+    },
+    {
+     "pr": 5250,
+     "text": "VTTS analysis with a SimWrapper dashboard (vsp contrib). Several existing analysis classes, e.g. `AgentWiseComparisonKN` and `AddVttsEtcToActivities`, moved to the sub-package `org.matsim.application.analysis.population.kn`."
+    },
+    {
+     "pr": 5260,
+     "text": "New command `write-trips-and-legs` writes the trips and legs CSVs from the output files of a finished run, without a config."
+    }
+   ],
+   "action": "Runs with the SimWrapper default dashboards now produce an additional impact analysis dashboard. Update imports of the moved analysis classes."
+  },
+  {
+   "title": "Core and DSim",
+   "prs": [
+    5241,
+    5242,
+    5249,
+    5248,
+    5307,
+    5305
+   ],
+   "summary": null,
+   "items": [
+    {
+     "pr": 5241,
+     "text": "`NetworkCleaner` with turn restrictions no longer adds `car` to links that did not allow it, and it keeps `disallowedNextLinks` in cyclic graphs."
+    },
+    {
+     "pr": 5242,
+     "text": "Guice is now used in its `classes` variant, with ASM 9.10.1 provided separately, because the ASM bundled with Guice failed on newer class file formats. This changes the dependency tree of downstream projects."
+    },
+    {
+     "pr": 5249,
+     "text": "DSim rejects configs whose storage capacity factor differs from the flow capacity factor. DSim ignored the storage capacity factor so far; such configs now fail at startup."
+    },
+    {
+     "pr": 5248,
+     "text": "DSim handles stuck vehicles and blocked buffers like the QSim. A new test compares the link dynamics of both on a sampled corridor."
+    },
+    {
+     "pr": null,
+     "text": "Smaller: `ControllerUtils.createAdhocInjector` accepts overriding modules (#5307), and file endings are also recognised in upper case (#5305)."
+    }
+   ],
+   "action": "DSim configs: set `storageCapacityFactor` equal to `flowCapacityFactor`."
+  },
+  {
+   "title": "Freight: logistics maintenance",
+   "prs": [
+    5297,
+    5320,
+    5251,
+    5252
+   ],
+   "summary": "A large clean-up of the logistics package, plus documentation and test work.",
+   "items": [
+    {
+     "pr": 5297,
+     "text": "Remaining \"solution\" names became LogisticChain names, `ForwardLogisticChainSchedulerImpl` was removed, and many signatures changed. Fixes: shipments are loaded with the pickup service time and unloaded with the delivery service time, and `LSPImpl.copyPlan` sets the LSP back-pointer and copies chain attributes."
+    },
+    {
+     "pr": null,
+     "text": "Logging instead of `System.out` (#5320), Javadoc for the logistics package (#5251) and test clean-up (#5252)."
+    }
+   ],
+   "action": "Code that uses the logistics API must be adapted. Logistics results can shift because of the service-time fix."
+  },
+  {
+   "title": "Railsim, OSM, EV, parking",
+   "prs": [
+    5273,
+    5276,
+    5278,
+    5300,
+    5235,
+    5221
+   ],
+   "summary": null,
+   "items": [
+    {
+     "pr": null,
+     "text": "Railsim: the tail keeps its overshoot at link boundaries (#5273), and trains no longer brake for a phantom stop at the end of the reserved window (#5276). #5278 stops a search that walked the whole route at every link change."
+    },
+    {
+     "pr": 5300,
+     "text": "OSM bicycle reader: for ways with `oneway:bicycle=no` or `cycleway=opposite*`, the bike-reverse link now gets its own callback and geometry instead of a copy of the forward link. Networks generated this way change."
+    },
+    {
+     "pr": 5235,
+     "text": "EV: charging is now triggered at time steps that are multiples of `chargeTimeStep`, one second later than before."
+    },
+    {
+     "pr": 5221,
+     "text": "Parking: new `ParkingSearchParameterizationModule` for parking search times, configurable per vehicle mode."
+    }
+   ],
+   "action": "Regenerate bicycle networks from OSM if you rely on bike-reverse links."
+  }
+ ],
+ "dependencies_note": null
 }

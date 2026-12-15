@@ -2,7 +2,7 @@
  "language": "en",
  "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
  "highlights": [
-  "**Breaking changes:** ten so far, only #5323 flagged. Most affect contrib APIs: EV charging (#5336, #5337, #5339), freight carriers and logistics (#5330, #5297), DRT (#5253) and drt-extensions (#5170); in core, the `TypicalDurationCalculator` signature changed (#5220) and DSim rejects storage capacity factors that differ from the flow capacity factor (#5249).",
+  "**Breaking changes:** eight so far, only #5323 flagged, all in contribs: EV charging (#5336, #5337, #5339), freight carriers and logistics (#5330, #5297), DRT (#5323, #5253) and drt-extensions (#5170). Possibly breaking in core: the signature of `TypicalDurationCalculator`, an interface added in July (#5220), and a stricter DSim config check (#5249).",
   "**EV:** a large feature package in December: variable and bidirectional charging (V2G), tariffs and billing, and smart charging with energy forecasts (#5336, #5339, #5340, #5341, #5343).",
   "**DRT:** the busiest area: stop candidates for prebooked requests (#5264, #5319), a minimum trip distance (#5247), pickup and dropoff restrictions (#5261), remote operators for autonomous fleets (#5170) and a new definition of `waitTime` (#5323). Fixes to slack computation and prebooking change dispatching results (#5231, #5255, #5256, #5268).",
   "**Core:** typical activity durations can come from activity or person attributes (#5220); the QSim refills the inflow capacity of `kinematicWaves` links correctly (#5310); transit schedules can describe on-demand stops and departure windows (#5331).",
@@ -26,8 +26,6 @@
  },
  "notable": {
   "5310": "With `kinematicWaves`, the QSim refills and scales the inflow capacity correctly; every kinematicWaves run changes slightly.",
-  "5331": "Transit route stops can be on-demand and have a departure window (`onDemand`, `latestDepartureOffset`).",
-  "5217": "DSim runs are reproducible: several sources of run-to-run differences were removed.",
   "5255": "DRT slack computation no longer rejects feasible insertions with ride-duration limits or late vehicles.",
   "5231": "Adaptive DRT prebooking submits its bookings; before, it never did.",
   "5267": "`WithinDayTravelTime` counts vehicles still on a link, so blocked links no longer look free-flowing.",

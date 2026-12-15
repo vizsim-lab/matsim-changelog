@@ -2,11 +2,11 @@
 
 `main` up to `e474b6f` · generated Dec 15, 2026
 
-**24** merged PRs · **9** contributors · **+10,932 / −1,598** lines · **2** breaking changes (0 flagged)
+**24** merged PRs · **9** contributors · **+10,932 / −1,598** lines · **1** breaking changes (0 flagged)
 
 ## Highlights
 
-- **Breaking changes:** none of the 24 PRs is flagged as breaking, yet two break existing code: the `TypicalDurationCalculator` interface in core ([#5220](https://github.com/matsim-org/matsim-libs/pull/5220)) and the shift task factory in drt-extensions ([#5170](https://github.com/matsim-org/matsim-libs/pull/5170)).
+- **Breaking changes:** none of the 24 PRs is flagged as breaking, yet one breaks existing code: the shift task factory in drt-extensions ([#5170](https://github.com/matsim-org/matsim-libs/pull/5170)). Custom implementations of `TypicalDurationCalculator`, an interface added in July, need the new signature ([#5220](https://github.com/matsim-org/matsim-libs/pull/5220)).
 - **Core:** the default scoring can take typical activity durations from activity or person attributes (`scoring.typicalDurationSource`, [#5220](https://github.com/matsim-org/matsim-libs/pull/5220)).
 - **DRT:** remote operators can supervise autonomous fleets in shift-based DRT ([#5170](https://github.com/matsim-org/matsim-libs/pull/5170)), and adaptive prebooking finally submits its bookings ([#5231](https://github.com/matsim-org/matsim-libs/pull/5231)).
 - **Distributed simulation (DSim):** several sources of run-to-run differences removed ([#5217](https://github.com/matsim-org/matsim-libs/pull/5217)), stay-at-home agents are scored ([#5206](https://github.com/matsim-org/matsim-libs/pull/5206)), and capacity-constrained PT routing works with DSim ([#5209](https://github.com/matsim-org/matsim-libs/pull/5209)).
@@ -16,11 +16,11 @@
 
 | PR | Area | Title | Type | Impact | Breaking | Affects | +/− | Date |
 |---|---|---|---|---|---|---|---:|---|
-| [#5201](https://github.com/matsim-org/matsim-libs/pull/5201) | core | compare ids if timeResult is equal, not if it differs | Fix | Medium | – | Results | +1 / −1 | Oct 5 |
-| [#5206](https://github.com/matsim-org/matsim-libs/pull/5206) | core | Score agents that do not produce events | Fix | Medium | – | Results | +376 / −68 | Oct 8 |
-| [#5209](https://github.com/matsim-org/matsim-libs/pull/5209) | core | useCapacityConstraints for raptor router available in DSim | Feature | Medium | – | – | +1,271 / −810 | Oct 13 |
-| [#5220](https://github.com/matsim-org/matsim-libs/pull/5220) | core | configurable typical duration source, incl. per-person typical durations | Feature | Medium | **Yes** (not flagged) | API, Config | +1,286 / −134 | Oct 19 |
-| [#5217](https://github.com/matsim-org/matsim-libs/pull/5217) | core | make the distributed mobsim reproducible | Fix | Medium | – | Results, Events | +368 / −10 | Oct 22 |
+| [#5201](https://github.com/matsim-org/matsim-libs/pull/5201) | core | compare ids if timeResult is equal, not if it differs | Fix | Low | – | Results | +1 / −1 | Oct 5 |
+| [#5206](https://github.com/matsim-org/matsim-libs/pull/5206) | core | Score agents that do not produce events | Fix | Low | – | Results | +376 / −68 | Oct 8 |
+| [#5209](https://github.com/matsim-org/matsim-libs/pull/5209) | core | useCapacityConstraints for raptor router available in DSim | Feature | Low | – | – | +1,271 / −810 | Oct 13 |
+| [#5220](https://github.com/matsim-org/matsim-libs/pull/5220) | core | configurable typical duration source, incl. per-person typical durations | Feature | Medium | Possible | API, Config | +1,286 / −134 | Oct 19 |
+| [#5217](https://github.com/matsim-org/matsim-libs/pull/5217) | core | make the distributed mobsim reproducible | Fix | Low | – | Results, Events | +368 / −10 | Oct 22 |
 | [#5222](https://github.com/matsim-org/matsim-libs/pull/5222) | core | do not rewrite ".xml" in the output path when writing output_config_initial.xml | Fix | Low | – | Output | +13 / −2 | Oct 22 |
 | [#5240](https://github.com/matsim-org/matsim-libs/pull/5240) | application | use output_vehicles file for PublicTransitAnalysis | Fix | Low | – | Output | +2 / −1 | Oct 30 |
 | [#5226](https://github.com/matsim-org/matsim-libs/pull/5226) | discrete_mode_choice | use tour-local index for modes in SubtourModeConstraint | Fix | Medium | – | Results | +114 / −1 | Oct 30 |
@@ -45,12 +45,12 @@
 
 ### Core: typical activity durations per person
 
-[#5220](https://github.com/matsim-org/matsim-libs/pull/5220) ⚠
+[#5220](https://github.com/matsim-org/matsim-libs/pull/5220)
 
 Core scoring now offers a choice of where typical activity durations come from. The PR is not flagged as breaking, but it changes a public interface.
 
 - **[#5220](https://github.com/matsim-org/matsim-libs/pull/5220)** New option `scoring.typicalDurationSource`: `activityParams` (default, unchanged behaviour), `activityAttribute`, or `personAttribute` (person attribute `typicalDurations`, one entry per main activity in plan order). `VTTSHandler` resolves typical durations the same way, and the `encode-typical-duration` command moves from matsim-berlin to contribs/application.
-- **Breaking (not flagged):** `TypicalDurationCalculator.getTypicalDuration(Activity)` is now `getTypicalDuration(Person, Activity, int mainActivityIndex)`. Custom implementations no longer compile.
+- **Possibly breaking:** `TypicalDurationCalculator.getTypicalDuration(Activity)` is now `getTypicalDuration(Person, Activity, int mainActivityIndex)`. Custom implementations of the interface, which was added in July ([#5089](https://github.com/matsim-org/matsim-libs/pull/5089)), no longer compile.
 
 > **What to do:** Adapt custom `TypicalDurationCalculator` implementations to the new signature. Configs need no change.
 

@@ -22,7 +22,7 @@
 | [#5167](https://github.com/matsim-org/matsim-libs/pull/5167) | core | decouple serialization and message type registry | Refactoring | Low | – | – | +683 / −372 | Sep 11 |
 | [#5169](https://github.com/matsim-org/matsim-libs/pull/5169) | core | add decideOnCoordForActivity overload without Scenario | Feature | Low | – | API | +17 / −5 | Sep 11 |
 | [#5181](https://github.com/matsim-org/matsim-libs/pull/5181) | core | change `threadScheduling` to `taskScheduling` | Refactoring | Low | Possible | Config | +13 / −13 | Sep 21 |
-| [#5189](https://github.com/matsim-org/matsim-libs/pull/5189) | core | Improve several modules for DSim | Performance | Medium | – | – | +1,023 / −94 | Sep 25 |
+| [#5189](https://github.com/matsim-org/matsim-libs/pull/5189) | core | Improve several modules for DSim | Performance | Low | – | – | +1,023 / −94 | Sep 25 |
 | [#5193](https://github.com/matsim-org/matsim-libs/pull/5193) | core | Standardize sample percentage labels | Fix | Low | – | Output | +45 / −43 | Sep 29 |
 | [#5178](https://github.com/matsim-org/matsim-libs/pull/5178) | application | add comments and warnings to faulty noise summation methods | Docs | Low | – | – | +36 / −6 | Sep 15 |
 | [#5185](https://github.com/matsim-org/matsim-libs/pull/5185) | application | fix naming for population sample size <= 0.1pct | Fix | Low | – | Output | +8 / −0 | Sep 22 |

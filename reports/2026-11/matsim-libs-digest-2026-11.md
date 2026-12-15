@@ -2,11 +2,11 @@
 
 `main` up to `44831b8` · generated Dec 15, 2026
 
-**46** merged PRs · **15** contributors · **+16,908 / −4,959** lines · **3** breaking changes (0 flagged)
+**46** merged PRs · **15** contributors · **+16,908 / −4,959** lines · **2** breaking changes (0 flagged)
 
 ## Highlights
 
-- **Breaking changes:** none of the 46 PRs is flagged as breaking, but three break existing code or configs: DSim rejects a storage capacity factor that differs from the flow capacity factor ([#5249](https://github.com/matsim-org/matsim-libs/pull/5249)), the deprecated `PromisedPickupTimeWindowDrtOfferAcceptor` is gone ([#5253](https://github.com/matsim-org/matsim-libs/pull/5253)), and the freight logistics API was reworked ([#5297](https://github.com/matsim-org/matsim-libs/pull/5297)).
+- **Breaking changes:** none of the 46 PRs is flagged as breaking, but two break existing code: the deprecated `PromisedPickupTimeWindowDrtOfferAcceptor` is gone ([#5253](https://github.com/matsim-org/matsim-libs/pull/5253)), and the freight logistics API was reworked ([#5297](https://github.com/matsim-org/matsim-libs/pull/5297)). In addition, DSim now rejects a storage capacity factor that differs from the flow capacity factor ([#5249](https://github.com/matsim-org/matsim-libs/pull/5249)).
 - **DRT:** the busiest area with 15 PRs in drt and drt-extensions: stop candidates for prebooked requests ([#5264](https://github.com/matsim-org/matsim-libs/pull/5264), [#5237](https://github.com/matsim-org/matsim-libs/pull/5237)), a minimum trip distance ([#5247](https://github.com/matsim-org/matsim-libs/pull/5247)), pickup/dropoff area restrictions ([#5261](https://github.com/matsim-org/matsim-libs/pull/5261)), and fixes to slack computation and prebooking that change dispatching results ([#5255](https://github.com/matsim-org/matsim-libs/pull/5255), [#5256](https://github.com/matsim-org/matsim-libs/pull/5256), [#5268](https://github.com/matsim-org/matsim-libs/pull/5268)).
 - **Analysis and SimWrapper:** an impact analysis joins the default SimWrapper dashboards ([#5245](https://github.com/matsim-org/matsim-libs/pull/5245)), a VTTS dashboard was added ([#5250](https://github.com/matsim-org/matsim-libs/pull/5250)), and a new command writes trips and legs CSVs from a finished run ([#5260](https://github.com/matsim-org/matsim-libs/pull/5260)).
 - **Core:** `NetworkCleaner` no longer adds `car` to links when turn restrictions are present ([#5241](https://github.com/matsim-org/matsim-libs/pull/5241)), and Guice now ships without its outdated shaded ASM, which fixes errors with newer class file formats ([#5242](https://github.com/matsim-org/matsim-libs/pull/5242)).
@@ -17,32 +17,32 @@
 | PR | Area | Title | Type | Impact | Breaking | Affects | +/− | Date |
 |---|---|---|---|---|---|---|---:|---|
 | [#5241](https://github.com/matsim-org/matsim-libs/pull/5241) | core | fix some edge cases in NetworkCleaner with turn restrictions | Fix | Medium | – | Input, Results | +132 / −1 | Nov 2 |
-| [#5248](https://github.com/matsim-org/matsim-libs/pull/5248) | core | stuck vehicles and blocked buffers as in qsim | Fix | Medium | – | Results | +289 / −40 | Nov 3 |
-| [#5249](https://github.com/matsim-org/matsim-libs/pull/5249) | core | reject a storage capacity factor that differs from the flow capacity factor | Fix | Medium | **Yes** (not flagged) | Config | +9 / −0 | Nov 4 |
+| [#5248](https://github.com/matsim-org/matsim-libs/pull/5248) | core | stuck vehicles and blocked buffers as in qsim | Fix | Low | – | Results | +289 / −40 | Nov 3 |
+| [#5249](https://github.com/matsim-org/matsim-libs/pull/5249) | core | reject a storage capacity factor that differs from the flow capacity factor | Fix | Low | Possible | Config | +9 / −0 | Nov 4 |
 | [#5294](https://github.com/matsim-org/matsim-libs/pull/5294) | core | log LOG_LEVEL debug hint only once | Fix | Low | – | – | +31 / −16 | Nov 20 |
 | [#5305](https://github.com/matsim-org/matsim-libs/pull/5305) | core | also detect file-endings when they are in upper-case (still common in Windows) | Fix | Low | – | Input | +3 / −2 | Nov 22 |
 | [#5307](https://github.com/matsim-org/matsim-libs/pull/5307) | core | createAdhocInjector with overriding modules | Feature | Low | – | API | +32 / −10 | Nov 24 |
-| [#5260](https://github.com/matsim-org/matsim-libs/pull/5260) | application | command to write trips and legs CSV from the output of a finished run | Feature | Medium | – | Output | +267 / −0 | Nov 10 |
+| [#5260](https://github.com/matsim-org/matsim-libs/pull/5260) | application | command to write trips and legs CSV from the output of a finished run | Feature | Low | – | Output | +267 / −0 | Nov 10 |
 | [#5245](https://github.com/matsim-org/matsim-libs/pull/5245) | application | add impact analysis and default SimWrapper dashboard | Feature | Medium | Possible | Output, Config, API | +2,143 / −542 | Nov 27 |
-| [#5292](https://github.com/matsim-org/matsim-libs/pull/5292) | common | reservation overlap with shared end time, count reservations by peak occupancy | Fix | Medium | – | Results | +255 / −35 | Nov 20 |
+| [#5292](https://github.com/matsim-org/matsim-libs/pull/5292) | common | reservation overlap with shared end time, count reservations by peak occupancy | Fix | Low | – | Results | +255 / −35 | Nov 20 |
 | [#5308](https://github.com/matsim-org/matsim-libs/pull/5308) | common | pad stored reservations by the buffer time | Fix | Low | – | Results | +23 / −3 | Nov 23 |
 | [#5312](https://github.com/matsim-org/matsim-libs/pull/5312) | common | look up H3 zones of nodes and links without creating ids | Performance | Low | – | – | +57 / −2 | Nov 25 |
-| [#5247](https://github.com/matsim-org/matsim-libs/pull/5247) | drt | minimum trip distance constraint | Feature | Medium | – | Config | +688 / −12 | Nov 4 |
+| [#5247](https://github.com/matsim-org/matsim-libs/pull/5247) | drt | minimum trip distance constraint | Feature | Low | – | Config | +688 / −12 | Nov 4 |
 | [#5254](https://github.com/matsim-org/matsim-libs/pull/5254) | drt | correct and complete the travel time and detour constraint documentation | Docs | Low | – | – | +45 / −20 | Nov 5 |
 | [#5253](https://github.com/matsim-org/matsim-libs/pull/5253) | drt | remove deprecated PromisedPickupTimeWindowDrtOfferAcceptor | Refactoring | Low | **Yes** (not flagged) | API | +0 / −33 | Nov 5 |
 | [#5233](https://github.com/matsim-org/matsim-libs/pull/5233) | drt | evaluate insertions with the request carried by their waypoints | Refactoring | Low | – | – | +203 / −37 | Nov 5 |
 | [#5237](https://github.com/matsim-org/matsim-libs/pull/5237) | drt | evaluate stop candidates as request variants in the insertion search | Feature | Medium | – | Events | +835 / −32 | Nov 11 |
 | [#5255](https://github.com/matsim-org/matsim-libs/pull/5255) | drt | ride duration and negative slack handling in computeSlackTimes | Fix | Medium | – | Results | +254 / −33 | Nov 11 |
-| [#5261](https://github.com/matsim-org/matsim-libs/pull/5261) | drt | add optional pickupDropoffRestriction to require pickup and/or dropoff inside an area | Feature | Medium | – | Config | +609 / −9 | Nov 12 |
+| [#5261](https://github.com/matsim-org/matsim-libs/pull/5261) | drt | add optional pickupDropoffRestriction to require pickup and/or dropoff inside an area | Feature | Low | – | Config | +609 / −9 | Nov 12 |
 | [#5269](https://github.com/matsim-org/matsim-libs/pull/5269) | drt | wait until the earliest start before a pickup at the end of the current drive | Fix | Low | – | Results | +63 / −1 | Nov 14 |
-| [#5268](https://github.com/matsim-org/matsim-libs/pull/5268) | drt | use a prebooked request submitted in the departure time step | Fix | Medium | – | Results | +39 / −3 | Nov 24 |
+| [#5268](https://github.com/matsim-org/matsim-libs/pull/5268) | drt | use a prebooked request submitted in the departure time step | Fix | Low | – | Results | +39 / −3 | Nov 24 |
 | [#5264](https://github.com/matsim-org/matsim-libs/pull/5264) | drt | choose among stop candidates for prebooked requests | Feature | Medium | – | Config | +3,334 / −56 | Nov 25 |
 | [#5318](https://github.com/matsim-org/matsim-libs/pull/5318) | drt | prebooking at the departure time behaves like an immediate request | Tests | Low | – | – | +133 / −0 | Nov 27 |
 | [#5279](https://github.com/matsim-org/matsim-libs/pull/5279) | drt-extensions | check shift end facilities until the vehicle's service end | Fix | Low | – | Results | +170 / −2 | Nov 17 |
 | [#5291](https://github.com/matsim-org/matsim-libs/pull/5291) | drt-extensions | reuse vehicles of ending shifts for follow-up shifts | Fix | Medium | – | Results | +219 / −1 | Nov 17 |
 | [#5280](https://github.com/matsim-org/matsim-libs/pull/5280) | drt-extensions | tighten facility reservations of shift vehicles | Fix | Low | – | Results | +332 / −3 | Nov 18 |
 | [#5315](https://github.com/matsim-org/matsim-libs/pull/5315) | drt-extensions | bounded facility search and less frequent shift break updates | Performance | Low | – | – | +310 / −25 | Nov 26 |
-| [#5256](https://github.com/matsim-org/matsim-libs/pull/5256) | dvrp | identify passenger groups on the booked leg for prebooking | Fix | Medium | – | Results | +119 / −4 | Nov 11 |
+| [#5256](https://github.com/matsim-org/matsim-libs/pull/5256) | dvrp | identify passenger groups on the booked leg for prebooking | Fix | Low | – | Results | +119 / −4 | Nov 11 |
 | [#5235](https://github.com/matsim-org/matsim-libs/pull/5235) | ev | alignment of simulation time step - 1 second | Fix | Low | – | Events, Results | +63 / −60 | Nov 20 |
 | [#5251](https://github.com/matsim-org/matsim-libs/pull/5251) | freight | Improve Documentation | Docs | Low | – | – | +614 / −199 | Nov 4 |
 | [#5252](https://github.com/matsim-org/matsim-libs/pull/5252) | freight | Some improvements of the test code | Refactoring | Low | – | – | +215 / −235 | Nov 4 |
@@ -106,11 +106,11 @@ Three additions for analysing runs. One of them changes what every run with the 
 
 ### Core and DSim
 
-[#5241](https://github.com/matsim-org/matsim-libs/pull/5241) · [#5242](https://github.com/matsim-org/matsim-libs/pull/5242) · [#5249](https://github.com/matsim-org/matsim-libs/pull/5249) ⚠ · [#5248](https://github.com/matsim-org/matsim-libs/pull/5248) · [#5307](https://github.com/matsim-org/matsim-libs/pull/5307) · [#5305](https://github.com/matsim-org/matsim-libs/pull/5305)
+[#5241](https://github.com/matsim-org/matsim-libs/pull/5241) · [#5242](https://github.com/matsim-org/matsim-libs/pull/5242) · [#5249](https://github.com/matsim-org/matsim-libs/pull/5249) · [#5248](https://github.com/matsim-org/matsim-libs/pull/5248) · [#5307](https://github.com/matsim-org/matsim-libs/pull/5307) · [#5305](https://github.com/matsim-org/matsim-libs/pull/5305)
 
 - **[#5241](https://github.com/matsim-org/matsim-libs/pull/5241)** `NetworkCleaner` with turn restrictions no longer adds `car` to links that did not allow it, and it keeps `disallowedNextLinks` in cyclic graphs.
 - **[#5242](https://github.com/matsim-org/matsim-libs/pull/5242)** Guice is now used in its `classes` variant, with ASM 9.10.1 provided separately, because the ASM bundled with Guice failed on newer class file formats. This changes the dependency tree of downstream projects.
-- **[#5249](https://github.com/matsim-org/matsim-libs/pull/5249)** **Breaking (not flagged):** DSim rejects configs whose storage capacity factor differs from the flow capacity factor. DSim ignored the storage capacity factor so far; such configs now fail at startup.
+- **[#5249](https://github.com/matsim-org/matsim-libs/pull/5249)** DSim rejects configs whose storage capacity factor differs from the flow capacity factor. DSim ignored the storage capacity factor so far; such configs now fail at startup.
 - **[#5248](https://github.com/matsim-org/matsim-libs/pull/5248)** DSim handles stuck vehicles and blocked buffers like the QSim. A new test compares the link dynamics of both on a sampled corridor.
 - Smaller: `ControllerUtils.createAdhocInjector` accepts overriding modules ([#5307](https://github.com/matsim-org/matsim-libs/pull/5307)), and file endings are also recognised in upper case ([#5305](https://github.com/matsim-org/matsim-libs/pull/5305)).
 

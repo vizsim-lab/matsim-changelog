@@ -42,10 +42,10 @@
 
 | PR | Month | Area | Impact | What changes |
 |---|---|---|---|---|
-| [#4859](https://github.com/matsim-org/matsim-libs/pull/4859) | Apr | core | High | New opt-in router `CHRouter`: contraction hierarchies with time-dependent queries, also usable for DRT detour paths. |
 | [#4981](https://github.com/matsim-org/matsim-libs/pull/4981) | Jun | core | High | With the default `filterModes = false`, all network modes get congested travel times; before, modes not in `analyzedModes` were routed at free speed. |
 | [#4215](https://github.com/matsim-org/matsim-libs/pull/4215) | Apr | perceived-safety | Medium | New perceived-safety contrib: the perceived safety of links enters the scoring. |
 | [#4852](https://github.com/matsim-org/matsim-libs/pull/4852) | Apr | drt | Medium | DRT prebooking logic can be defined per mode in config.xml. |
+| [#4859](https://github.com/matsim-org/matsim-libs/pull/4859) | Apr | core | Medium | New opt-in router `CHRouter`: contraction hierarchies with time-dependent queries, also usable for DRT detour paths. |
 | [#4872](https://github.com/matsim-org/matsim-libs/pull/4872) | Apr | freight | Medium | Fixed vehicle costs weigh more in jsprit, which changes carrier tours. |
 | [#4856](https://github.com/matsim-org/matsim-libs/pull/4856) | May | core | Medium | New `routing.accessEgressConsistencyCheck`; by default, input trips without the required access and egress legs are rerouted. |
 | [#4908](https://github.com/matsim-org/matsim-libs/pull/4908) | May | core | Medium | `timeAllocationMutator.latestActivityEndTime` defaults to infinity instead of 24:00. |

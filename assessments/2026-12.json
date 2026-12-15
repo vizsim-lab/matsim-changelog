@@ -1,480 +1,480 @@
 {
-  "language": "en",
-  "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
-  "tldr": [
-    "**Breaking changes:** five PRs break compatibility, but only #5323 is flagged. Not flagged: the freight clean-up #5330 and the EV PRs #5336, #5337 and #5339.",
-    "**EV:** a large feature package in 12 PRs: bidirectional charging (V2G), tariffs and billing, smart charging with energy forecasts.",
-    "**DRT:** `waitTime` is redefined, and `drt_legs.csv` gains the column `waitTimeAtStop` (#5323). Stop candidates now appear in the `DrtRequestSubmittedEvent` (#5319).",
-    "**Core:** the QSim refills the inflow capacity of `kinematicWaves` links correctly, which slightly changes every kinematicWaves run (#5310). Transit schedules can describe on-demand stops and departure windows, backwards compatible (#5331).",
-    "**Railsim:** four fixes to train kinematics and reservations. Trains now emit leave events, which matters for viewers and event analyses (#5277).",
-    "**Accessibility:** person-based accessibility with individual scoring parameters (#4806, #5351) and DRT service quality as a new output (#5060)."
-  ],
-  "prs": {
-    "5322": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5323": {
-      "impact": "high",
-      "breaking": "yes",
-      "affects": [
-        "Output",
-        "Results"
-      ]
-    },
-    "5324": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Config"
-      ]
-    },
-    "5272": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5274": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5275": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Results",
-        "Events"
-      ]
-    },
-    "5277": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Events"
-      ]
-    },
-    "5319": {
-      "impact": "medium",
-      "breaking": "possible",
-      "affects": [
-        "API",
-        "Events"
-      ]
-    },
-    "5267": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5327": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [],
-      "type_label": "Comment"
-    },
-    "5328": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5331": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Input",
-        "API"
-      ]
-    },
-    "5334": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "API"
-      ]
-    },
-    "5335": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": []
-    },
-    "5336": {
-      "impact": "high",
-      "breaking": "yes",
-      "affects": [
-        "API",
-        "Events",
-        "Input"
-      ]
-    },
-    "5337": {
-      "impact": "medium",
-      "breaking": "yes",
-      "affects": [
-        "API"
-      ]
-    },
-    "5339": {
-      "impact": "high",
-      "breaking": "yes",
-      "affects": [
-        "Config",
-        "API",
-        "Events",
-        "Output"
-      ]
-    },
-    "5338": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Results",
-        "Output"
-      ]
-    },
-    "5340": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Config"
-      ]
-    },
-    "5341": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Config",
-        "Build"
-      ]
-    },
-    "5343": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Config"
-      ]
-    },
-    "5345": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": []
-    },
-    "5342": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Build"
-      ]
-    },
-    "5349": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5060": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Config",
-        "Output"
-      ]
-    },
-    "5346": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": []
-    },
-    "4806": {
-      "impact": "medium",
-      "breaking": "no",
-      "affects": [
-        "Config",
-        "Output"
-      ]
-    },
-    "5350": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Output"
-      ]
-    },
-    "5351": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Config",
-        "Results"
-      ]
-    },
-    "5348": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Build"
-      ]
-    },
-    "5313": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Build"
-      ]
-    },
-    "5330": {
-      "impact": "high",
-      "breaking": "yes",
-      "affects": [
-        "API",
-        "Input",
-        "Output"
-      ]
-    },
-    "5354": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": [
-        "Input"
-      ]
-    },
-    "5310": {
-      "impact": "high",
-      "breaking": "no",
-      "affects": [
-        "Results"
-      ]
-    },
-    "5355": {
-      "impact": "low",
-      "breaking": "no",
-      "affects": []
-    }
+ "language": "en",
+ "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
+ "tldr": [
+  "**Breaking changes:** five PRs break compatibility, but only #5323 is flagged. Not flagged: the freight clean-up #5330 and the EV PRs #5336, #5337 and #5339.",
+  "**EV:** a large feature package in 12 PRs: bidirectional charging (V2G), tariffs and billing, smart charging with energy forecasts.",
+  "**DRT:** `waitTime` is redefined, and `drt_legs.csv` gains the column `waitTimeAtStop` (#5323). Stop candidates now appear in the `DrtRequestSubmittedEvent` (#5319).",
+  "**Core:** the QSim refills the inflow capacity of `kinematicWaves` links correctly, which slightly changes every kinematicWaves run (#5310). Transit schedules can describe on-demand stops and departure windows, backwards compatible (#5331).",
+  "**Railsim:** four fixes to train kinematics and reservations. Trains now emit leave events, which matters for viewers and event analyses (#5277).",
+  "**Accessibility:** person-based accessibility with individual scoring parameters (#4806, #5351) and DRT service quality as a new output (#5060)."
+ ],
+ "prs": {
+  "5322": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
   },
-  "topics": [
+  "5323": {
+   "impact": "medium",
+   "breaking": "yes",
+   "affects": [
+    "Output",
+    "Results"
+   ]
+  },
+  "5324": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Config"
+   ]
+  },
+  "5272": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5274": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5275": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Results",
+    "Events"
+   ]
+  },
+  "5277": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Events"
+   ]
+  },
+  "5319": {
+   "impact": "medium",
+   "breaking": "possible",
+   "affects": [
+    "API",
+    "Events"
+   ]
+  },
+  "5267": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5327": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [],
+   "type_label": "Comment"
+  },
+  "5328": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5331": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Input",
+    "API"
+   ]
+  },
+  "5334": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "API"
+   ]
+  },
+  "5335": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5336": {
+   "impact": "medium",
+   "breaking": "yes",
+   "affects": [
+    "API",
+    "Events",
+    "Input"
+   ]
+  },
+  "5337": {
+   "impact": "medium",
+   "breaking": "yes",
+   "affects": [
+    "API"
+   ]
+  },
+  "5339": {
+   "impact": "medium",
+   "breaking": "yes",
+   "affects": [
+    "Config",
+    "API",
+    "Events",
+    "Output"
+   ]
+  },
+  "5338": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Results",
+    "Output"
+   ]
+  },
+  "5340": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Config"
+   ]
+  },
+  "5341": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Config",
+    "Build"
+   ]
+  },
+  "5343": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Config"
+   ]
+  },
+  "5345": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5342": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ]
+  },
+  "5349": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5060": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Config",
+    "Output"
+   ]
+  },
+  "5346": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "4806": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Config",
+    "Output"
+   ]
+  },
+  "5350": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Output"
+   ]
+  },
+  "5351": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Config",
+    "Results"
+   ]
+  },
+  "5348": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ]
+  },
+  "5313": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ]
+  },
+  "5330": {
+   "impact": "medium",
+   "breaking": "yes",
+   "affects": [
+    "API",
+    "Input",
+    "Output"
+   ]
+  },
+  "5354": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Input"
+   ]
+  },
+  "5310": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5355": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  }
+ },
+ "topics": [
+  {
+   "title": "EV contrib: bidirectional charging, tariffs and smart charging",
+   "prs": [
+    5336,
+    5337,
+    5339,
+    5340,
+    5341,
+    5343,
+    5350,
+    5335,
+    5349,
+    5346,
+    5354,
+    5355,
+    5345
+   ],
+   "summary": "From Dec 12 to 15, a series of PRs extended the EV contrib. The basis is variable and bidirectional charging power: vehicles can feed energy back, limited by the new attributes `feedingPlugPower_W` (per charging point) and `maximumFeedingPower_W` (per vehicle). On top of that come charging session contexts, a tariff and billing system for strategic EV charging (SEVC), smart charging with energy forecasts, and managed V2G operators. Three of the PRs break existing configs or extensions without being flagged.",
+   "items": [
     {
-      "title": "EV contrib: bidirectional charging, tariffs and smart charging",
-      "prs": [
-        5336,
-        5337,
-        5339,
-        5340,
-        5341,
-        5343,
-        5350,
-        5335,
-        5349,
-        5346,
-        5354,
-        5355,
-        5345
-      ],
-      "summary": "From Dec 12 to 15, a series of PRs extended the EV contrib. The basis is variable and bidirectional charging power: vehicles can feed energy back, limited by the new attributes `feedingPlugPower_W` (per charging point) and `maximumFeedingPower_W` (per vehicle). On top of that come charging session contexts, a tariff and billing system for strategic EV charging (SEVC), smart charging with energy forecasts, and managed V2G operators. Three of the PRs break existing configs or extensions without being flagged.",
-      "items": [
-        {
-          "pr": 5336,
-          "text": "Variable and bidirectional charging power. `EnergyChargedEvent.energy` can now be negative (energy fed back). The `ChargingStrategy` interface has new signatures, e.g. `isChargingCompleted(now)`."
-        },
-        {
-          "pr": 5337,
-          "text": "Charging session contexts and provider hooks. `ChargingSlot` is now an interface instead of a record, and `WithinDayChargingStrategy` is gone."
-        },
-        {
-          "pr": 5339,
-          "text": "Tariffs and billing: the previous SEVC cost models (parameter sets for default, attribute-based and tariff-based costs, plus `setChargingCosts(…)` and related methods in `StrategicChargingUtils`) are replaced by tariffs: uniform for all, via tariff data per charger, or as named tariffs in the config that chargers reference via the attribute `sevc:tariffs`. New: `ChargingTariffEvent` and the attribute `power` in `EnergyChargedEvent`."
-        },
-        {
-          "pr": 5340,
-          "text": "Smart charging per person: `myopic` (cheapest intervals within the charging session), `minmax` and `replay`."
-        },
-        {
-          "pr": 5341,
-          "text": "Strategy `daily`: optimises energy purchase across all planned charging opportunities of the day, using a consumption forecast. New dependency: ojAlgo."
-        },
-        {
-          "pr": 5343,
-          "text": "Managed V2G operators with their own tariffs and shared feed-in limits."
-        },
-        {
-          "pr": 5350,
-          "text": "Tariff and V2G analyses as CSV, e.g. `sevc_charging_tariffs.csv`; time resolution via `analysisInterval` (default 900 s)."
-        },
-        {
-          "pr": null,
-          "text": "Smaller pieces: a time series utility (#5335), delayed V2G energy events in DSim (#5349), tests (#5346), an eDRT example with price-aware charging (#5345), typo fixes (#5354: the charger attribute is `sevc:tariffs` again instead of `sevc:tarrifs`) and a Guice circular dependency when loading chargers from XML with `StrategicChargingModule` (#5355)."
-        }
-      ],
-      "action": "Migrate SEVC configs from the old cost parameter sets to tariffs. Adapt custom `ChargingStrategy` implementations and code that creates `ChargingSlot`s. Prepare analyses of `EnergyChargedEvent` for negative energy values."
+     "pr": 5336,
+     "text": "Variable and bidirectional charging power. `EnergyChargedEvent.energy` can now be negative (energy fed back). The `ChargingStrategy` interface has new signatures, e.g. `isChargingCompleted(now)`."
     },
     {
-      "title": "DRT: wait time redefined, stop candidates in the event",
-      "prs": [
-        5323,
-        5319,
-        5324,
-        5322
-      ],
-      "summary": "This is the only change in the period that is explicitly flagged as breaking. It mainly affects analyses of prebooking scenarios.",
-      "items": [
-        {
-          "pr": 5323,
-          "text": "The `waitTime` of a DRT leg now counts from the earliest possible departure, whichever pickup stop is chosen; the lead time of a prebooking no longer counts as waiting. The actual wait at the stop is in the new last column `waitTimeAtStop` of `drt_legs.csv`. In prebooking runs, `totalTravelTime_mean`, the travel time plots and the wait estimate of `OnlineSimulationBasedDrtEstimator` change as well."
-        },
-        {
-          "pr": 5319,
-          "text": "`DrtRequestSubmittedEvent` reports the stop candidates of a request (attribute `stopCandidates`, JSON with coordinates, walk time and walk distance). Types were renamed for this (`DrtStopCandidate(s)` → `RequestStopCandidate(s)`), and prebooking requires a `DrtRequestCreator`."
-        },
-        {
-          "pr": 5324,
-          "text": "New options `slotRoundRobin` and `refineVariants` for `RepeatedSelectiveInsertionSearch`, off by default."
-        },
-        {
-          "pr": 5322,
-          "text": "drt-extensions: shift breaks that already hold requests are no longer moved. Before, schedules could end up with a pickup without its dropoff, or vice versa."
-        }
-      ],
-      "action": "Check parsers and analyses of `drt_legs.csv` for the additional column. Do not compare wait times of prebooking runs directly with older runs."
+     "pr": 5337,
+     "text": "Charging session contexts and provider hooks. `ChargingSlot` is now an interface instead of a record, and `WithinDayChargingStrategy` is gone."
     },
     {
-      "title": "Freight: clean-up with unflagged breaking changes",
-      "prs": [
-        5330
-      ],
-      "summary": "#5330 is titled as a refactoring, but it changes the API as well as input and output formats.",
-      "items": [
-        {
-          "pr": null,
-          "text": "**API:** methods in `CarrierShipment` and `CarrierService` that were deprecated since late 2024 or early 2025 are removed (e.g. `getSize()`, `getFrom()`, `setPickupTimeWindow(…)`). `getServiceStaringTimeWindow()` is now `getServiceStartingTimeWindow()`."
-        },
-        {
-          "pr": null,
-          "text": "**Carrier and LSP XML:** the time window attributes are now `latestStart` (instead of `latestEnd`) as well as `earliestStartPickup`/`latestStartPickup` and `earliestStartDelivery`/`latestStartDelivery` (instead of `startPickup`/`endPickup` etc.). Old names are still accepted when reading; only the new ones are written."
-        },
-        {
-          "pr": null,
-          "text": "**small-scale-traffic-generation:** the CSV columns `firstJobElementStartTime`/`…EndTime` (and `secondJobElement…`) are now `…EarliestStartTime`/`…LatestStartTime`. The old names are no longer accepted."
-        }
-      ],
-      "action": "Recompile your code against the new API. Switch scripts that read `output_carriers.xml.gz` or LSP outputs to the new attribute names. Rename the columns of demand CSV files."
+     "pr": 5339,
+     "text": "Tariffs and billing: the previous SEVC cost models (parameter sets for default, attribute-based and tariff-based costs, plus `setChargingCosts(…)` and related methods in `StrategicChargingUtils`) are replaced by tariffs: uniform for all, via tariff data per charger, or as named tariffs in the config that chargers reference via the attribute `sevc:tariffs`. New: `ChargingTariffEvent` and the attribute `power` in `EnergyChargedEvent`."
     },
     {
-      "title": "Core: kinematicWaves, transit schedule, within-day travel times, DSim scoring",
-      "prs": [
-        5310,
-        5331,
-        5267,
-        5328,
-        5327
-      ],
-      "summary": "No breaking changes in core, but three changes that can shift results.",
-      "items": [
-        {
-          "pr": 5310,
-          "text": "With `kinematicWaves`, the QSim refilled a link's inflow capacity only while the link was active. A vehicle with a high PCU, e.g. a truck on a short link, could leave the inflow capacity negative and block the link until the stuck time. Missed refills are now caught up, and the inflow capacity starts full, as in DSim. This slightly changes every kinematicWaves run."
-        },
-        {
-          "pr": 5331,
-          "text": "`TransitRouteStop` has the optional attributes `onDemand` (on-demand stop, e.g. from GTFS `pickup_type`/`drop_off_type` 2 and 3) and `latestDepartureOffset` (latest possible departure, i.e. a departure window). `transitSchedule_v2.dtd` is extended accordingly. The attributes are only written when set, and the new interface methods are default methods. The simulation does not use them yet. Also fixed: the copy builder lost `allowBoarding`/`allowAlighting`."
-        },
-        {
-          "pr": 5267,
-          "text": "`WithinDayTravelTime` treats vehicles still on a link as a lower bound of its travel time. Before, a blocked link fell back to free speed after the observation window, so within-day rerouting and the DVRP online travel time estimate (DRT, taxi) sent vehicles straight into the jam."
-        },
-        {
-          "pr": 5328,
-          "text": "Distributed simulation (code in core): stuck agents are scored as in the QSim, messages of the last time step are still delivered, and stuck events of passengers carry their own mode. Scores of DSim runs change."
-        },
-        {
-          "pr": 5327,
-          "text": "Only a comment and formatting in `QueueWithBuffer` (flow capacity easing for vehicles with a small PCU), no logic change. The title does not follow the Conventional Commits format."
-        }
-      ],
-      "action": "Expect slightly different results in kinematicWaves runs, and different travel times and routes in within-day or DVRP scenarios with congestion."
+     "pr": 5340,
+     "text": "Smart charging per person: `myopic` (cheapest intervals within the charging session), `minmax` and `replay`."
     },
     {
-      "title": "Railsim: kinematics, reservations and missing events",
-      "prs": [
-        5272,
-        5274,
-        5275,
-        5277
-      ],
-      "summary": "Four fixes from Dec 3, each with detailed regression tests.",
-      "items": [
-        {
-          "pr": 5272,
-          "text": "After a reversal, the reservations of the arrival tracks are released. Before, the approach track could stay blocked until the end of the day."
-        },
-        {
-          "pr": 5274,
-          "text": "A train's approved distance is clamped at zero. Negative values led to a target speed of NaN, and the train drove backwards."
-        },
-        {
-          "pr": 5275,
-          "text": "The link change of a decelerating train is timed by kinematics. Before, the head could jump to the next link up to several hundred metres too early."
-        },
-        {
-          "pr": 5277,
-          "text": "Each leg now ends with a `VehicleLeavesTrafficEvent` and a `PersonLeavesVehicleEvent`, in the same order as in the QSim. Viewers that remove vehicles only on this event kept finished trains at their last position."
-        }
-      ],
-      "action": "Railsim results and event files change (among other things, two more events per leg). Regenerate reference values and event analyses if needed."
+     "pr": 5341,
+     "text": "Strategy `daily`: optimises energy purchase across all planned charging opportunities of the day, using a consumption forecast. New dependency: ojAlgo."
     },
     {
-      "title": "Accessibility: per person and with DRT service quality",
-      "prs": [
-        4806,
-        5351,
-        5060
-      ],
-      "summary": "Three PRs; the new features are opt-in.",
-      "items": [
-        {
-          "pr": 4806,
-          "text": "With `personBased = true`, accessibility is computed per person instead of per measuring point (measuring points from the population) and written as one CSV row per person and time of day. The SimWrapper dashboards were adapted."
-        },
-        {
-          "pr": 5351,
-          "text": "Person-based accessibility uses each person's scoring parameters, for example an income-dependent marginal utility of money. New option `includeDailyMonetaryConstant` (default: off)."
-        },
-        {
-          "pr": 5060,
-          "text": "New DRT parameter set `serviceQualityProbe`: at given times it measures wait time, direct and actual ride time, and detour factors between stop or link pairs, and writes `drt_service_quality_probes.csv.gz`. The values feed into DRT accessibility; with `writeDrtStopPairs`, the queried pairs are also written to `drt_stop_pairs_queried.csv`."
-        }
-      ],
-      "action": null
+     "pr": 5343,
+     "text": "Managed V2G operators with their own tariffs and shared feed-in limits."
     },
     {
-      "title": "Other changes",
-      "prs": [
-        5338,
-        5334
-      ],
-      "summary": null,
-      "items": [
-        {
-          "pr": 5338,
-          "text": "ATAP (approximation of Nash equilibria, by VTI): stability and performance improvements and fixes in the emulation (time of the last link; `qsim.endTime = 0` counts as unlimited). New: optional logging of the emulation gap (`emulationGap.csv`). The thread count now follows `global.numberOfThreads`."
-        },
-        {
-          "pr": 5334,
-          "text": "common: parameter sets can occur several times (`addMultiDefinition`). This is the basis for the named EV tariffs."
-        }
-      ],
-      "action": null
+     "pr": 5350,
+     "text": "Tariff and V2G analyses as CSV, e.g. `sevc_charging_tariffs.csv`; time resolution via `analysisInterval` (default 900 s)."
+    },
+    {
+     "pr": null,
+     "text": "Smaller pieces: a time series utility (#5335), delayed V2G energy events in DSim (#5349), tests (#5346), an eDRT example with price-aware charging (#5345), typo fixes (#5354: the charger attribute is `sevc:tariffs` again instead of `sevc:tarrifs`) and a Guice circular dependency when loading chargers from XML with `StrategicChargingModule` (#5355)."
     }
-  ],
-  "dependencies_note": "Relevant if your own projects use these libraries directly or pin their versions. ojAlgo entered the EV contrib with #5341 and was raised to 58.0.0 one day later."
+   ],
+   "action": "Migrate SEVC configs from the old cost parameter sets to tariffs. Adapt custom `ChargingStrategy` implementations and code that creates `ChargingSlot`s. Prepare analyses of `EnergyChargedEvent` for negative energy values."
+  },
+  {
+   "title": "DRT: wait time redefined, stop candidates in the event",
+   "prs": [
+    5323,
+    5319,
+    5324,
+    5322
+   ],
+   "summary": "This is the only change in the period that is explicitly flagged as breaking. It mainly affects analyses of prebooking scenarios.",
+   "items": [
+    {
+     "pr": 5323,
+     "text": "The `waitTime` of a DRT leg now counts from the earliest possible departure, whichever pickup stop is chosen; the lead time of a prebooking no longer counts as waiting. The actual wait at the stop is in the new last column `waitTimeAtStop` of `drt_legs.csv`. In prebooking runs, `totalTravelTime_mean`, the travel time plots and the wait estimate of `OnlineSimulationBasedDrtEstimator` change as well."
+    },
+    {
+     "pr": 5319,
+     "text": "`DrtRequestSubmittedEvent` reports the stop candidates of a request (attribute `stopCandidates`, JSON with coordinates, walk time and walk distance). Types were renamed for this (`DrtStopCandidate(s)` → `RequestStopCandidate(s)`), and prebooking requires a `DrtRequestCreator`."
+    },
+    {
+     "pr": 5324,
+     "text": "New options `slotRoundRobin` and `refineVariants` for `RepeatedSelectiveInsertionSearch`, off by default."
+    },
+    {
+     "pr": 5322,
+     "text": "drt-extensions: shift breaks that already hold requests are no longer moved. Before, schedules could end up with a pickup without its dropoff, or vice versa."
+    }
+   ],
+   "action": "Check parsers and analyses of `drt_legs.csv` for the additional column. Do not compare wait times of prebooking runs directly with older runs."
+  },
+  {
+   "title": "Freight: clean-up with unflagged breaking changes",
+   "prs": [
+    5330
+   ],
+   "summary": "#5330 is titled as a refactoring, but it changes the API as well as input and output formats.",
+   "items": [
+    {
+     "pr": null,
+     "text": "**API:** methods in `CarrierShipment` and `CarrierService` that were deprecated since late 2024 or early 2025 are removed (e.g. `getSize()`, `getFrom()`, `setPickupTimeWindow(…)`). `getServiceStaringTimeWindow()` is now `getServiceStartingTimeWindow()`."
+    },
+    {
+     "pr": null,
+     "text": "**Carrier and LSP XML:** the time window attributes are now `latestStart` (instead of `latestEnd`) as well as `earliestStartPickup`/`latestStartPickup` and `earliestStartDelivery`/`latestStartDelivery` (instead of `startPickup`/`endPickup` etc.). Old names are still accepted when reading; only the new ones are written."
+    },
+    {
+     "pr": null,
+     "text": "**small-scale-traffic-generation:** the CSV columns `firstJobElementStartTime`/`…EndTime` (and `secondJobElement…`) are now `…EarliestStartTime`/`…LatestStartTime`. The old names are no longer accepted."
+    }
+   ],
+   "action": "Recompile your code against the new API. Switch scripts that read `output_carriers.xml.gz` or LSP outputs to the new attribute names. Rename the columns of demand CSV files."
+  },
+  {
+   "title": "Core: kinematicWaves, transit schedule, within-day travel times, DSim scoring",
+   "prs": [
+    5310,
+    5331,
+    5267,
+    5328,
+    5327
+   ],
+   "summary": "No breaking changes in core, but three changes that can shift results.",
+   "items": [
+    {
+     "pr": 5310,
+     "text": "With `kinematicWaves`, the QSim refilled a link's inflow capacity only while the link was active. A vehicle with a high PCU, e.g. a truck on a short link, could leave the inflow capacity negative and block the link until the stuck time. Missed refills are now caught up, and the inflow capacity starts full, as in DSim. This slightly changes every kinematicWaves run."
+    },
+    {
+     "pr": 5331,
+     "text": "`TransitRouteStop` has the optional attributes `onDemand` (on-demand stop, e.g. from GTFS `pickup_type`/`drop_off_type` 2 and 3) and `latestDepartureOffset` (latest possible departure, i.e. a departure window). `transitSchedule_v2.dtd` is extended accordingly. The attributes are only written when set, and the new interface methods are default methods. The simulation does not use them yet. Also fixed: the copy builder lost `allowBoarding`/`allowAlighting`."
+    },
+    {
+     "pr": 5267,
+     "text": "`WithinDayTravelTime` treats vehicles still on a link as a lower bound of its travel time. Before, a blocked link fell back to free speed after the observation window, so within-day rerouting and the DVRP online travel time estimate (DRT, taxi) sent vehicles straight into the jam."
+    },
+    {
+     "pr": 5328,
+     "text": "Distributed simulation (code in core): stuck agents are scored as in the QSim, messages of the last time step are still delivered, and stuck events of passengers carry their own mode. Scores of DSim runs change."
+    },
+    {
+     "pr": 5327,
+     "text": "Only a comment and formatting in `QueueWithBuffer` (flow capacity easing for vehicles with a small PCU), no logic change. The title does not follow the Conventional Commits format."
+    }
+   ],
+   "action": "Expect slightly different results in kinematicWaves runs, and different travel times and routes in within-day or DVRP scenarios with congestion."
+  },
+  {
+   "title": "Railsim: kinematics, reservations and missing events",
+   "prs": [
+    5272,
+    5274,
+    5275,
+    5277
+   ],
+   "summary": "Four fixes from Dec 3, each with detailed regression tests.",
+   "items": [
+    {
+     "pr": 5272,
+     "text": "After a reversal, the reservations of the arrival tracks are released. Before, the approach track could stay blocked until the end of the day."
+    },
+    {
+     "pr": 5274,
+     "text": "A train's approved distance is clamped at zero. Negative values led to a target speed of NaN, and the train drove backwards."
+    },
+    {
+     "pr": 5275,
+     "text": "The link change of a decelerating train is timed by kinematics. Before, the head could jump to the next link up to several hundred metres too early."
+    },
+    {
+     "pr": 5277,
+     "text": "Each leg now ends with a `VehicleLeavesTrafficEvent` and a `PersonLeavesVehicleEvent`, in the same order as in the QSim. Viewers that remove vehicles only on this event kept finished trains at their last position."
+    }
+   ],
+   "action": "Railsim results and event files change (among other things, two more events per leg). Regenerate reference values and event analyses if needed."
+  },
+  {
+   "title": "Accessibility: per person and with DRT service quality",
+   "prs": [
+    4806,
+    5351,
+    5060
+   ],
+   "summary": "Three PRs; the new features are opt-in.",
+   "items": [
+    {
+     "pr": 4806,
+     "text": "With `personBased = true`, accessibility is computed per person instead of per measuring point (measuring points from the population) and written as one CSV row per person and time of day. The SimWrapper dashboards were adapted."
+    },
+    {
+     "pr": 5351,
+     "text": "Person-based accessibility uses each person's scoring parameters, for example an income-dependent marginal utility of money. New option `includeDailyMonetaryConstant` (default: off)."
+    },
+    {
+     "pr": 5060,
+     "text": "New DRT parameter set `serviceQualityProbe`: at given times it measures wait time, direct and actual ride time, and detour factors between stop or link pairs, and writes `drt_service_quality_probes.csv.gz`. The values feed into DRT accessibility; with `writeDrtStopPairs`, the queried pairs are also written to `drt_stop_pairs_queried.csv`."
+    }
+   ],
+   "action": null
+  },
+  {
+   "title": "Other changes",
+   "prs": [
+    5338,
+    5334
+   ],
+   "summary": null,
+   "items": [
+    {
+     "pr": 5338,
+     "text": "ATAP (approximation of Nash equilibria, by VTI): stability and performance improvements and fixes in the emulation (time of the last link; `qsim.endTime = 0` counts as unlimited). New: optional logging of the emulation gap (`emulationGap.csv`). The thread count now follows `global.numberOfThreads`."
+    },
+    {
+     "pr": 5334,
+     "text": "common: parameter sets can occur several times (`addMultiDefinition`). This is the basis for the named EV tariffs."
+    }
+   ],
+   "action": null
+  }
+ ],
+ "dependencies_note": "Relevant if your own projects use these libraries directly or pin their versions. ojAlgo entered the EV contrib with #5341 and was raised to 58.0.0 one day later."
 }

@@ -21,23 +21,23 @@
 |---|---|---|---|---|---|---|---:|---|
 | [#5267](https://github.com/matsim-org/matsim-libs/pull/5267) | core | count trips in progress in WithinDayTravelTime | Fix | Medium | – | Results | +285 / −12 | Dec 3 |
 | [#5327](https://github.com/matsim-org/matsim-libs/pull/5327) | core | add a longer comment | Comment | Low | – | – | +22 / −2 | Dec 7 |
-| [#5328](https://github.com/matsim-org/matsim-libs/pull/5328) | core | score stuck agents as the QSim does, deliver the last time step's messages | Fix | Medium | – | Results | +296 / −47 | Dec 9 |
-| [#5331](https://github.com/matsim-org/matsim-libs/pull/5331) | core | add onDemand and latestDepartureOffset to transit route stop | Feature | Medium | – | Input, API | +342 / −2 | Dec 10 |
-| [#5310](https://github.com/matsim-org/matsim-libs/pull/5310) | core | refill and scale the inflow capacity of kinematicWaves (#5239) | Fix | High | – | Results | +406 / −34 | Dec 15 |
+| [#5328](https://github.com/matsim-org/matsim-libs/pull/5328) | core | score stuck agents as the QSim does, deliver the last time step's messages | Fix | Low | – | Results | +296 / −47 | Dec 9 |
+| [#5331](https://github.com/matsim-org/matsim-libs/pull/5331) | core | add onDemand and latestDepartureOffset to transit route stop | Feature | Low | – | Input, API | +342 / −2 | Dec 10 |
+| [#5310](https://github.com/matsim-org/matsim-libs/pull/5310) | core | refill and scale the inflow capacity of kinematicWaves (#5239) | Fix | Medium | – | Results | +406 / −34 | Dec 15 |
 | [#4806](https://github.com/matsim-org/matsim-libs/pull/4806) | accessibility | Person-based accessibility | Feature | Medium | – | Config, Output | +970 / −86 | Dec 14 |
 | [#5351](https://github.com/matsim-org/matsim-libs/pull/5351) | accessibility | use each person's scoring parameters in person-based accessibility | Feature | Low | – | Config, Results | +580 / −63 | Dec 15 |
 | [#5338](https://github.com/matsim-org/matsim-libs/pull/5338) | atap | stability and performance improvements | Feature | Medium | – | Results, Output | +3,463 / −410 | Dec 13 |
 | [#5334](https://github.com/matsim-org/matsim-libs/pull/5334) | common | support repeated configurable parameter sets | Feature | Low | – | API | +173 / −10 | Dec 11 |
-| [#5323](https://github.com/matsim-org/matsim-libs/pull/5323) | drt | wait time counts from the earliest departure, report the wait at the stop separately | Fix | High | **Yes** (flagged) | Output, Results | +35 / −15 | Dec 2 |
+| [#5323](https://github.com/matsim-org/matsim-libs/pull/5323) | drt | wait time counts from the earliest departure, report the wait at the stop separately | Fix | Medium | **Yes** (flagged) | Output, Results | +35 / −15 | Dec 2 |
 | [#5324](https://github.com/matsim-org/matsim-libs/pull/5324) | drt | slot round robin and variant refinement for repeated selective insertion | Feature | Low | – | Config | +463 / −17 | Dec 2 |
 | [#5319](https://github.com/matsim-org/matsim-libs/pull/5319) | drt | report stop candidates in the DrtRequest submitted event | Feature | Medium | Possible | API, Events | +465 / −161 | Dec 3 |
 | [#5060](https://github.com/matsim-org/matsim-libs/pull/5060) | drt | DRT Level of Service Output + Integration into DRT Accessibility | Feature | Medium | – | Config, Output | +1,502 / −57 | Dec 14 |
 | [#5322](https://github.com/matsim-org/matsim-libs/pull/5322) | drt-extensions | do not move a shift break that holds requests | Fix | Low | – | Results | +52 / −0 | Dec 1 |
 | [#5345](https://github.com/matsim-org/matsim-libs/pull/5345) | drt-extensions | add price-aware smart charging example | Feature | Low | – | – | +256 / −0 | Dec 14 |
 | [#5335](https://github.com/matsim-org/matsim-libs/pull/5335) | ev | add time sequence utility | Feature | Low | – | – | +889 / −0 | Dec 12 |
-| [#5336](https://github.com/matsim-org/matsim-libs/pull/5336) | ev | support variable and bidirectional charging power | Feature | High | **Yes** (not flagged) | API, Events, Input | +1,194 / −110 | Dec 12 |
+| [#5336](https://github.com/matsim-org/matsim-libs/pull/5336) | ev | support variable and bidirectional charging power | Feature | Medium | **Yes** (not flagged) | API, Events, Input | +1,194 / −110 | Dec 12 |
 | [#5337](https://github.com/matsim-org/matsim-libs/pull/5337) | ev | add charging session contexts and provider hooks | Refactoring | Medium | **Yes** (not flagged) | API | +1,321 / −352 | Dec 12 |
-| [#5339](https://github.com/matsim-org/matsim-libs/pull/5339) | ev | integrate charging tariffs and billing | Feature | High | **Yes** (not flagged) | Config, API, Events, Output | +3,071 / −1,355 | Dec 13 |
+| [#5339](https://github.com/matsim-org/matsim-libs/pull/5339) | ev | integrate charging tariffs and billing | Feature | Medium | **Yes** (not flagged) | Config, API, Events, Output | +3,071 / −1,355 | Dec 13 |
 | [#5340](https://github.com/matsim-org/matsim-libs/pull/5340) | ev | add myopic smart charging and scheduled power policies | Feature | Medium | – | Config | +1,573 / −17 | Dec 13 |
 | [#5341](https://github.com/matsim-org/matsim-libs/pull/5341) | ev | add daily smart charging and energy forecasts | Feature | Medium | – | Config, Build | +2,082 / −87 | Dec 13 |
 | [#5343](https://github.com/matsim-org/matsim-libs/pull/5343) | ev | add managed V2G operators and tariffs | Feature | Medium | – | Config | +3,558 / −55 | Dec 14 |
@@ -46,9 +46,9 @@
 | [#5350](https://github.com/matsim-org/matsim-libs/pull/5350) | ev | tariff analysis for smart and v2g charging | Feature | Low | – | Output | +790 / −7 | Dec 14 |
 | [#5354](https://github.com/matsim-org/matsim-libs/pull/5354) | ev | fix sevc:tarrifs attribute and strategic charging tariff typos | Fix | Low | – | Input | +19 / −22 | Dec 15 |
 | [#5355](https://github.com/matsim-org/matsim-libs/pull/5355) | ev | break Guice circular dependency when loading XML chargers with StrategicChargingModule | Fix | Low | – | – | +81 / −16 | Dec 15 |
-| [#5330](https://github.com/matsim-org/matsim-libs/pull/5330) | freight | Cleanup carriers | Refactoring | High | **Yes** (not flagged) | API, Input, Output | +359 / −497 | Dec 15 |
-| [#5272](https://github.com/matsim-org/matsim-libs/pull/5272) | railsim | release arrival reservations at a reversal and never reverse onto unheld track | Fix | Medium | – | Results | +691 / −62 | Dec 3 |
-| [#5274](https://github.com/matsim-org/matsim-libs/pull/5274) | railsim | clamp the approved distance of a train to zero | Fix | Medium | – | Results | +112 / −1 | Dec 3 |
+| [#5330](https://github.com/matsim-org/matsim-libs/pull/5330) | freight | Cleanup carriers | Refactoring | Medium | **Yes** (not flagged) | API, Input, Output | +359 / −497 | Dec 15 |
+| [#5272](https://github.com/matsim-org/matsim-libs/pull/5272) | railsim | release arrival reservations at a reversal and never reverse onto unheld track | Fix | Low | – | Results | +691 / −62 | Dec 3 |
+| [#5274](https://github.com/matsim-org/matsim-libs/pull/5274) | railsim | clamp the approved distance of a train to zero | Fix | Low | – | Results | +112 / −1 | Dec 3 |
 | [#5275](https://github.com/matsim-org/matsim-libs/pull/5275) | railsim | time the link change of a decelerating train by kinematics | Fix | Medium | – | Results, Events | +195 / −2 | Dec 3 |
 | [#5277](https://github.com/matsim-org/matsim-libs/pull/5277) | railsim | emit vehicle and person leave events at the end of a leg | Fix | Medium | – | Events | +175 / −1 | Dec 3 |
 | [#5342](https://github.com/matsim-org/matsim-libs/pull/5342) | Build & CI | bump the bag-of-cats group across 1 directory with 45 updates | Build | Low | – | Build | +67 / −45 | Dec 14 |
