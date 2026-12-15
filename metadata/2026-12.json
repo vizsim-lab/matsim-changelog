@@ -1,0 +1,283 @@
+{
+ "repo": "matsim-org/matsim-libs",
+ "month": "2026-12",
+ "fetched_at": "2026-12-15T13:37+01:00",
+ "prs": {
+  "5355": {
+   "login": "marecabo",
+   "bot": false,
+   "labels": []
+  },
+  "5354": {
+   "login": "marecabo",
+   "bot": false,
+   "labels": []
+  },
+  "5351": {
+   "login": "jakobrehmann",
+   "bot": false,
+   "labels": []
+  },
+  "5350": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
+  "5349": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
+  "5348": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5346": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
+  "5345": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
+  "5343": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
+  "5342": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5341": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
+  "5340": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
+  "5339": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
+  "5338": {
+   "login": "mrieser",
+   "bot": false,
+   "labels": []
+  },
+  "5337": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
+  "5336": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
+  "5335": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
+  "5334": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
+  "5331": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5330": {
+   "login": "rewertvsp",
+   "bot": false,
+   "labels": []
+  },
+  "5328": {
+   "login": "michaz",
+   "bot": false,
+   "labels": []
+  },
+  "5327": {
+   "login": "kainagel",
+   "bot": false,
+   "labels": []
+  },
+  "5324": {
+   "login": "mfrawley-moia",
+   "bot": false,
+   "labels": []
+  },
+  "5323": {
+   "login": "mfrawley-moia",
+   "bot": false,
+   "labels": []
+  },
+  "5322": {
+   "login": "mfrawley-moia",
+   "bot": false,
+   "labels": []
+  },
+  "5319": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5313": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "github_actions"
+   ]
+  },
+  "5310": {
+   "login": "paulheinr",
+   "bot": false,
+   "labels": []
+  },
+  "5277": {
+   "login": "NicDul",
+   "bot": false,
+   "labels": []
+  },
+  "5275": {
+   "login": "NicDul",
+   "bot": false,
+   "labels": []
+  },
+  "5274": {
+   "login": "NicDul",
+   "bot": false,
+   "labels": []
+  },
+  "5272": {
+   "login": "NicDul",
+   "bot": false,
+   "labels": []
+  },
+  "5267": {
+   "login": "mfrawley-moia",
+   "bot": false,
+   "labels": []
+  },
+  "5060": {
+   "login": "jakobrehmann",
+   "bot": false,
+   "labels": []
+  },
+  "4806": {
+   "login": "jakobrehmann",
+   "bot": false,
+   "labels": []
+  }
+ },
+ "open_prs": [
+  {
+   "number": 5306,
+   "title": "feat(raptor): route on timetable versions with times per departure and stop",
+   "who": "paulheinr",
+   "date": "2026-12-15",
+   "created": "2026-11-23",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 5325,
+   "title": "build[Accessibility]: accessibilityBerlinAutofrei accessibility contrib changes",
+   "who": "Brendan-Lawton",
+   "date": "2026-12-14",
+   "created": "2026-12-02",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 5270,
+   "title": "build(deps): bump org.apache.fory:fory-core from 1.7.7 to 1.7.8",
+   "who": "dependabot[bot]",
+   "date": "2026-12-14",
+   "created": "2026-11-16",
+   "draft": false,
+   "is_bot": true
+  },
+  {
+   "number": 5344,
+   "title": "feat(analysis): write PT counterparts of the DRT customer and vehicle stats",
+   "who": "mfrawley-moia",
+   "date": "2026-12-14",
+   "created": "2026-12-14",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 5332,
+   "title": "ci: deploy DTDs on push to main",
+   "who": "nkuehnel",
+   "date": "2026-12-13",
+   "created": "2026-12-11",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 5130,
+   "title": "feat(SimWrapper): Select link analysis",
+   "who": "Brendan-Lawton",
+   "date": "2026-12-11",
+   "created": "2026-08-18",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 4265,
+   "title": "feat: scenario comparison dashboard",
+   "who": "Brendan-Lawton",
+   "date": "2026-12-11",
+   "created": "2025-09-10",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 5329,
+   "title": "fix(QSim): stop QNodeImpl loops when no in-link is left",
+   "who": "MikeEgorshev",
+   "date": "2026-12-09",
+   "created": "2026-12-09",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 5259,
+   "title": "fix(vtts): ask the run's scoring function for MUSE, money and travel",
+   "who": "michaz",
+   "date": "2026-12-07",
+   "created": "2026-11-07",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 4683,
+   "title": "fix(analysis): write coord of activity with facilities in ActivityWriter",
+   "who": "marecabo",
+   "date": "2026-12-01",
+   "created": "2026-02-05",
+   "draft": false,
+   "is_bot": false
+  }
+ ]
+}

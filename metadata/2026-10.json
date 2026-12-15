@@ -1,0 +1,164 @@
+{
+ "repo": "matsim-org/matsim-libs",
+ "month": "2026-10",
+ "fetched_at": "2026-12-15T13:37+01:00",
+ "prs": {
+  "5242": {
+   "login": "mrieser",
+   "bot": false,
+   "labels": []
+  },
+  "5241": {
+   "login": "mrieser",
+   "bot": false,
+   "labels": []
+  },
+  "5240": {
+   "login": "tschlenther",
+   "bot": false,
+   "labels": [
+    "bug"
+   ]
+  },
+  "5231": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5229": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "github_actions"
+   ]
+  },
+  "5228": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5226": {
+   "login": "samuelhoenle",
+   "bot": false,
+   "labels": []
+  },
+  "5222": {
+   "login": "samuelhoenle",
+   "bot": false,
+   "labels": []
+  },
+  "5220": {
+   "login": "michaz",
+   "bot": false,
+   "labels": []
+  },
+  "5218": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "github_actions"
+   ]
+  },
+  "5217": {
+   "login": "d-roeder",
+   "bot": false,
+   "labels": []
+  },
+  "5215": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5212": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "github_actions"
+   ]
+  },
+  "5211": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5210": {
+   "login": "simei94",
+   "bot": false,
+   "labels": []
+  },
+  "5209": {
+   "login": "Janekdererste",
+   "bot": false,
+   "labels": []
+  },
+  "5208": {
+   "login": "rewertvsp",
+   "bot": false,
+   "labels": []
+  },
+  "5206": {
+   "login": "Janekdererste",
+   "bot": false,
+   "labels": []
+  },
+  "5203": {
+   "login": "jfbischoff",
+   "bot": false,
+   "labels": []
+  },
+  "5202": {
+   "login": "jfbischoff",
+   "bot": false,
+   "labels": []
+  },
+  "5201": {
+   "login": "d-roeder",
+   "bot": false,
+   "labels": []
+  },
+  "5200": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5195": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5183": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "github_actions"
+   ]
+  },
+  "5170": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5141": {
+   "login": "rewertvsp",
+   "bot": false,
+   "labels": []
+  }
+ },
+ "open_prs": null
+}

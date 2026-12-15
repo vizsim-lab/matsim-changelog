@@ -1,0 +1,253 @@
+{
+ "repo": "matsim-org/matsim-libs",
+ "month": "2026-11",
+ "fetched_at": "2026-12-15T13:37+01:00",
+ "prs": {
+  "5324": {
+   "login": "mfrawley-moia",
+   "bot": false,
+   "labels": []
+  },
+  "5323": {
+   "login": "mfrawley-moia",
+   "bot": false,
+   "labels": []
+  },
+  "5322": {
+   "login": "mfrawley-moia",
+   "bot": false,
+   "labels": []
+  },
+  "5320": {
+   "login": "kt86",
+   "bot": false,
+   "labels": []
+  },
+  "5318": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5315": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5314": {
+   "login": "mfrawley-moia",
+   "bot": false,
+   "labels": []
+  },
+  "5312": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5311": {
+   "login": "mfrawley-moia",
+   "bot": false,
+   "labels": []
+  },
+  "5308": {
+   "login": "mfrawley-moia",
+   "bot": false,
+   "labels": []
+  },
+  "5307": {
+   "login": "paulheinr",
+   "bot": false,
+   "labels": []
+  },
+  "5305": {
+   "login": "mrieser",
+   "bot": false,
+   "labels": []
+  },
+  "5304": {
+   "login": "jfbischoff",
+   "bot": false,
+   "labels": []
+  },
+  "5303": {
+   "login": "paulheinr",
+   "bot": false,
+   "labels": []
+  },
+  "5302": {
+   "login": "jfbischoff",
+   "bot": false,
+   "labels": []
+  },
+  "5300": {
+   "login": "vizsim",
+   "bot": false,
+   "labels": []
+  },
+  "5297": {
+   "login": "kainagel",
+   "bot": false,
+   "labels": []
+  },
+  "5296": {
+   "login": "mfrawley-moia",
+   "bot": false,
+   "labels": []
+  },
+  "5294": {
+   "login": "mfrawley-moia",
+   "bot": false,
+   "labels": []
+  },
+  "5292": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5291": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5280": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5279": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5278": {
+   "login": "NicDul",
+   "bot": false,
+   "labels": []
+  },
+  "5276": {
+   "login": "NicDul",
+   "bot": false,
+   "labels": []
+  },
+  "5273": {
+   "login": "NicDul",
+   "bot": false,
+   "labels": []
+  },
+  "5269": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5268": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5264": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5261": {
+   "login": "ikaddoura",
+   "bot": false,
+   "labels": []
+  },
+  "5260": {
+   "login": "paulheinr",
+   "bot": false,
+   "labels": []
+  },
+  "5256": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5255": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5254": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5253": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5252": {
+   "login": "kt86",
+   "bot": false,
+   "labels": []
+  },
+  "5251": {
+   "login": "kt86",
+   "bot": false,
+   "labels": []
+  },
+  "5250": {
+   "login": "GregorRyb",
+   "bot": false,
+   "labels": []
+  },
+  "5249": {
+   "login": "michaz",
+   "bot": false,
+   "labels": []
+  },
+  "5248": {
+   "login": "michaz",
+   "bot": false,
+   "labels": []
+  },
+  "5247": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5246": {
+   "login": "rewertvsp",
+   "bot": false,
+   "labels": []
+  },
+  "5245": {
+   "login": "mkreuschner",
+   "bot": false,
+   "labels": []
+  },
+  "5242": {
+   "login": "mrieser",
+   "bot": false,
+   "labels": []
+  },
+  "5241": {
+   "login": "mrieser",
+   "bot": false,
+   "labels": []
+  },
+  "5237": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5235": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
+  "5233": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5221": {
+   "login": "paulheinr",
+   "bot": false,
+   "labels": []
+  }
+ },
+ "open_prs": null
+}
