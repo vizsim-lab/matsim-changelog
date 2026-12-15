@@ -576,11 +576,13 @@ def method_section(data: dict, a: dict, prs: list[dict]) -> list:
         "The area with the most changed production-code lines is used; other areas are listed under the title.",
         "<b>Type:</b> from the Conventional Commits prefix of the title, which the matsim-libs CI enforces.",
         f"<b>Breaking:</b> <i>Yes · flagged</i> = title with {mono('!')} or {mono('BREAKING CHANGE:')} in the "
-        "description. <i>Yes · not flagged</i> = found in the review: removed or renamed public API, removed config "
-        "parameter sets, changed input or output formats. <i>Possible</i> = API changes in new or rarely used parts.",
-        "<b>Impact:</b> <i>High</i> = many users need to act, or results of widely used components change. "
-        "<i>Medium</i> = new features or changed results in one contrib. <i>Low</i> = internal changes, tests, "
-        "small fixes, build.",
+        "description. <i>Yes · not flagged</i> = found in the review: public API, config parameters, command options "
+        "or outputs that users rely on are removed, renamed or change meaning. <i>Possible</i> = only in special "
+        "setups, or in new, internal, DSim or rarely used parts. Changed defaults are not breaking but raise the impact.",
+        "<b>Impact:</b> <i>High</i> = most users or most runs: core defaults or behaviour change results of typical "
+        "runs, runs abort, or widely used core API breaks. <i>Medium</i> = users of one feature or contrib have to act "
+        "or get noticeably different results; substantial new features. <i>Low</i> = everything else: internal "
+        "changes, edge-case fixes, small options, DSim internals, tests, docs, build.",
         "<b>Affects:</b> API (Java code), Config, Input (input files), Output (output files), Events, "
         "Results (simulation results change), Build.",
         "<b>People:</b> contributors appear with their GitHub handle only. Names and e-mail addresses from "

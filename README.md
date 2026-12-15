@@ -14,8 +14,8 @@ changes. Each report comes as a PDF and as Markdown.
 <!-- quarters:start -->
 | Quarter | Status | PRs | Breaking (flagged) | Possibly breaking | Report |
 |---|---|---:|---:|---:|---|
-| Q4 2026 (October – December 2026) | preliminary, as of Dec 15 | 105 | 10 (1) | 3 | [PDF](reports/2026-Q4/matsim-libs-digest-2026-Q4.pdf) · [Markdown](reports/2026-Q4/matsim-libs-digest-2026-Q4.md) |
-| Q3 2026 (July – September 2026) | final | 112 | 2 (1) | 9 | [PDF](reports/2026-Q3/matsim-libs-digest-2026-Q3.pdf) · [Markdown](reports/2026-Q3/matsim-libs-digest-2026-Q3.md) |
+| Q4 2026 (October – December 2026) | preliminary, as of Dec 15 | 105 | 8 (1) | 5 | [PDF](reports/2026-Q4/matsim-libs-digest-2026-Q4.pdf) · [Markdown](reports/2026-Q4/matsim-libs-digest-2026-Q4.md) |
+| Q3 2026 (July – September 2026) | final | 112 | 4 (1) | 7 | [PDF](reports/2026-Q3/matsim-libs-digest-2026-Q3.pdf) · [Markdown](reports/2026-Q3/matsim-libs-digest-2026-Q3.md) |
 | Q2 2026 (April – June 2026) | final | 129 | 1 (0) | 12 | [PDF](reports/2026-Q2/matsim-libs-digest-2026-Q2.pdf) · [Markdown](reports/2026-Q2/matsim-libs-digest-2026-Q2.md) |
 | Q1 2026 (January – March 2026) | final | 158 | 9 (0) | 8 | [PDF](reports/2026-Q1/matsim-libs-digest-2026-Q1.pdf) · [Markdown](reports/2026-Q1/matsim-libs-digest-2026-Q1.md) |
 <!-- quarters:end -->
@@ -26,10 +26,10 @@ changes. Each report comes as a PDF and as Markdown.
 | Month | Status | PRs | Breaking (flagged) | Report |
 |---|---|---:|---:|---|
 | December 2026 | preliminary, as of Dec 15 | 35 | 5 (1) | [PDF](reports/2026-12/matsim-libs-digest-2026-12.pdf) · [Markdown](reports/2026-12/matsim-libs-digest-2026-12.md) |
-| November 2026 | final | 46 | 3 (0) | [PDF](reports/2026-11/matsim-libs-digest-2026-11.pdf) · [Markdown](reports/2026-11/matsim-libs-digest-2026-11.md) |
-| October 2026 | final | 24 | 2 (0) | [PDF](reports/2026-10/matsim-libs-digest-2026-10.pdf) · [Markdown](reports/2026-10/matsim-libs-digest-2026-10.md) |
+| November 2026 | final | 46 | 2 (0) | [PDF](reports/2026-11/matsim-libs-digest-2026-11.pdf) · [Markdown](reports/2026-11/matsim-libs-digest-2026-11.md) |
+| October 2026 | final | 24 | 1 (0) | [PDF](reports/2026-10/matsim-libs-digest-2026-10.pdf) · [Markdown](reports/2026-10/matsim-libs-digest-2026-10.md) |
 | September 2026 | final | 26 | 0 (0) | [PDF](reports/2026-09/matsim-libs-digest-2026-09.pdf) · [Markdown](reports/2026-09/matsim-libs-digest-2026-09.md) |
-| August 2026 | final | 34 | 0 (0) | [PDF](reports/2026-08/matsim-libs-digest-2026-08.pdf) · [Markdown](reports/2026-08/matsim-libs-digest-2026-08.md) |
+| August 2026 | final | 34 | 2 (0) | [PDF](reports/2026-08/matsim-libs-digest-2026-08.pdf) · [Markdown](reports/2026-08/matsim-libs-digest-2026-08.md) |
 | July 2026 | final | 52 | 2 (1) | [PDF](reports/2026-07/matsim-libs-digest-2026-07.pdf) · [Markdown](reports/2026-07/matsim-libs-digest-2026-07.md) |
 | June 2026 | final | 41 | 1 (0) | [PDF](reports/2026-06/matsim-libs-digest-2026-06.pdf) · [Markdown](reports/2026-06/matsim-libs-digest-2026-06.md) |
 | May 2026 | final | 36 | 0 (0) | [PDF](reports/2026-05/matsim-libs-digest-2026-05.pdf) · [Markdown](reports/2026-05/matsim-libs-digest-2026-05.md) |
@@ -50,21 +50,30 @@ replaced by the final version after the period ends.
 - **15th of each month:** preliminary report for the running month, and the
   preliminary report of the running quarter.
 
+If a run fails, the next one catches up: `digest/plan.py` lists every past
+month whose report is missing or still preliminary, and the run creates those
+final reports first (at most three months per run).
+
 The reports are currently produced by a scheduled Claude task that runs the
-steps below, reviews the diffs and commits the result. The workflow
-`.github/workflows/digest.yml` can do the monthly part in GitHub Actions; it is
-manual for now (see the comment in the file to switch over).
+steps below, reviews the diffs, checks the result with `digest/verify.py` and
+commits it. The workflow `.github/workflows/digest.yml` can do the monthly part
+in GitHub Actions; it is manual for now (see the comment in the file to switch
+over).
 
 ## How it works
 
 ```
+digest/plan.py           →  which months and quarters this run has to produce
 digest/fetch_metadata.py →  metadata/<month>.json           GitHub handles, open PRs (GitHub API)
 digest/collect.py        →  reports/<month>/data.json       facts from git
+digest/triage.py         →  overview of the month for the assessment
+digest/pr.py             →  one PR with description and diff
 assessment (Claude)      →  assessments/<month>.json        judgements and texts
 digest/render.py         →  reports/<month>/*.pdf, *.md     monthly layout
 assessment (Claude)      →  assessments/<YYYY>-Q<n>.json    quarterly highlights and one-liners
 digest/quarter.py        →  reports/<YYYY>-Q<n>/*.pdf, *.md quarterly layout
 digest/index.py          →  report tables in this README and reports/README.md
+digest/verify.py         →  checks before the push
 ```
 
 1. **Metadata.** The workflow `pr-metadata.yml` fetches the GitHub handles of
@@ -75,14 +84,19 @@ digest/index.py          →  report tables in this README and reports/README.md
    time, files, lines and diff signals (public signatures, config groups,
    DTD/XSD, events).
 3. **Assess.** Claude reads the data and the diffs and writes impact, breaking
-   verdict and texts, following `prompts/assess.md`. Without this step a
-   heuristic is used (marked with `*` in the table).
+   verdict and texts, following `prompts/assess.md`, which also defines the
+   rating scale with examples. Without this step a heuristic is used (marked
+   with `*` in the table).
 4. **Render.** ReportLab builds the PDF (A4, linked PRs, bookmarks); the
    Markdown version suits GitHub.
 5. **Quarter.** `digest/quarter.py` combines the three monthly reports with a
    short quarterly assessment (highlights, one line per breaking change, a few
    further notable changes; see `prompts/assess.md`). It refuses to render if a
    breaking change lacks its line.
+6. **Verify.** `digest/verify.py` compares PR counts and lines with the git
+   history, checks that every PR is assessed and linked, that the quarter adds
+   up to its months, and that no e-mail address or contributor name appears in
+   the texts.
 
 ## Privacy
 
@@ -104,7 +118,11 @@ python3 digest/render.py --data reports/2026-11/data.json --assessment assessmen
 python3 digest/quarter.py 2026-Q4 --check   # lists breaking changes still missing a line
 python3 digest/quarter.py 2026-Q4
 python3 digest/index.py
+python3 digest/verify.py --repo ../matsim-libs --month 2026-11 --quarter 2026-Q4
 ```
+
+`python3 digest/plan.py` shows what a run on a given day would produce
+(`--today 2027-01-01`).
 
 `digest/fetch_metadata.py` needs a `GITHUB_TOKEN`; without metadata, handles
 fall back to GitHub noreply addresses.

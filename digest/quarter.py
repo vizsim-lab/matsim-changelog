@@ -90,6 +90,8 @@ def check(months: list[dict], qa: dict, strict: bool) -> list[str]:
     for k in qa.get("notable", {}):
         if int(k) not in prs:
             problems.append(f"#{k} in 'notable' is not merged in this quarter")
+        elif prs[int(k)]["j"]["impact"] == "low" or prs[int(k)]["j"]["breaking"] != "no":
+            problems.append(f"#{k} in 'notable' must have impact medium or high and no breaking verdict")
     if strict and problems:
         raise SystemExit("quarterly assessment incomplete:\n  " + "\n  ".join(problems))
     return problems
@@ -303,8 +305,9 @@ def method_points(info: dict, qa: dict, months: list[dict]) -> list[str]:
         f"<b>Source:</b> the monthly digests for {names}, which list every merged pull request with area, type, "
         "impact, breaking status and changed lines, and explain the legend in full. Lines include tests.",
         "<b>Breaking:</b> <i>Yes · flagged</i> = marked in the PR title or description. <i>Yes · not flagged</i> = "
-        "found in the review (removed or renamed API, config parameters, input or output formats). "
-        "<i>Possible</i> = API changes in new or rarely used parts.",
+        "found in the review (removed or renamed API, config parameters, command options or outputs). "
+        "<i>Possible</i> = only special setups, or new, internal, DSim or rarely used parts. <b>Impact:</b> "
+        "<i>High</i> = most users or runs, <i>Medium</i> = users of one feature or contrib, <i>Low</i> = everything else.",
         "<b>People:</b> contributors are counted by GitHub handle; names and e-mail addresses are not used.",
     ]
     by = qa.get("assessed_by") or next((m["a"].get("assessed_by") for m in months if m["a"].get("assessed_by")), None)

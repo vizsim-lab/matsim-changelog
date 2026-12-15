@@ -11,8 +11,15 @@ matsim-org/matsim-libs. The facts are already collected; you add judgement and t
   commits), author, merge time, changed files with area, kind and lines,
   `signals` (hints at API, config, format and event changes), `breaking_marker`
   (title with `!` or a `BREAKING CHANGE:` footer), Dependabot updates.
-- `matsim-libs/`: a clone with the history of the month. Read diffs with
-  `git -C matsim-libs show --stat <sha>` and `git -C matsim-libs show <sha> -- <path>`.
+- `matsim-libs/`: a clone with the history of the month. Tools:
+  - `python3 digest/triage.py work/<MONTH>.json --details` lists all PRs, one
+    line each, with production-code lines, diff signals and a heuristic verdict;
+    `*` marks the PRs whose diff you must read. Major dependency updates are
+    printed for every PR.
+  - `python3 digest/pr.py <number> --stat` (or `--diff --main-only`,
+    `--path '*Config*'`, `--file <path>`) shows a PR with its description and
+    its diff against the first parent. Always look PRs up this way: a few PRs
+    are real merge commits whose subject does not end in `(#<number>)`.
 - `assessments/<MONTH>.json` may already exist from a preliminary run in the
   middle of the month. Then update it: keep the judgements of unchanged PRs,
   add the new PRs, and revise highlights and topics.
@@ -31,20 +38,69 @@ matsim-org/matsim-libs. The facts are already collected; you add judgement and t
    - events: new event types, new or removed attributes, changed meaning
      (e.g. negative values, additional events)
    - behaviour: changed results (scores, travel times, KPIs)
-3. Breaking:
-   - `yes`: flagged as breaking, OR shown by the diff: existing code, configs or
-     input files stop working, or output formats change incompatibly. Keep
-     every flagged breaking change.
-   - `possible`: API changes in very new or rarely used parts.
-   - `no`: everything else. New optional parameters or attributes are not breaking.
-4. Impact: `high` (many users need to act, or results of widely used components
-   change), `medium` (new features or changed results in one contrib), `low`
-   (internal changes, tests, small fixes, build).
-5. `affects`: a subset of `API`, `Config`, `Input`, `Output`, `Events`,
+3. Rate breaking and impact with the scale below. It is the same for every
+   month; the examples come from 2026.
+4. `affects`: a subset of `API`, `Config`, `Input`, `Output`, `Events`,
    `Results`, `Build`.
-6. Group related PRs into topics (e.g. a series in one contrib, several fixes in
+5. Group related PRs into topics (e.g. a series in one contrib, several fixes in
    one module). Every PR with impact `high`/`medium` or breaking other than `no`
    belongs to a topic; unimportant PRs do not need one.
+
+## Rating scale
+
+**Breaking**
+
+- `yes`: flagged by the author (`!` or `BREAKING CHANGE:`; keep every flagged
+  one), or something that worked before stops working for everyone who uses the
+  changed element as intended: public API that user code calls, implements or
+  extends is removed or renamed (also long-deprecated API); a config parameter
+  or parameter set is removed or renamed; command-line options of a command are
+  removed or change meaning; output files, columns, events or attributes are
+  renamed, removed or change meaning.
+  Examples: #4699 (outputs `.zst` instead of `.gz`), #4701 (DRT parameter
+  renamed), #4820 (`MobsimEngine` hook renamed), #4894 (new abstract method in
+  `LeastCostPathCalculator`), #5103 (command options removed), #5110 (`--output`
+  becomes a directory), #5253 (deprecated class removed).
+- `possible`: the change only bites in special setups, or touches parts that
+  user code rarely references directly: internals that modules install
+  (engines, handlers), API added within the last few months, the distributed
+  simulation (DSim), playground packages, legacy syntax deprecated long ago.
+  Examples: #4834 (EV handler replaced), #5220 (`TypicalDurationCalculator`,
+  added three months earlier), #5181 and #5249 (DSim config), #4519 (old
+  underscore syntax for scoring parameters), #5007 (fallback binding removed).
+- `no`: everything else. New optional parameters, attributes or columns
+  appended at the end are not breaking. Changed defaults are not breaking;
+  they raise the impact and get `Results`.
+
+**Impact**: who has to read about the change.
+
+- `high`: most users or most runs. A core default or core behaviour changes the
+  outputs or results of typical runs, runs that worked before now abort, or
+  widely used core API, config or output formats break. Rare: a few per
+  quarter at most.
+  Examples: #4699 (zst outputs), #4680 (scale-factor check aborts runs), #4738
+  (new PT boarding events), #4981 (congested travel times for all network
+  modes).
+- `medium`: users of one feature or contrib. They have to change code, config
+  or scripts, or they get noticeably different results in normal use of the
+  feature (not only in edge cases); or a substantial new feature (new contrib,
+  new mode of operation, new analysis with its own output); or a performance
+  change they will notice.
+  Examples: #4701, #4820, #4752 (consistent access/egress travel times), #4908
+  (time mutation no longer capped at 24:00), #4859 (opt-in CH router), #5143
+  (time-dependent DRT service), #5153 (lost network change events), #5310
+  (kinematicWaves inflow, not the default dynamics), #5336 (EV API).
+- `low`: everything else: internal refactoring and maintenance; fixes of
+  crashes, edge cases or rarely used options; small new options; changes inside
+  DSim unless DSim users have to act; deprecations without removal; removal of
+  long-deprecated API; analysis and dashboard tweaks; tests, docs, build, CI and
+  dependency updates (unless a major update affects downstream builds).
+  Examples: #4887 (FISS travel time fix), #5115 (accessors deprecated), #5217
+  (DSim reproducibility), #5247 (new optional DRT constraint), #5272 (railsim
+  fix after reversals), #5253.
+
+Rate each PR on its own, then compare with neighbouring months: a month with
+many `medium` ratings should have many substantial changes, not a lower bar.
 
 ## Writing rules
 
