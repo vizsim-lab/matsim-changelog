@@ -1,8 +1,168 @@
 {
  "repo": "matsim-org/matsim-libs",
  "month": "2026-12",
- "fetched_at": "2026-12-15T13:37+01:00",
+ "fetched_at": "2027-01-01T07:24+01:00",
  "prs": {
+  "5404": {
+   "login": "mfrawley-moia",
+   "bot": false,
+   "labels": []
+  },
+  "5402": {
+   "login": "mrieser",
+   "bot": false,
+   "labels": []
+  },
+  "5401": {
+   "login": "mrieser",
+   "bot": false,
+   "labels": []
+  },
+  "5389": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5388": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5387": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5386": {
+   "login": "jfbischoff",
+   "bot": false,
+   "labels": []
+  },
+  "5385": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5384": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5383": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
+  "5382": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
+  "5380": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5378": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5377": {
+   "login": "marecabo",
+   "bot": false,
+   "labels": [
+    "github_actions"
+   ]
+  },
+  "5375": {
+   "login": "jfbischoff",
+   "bot": false,
+   "labels": []
+  },
+  "5374": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5372": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5371": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "github_actions"
+   ]
+  },
+  "5370": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5369": {
+   "login": "ikaddoura",
+   "bot": false,
+   "labels": []
+  },
+  "5368": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5367": {
+   "login": "jfbischoff",
+   "bot": false,
+   "labels": []
+  },
+  "5365": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
+  "5364": {
+   "login": "rewertvsp",
+   "bot": false,
+   "labels": []
+  },
+  "5361": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5360": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5359": {
+   "login": "tschlenther",
+   "bot": false,
+   "labels": []
+  },
+  "5357": {
+   "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
   "5355": {
    "login": "marecabo",
    "bot": false,
@@ -43,6 +203,11 @@
   },
   "5345": {
    "login": "sebhoerl",
+   "bot": false,
+   "labels": []
+  },
+  "5344": {
+   "login": "mfrawley-moia",
    "bot": false,
    "labels": []
   },
@@ -99,6 +264,11 @@
    "bot": false,
    "labels": []
   },
+  "5332": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
   "5331": {
    "login": "nkuehnel",
    "bot": false,
@@ -106,6 +276,11 @@
   },
   "5330": {
    "login": "rewertvsp",
+   "bot": false,
+   "labels": []
+  },
+  "5329": {
+   "login": "MikeEgorshev",
    "bot": false,
    "labels": []
   },
@@ -152,6 +327,21 @@
    "bot": false,
    "labels": []
   },
+  "5309": {
+   "login": "nkuehnel",
+   "bot": false,
+   "labels": []
+  },
+  "5306": {
+   "login": "paulheinr",
+   "bot": false,
+   "labels": []
+  },
+  "5301": {
+   "login": "vizsim",
+   "bot": false,
+   "labels": []
+  },
   "5277": {
    "login": "NicDul",
    "bot": false,
@@ -172,8 +362,31 @@
    "bot": false,
    "labels": []
   },
+  "5270": {
+   "login": "dependabot[bot]",
+   "bot": true,
+   "labels": [
+    "dependencies",
+    "java"
+   ]
+  },
   "5267": {
    "login": "mfrawley-moia",
+   "bot": false,
+   "labels": []
+  },
+  "5259": {
+   "login": "michaz",
+   "bot": false,
+   "labels": []
+  },
+  "5225": {
+   "login": "samuelhoenle",
+   "bot": false,
+   "labels": []
+  },
+  "5214": {
+   "login": "davibicudo",
    "bot": false,
    "labels": []
   },
@@ -190,11 +403,137 @@
  },
  "open_prs": [
   {
-   "number": 5306,
-   "title": "feat(raptor): route on timetable versions with times per departure and stop",
-   "who": "paulheinr",
+   "number": 5403,
+   "title": "build(deps): bump the bag-of-cats group across 1 directory with 5 updates",
+   "who": "dependabot[bot]",
+   "date": "2026-12-31",
+   "created": "2026-12-29",
+   "draft": false,
+   "is_bot": true
+  },
+  {
+   "number": 5395,
+   "title": "feat(sbb-extensions): optional range tree routing for pt skims",
+   "who": "nkuehnel",
+   "date": "2026-12-31",
+   "created": "2026-12-28",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 4437,
+   "title": "feat: fill in the reason field for the abort event when caused by mobsim endtime",
+   "who": "kainagel",
+   "date": "2026-12-31",
+   "created": "2025-11-06",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 4682,
+   "title": "fix(analysis): write coord of activity with facilities in PersonWriter",
+   "who": "marecabo",
+   "date": "2026-12-31",
+   "created": "2026-02-05",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 5396,
+   "title": "refactor(core): move TimeDiscretizer from common to core",
+   "who": "nkuehnel",
+   "date": "2026-12-31",
+   "created": "2026-12-28",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 5399,
+   "title": "perf(core): nce performance",
+   "who": "nkuehnel",
+   "date": "2026-12-31",
+   "created": "2026-12-28",
+   "draft": true,
+   "is_bot": false
+  },
+  {
+   "number": 5405,
+   "title": "perf(raptor): range tree keeps labels of earlier runs on ties",
+   "who": "nkuehnel",
+   "date": "2026-12-31",
+   "created": "2026-12-29",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 5400,
+   "title": "feat(road pricing): new file format `roadpricing_v2` and `TollCosts` API",
+   "who": "mrieser",
+   "date": "2026-12-29",
+   "created": "2026-12-28",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 5394,
+   "title": "fix(noise): don't count parked time as travel time",
+   "who": "JRusak",
+   "date": "2026-12-27",
+   "created": "2026-12-27",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 5393,
+   "title": "fix(core): set config and iteration number on modules from installOverridingQSimModule",
+   "who": "dodoshell",
+   "date": "2026-12-26",
+   "created": "2026-12-26",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 5391,
+   "title": "fix(application): handle pollutants without emissions in AirPollutionAnalysis",
+   "who": "tnoud",
+   "date": "2026-12-25",
+   "created": "2026-12-25",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 5390,
+   "title": "fix(emissions): EmissionsOnLinkEventHandler must not change cold emission events",
+   "who": "tnoud",
+   "date": "2026-12-25",
+   "created": "2026-12-25",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 5316,
+   "title": "docs: add prerequisites and project structure to README",
+   "who": "Hardik0810",
+   "date": "2026-12-23",
+   "created": "2026-11-25",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 5363,
+   "title": "perf(qsim): find the next seep vehicle without copying the vehicle queue",
+   "who": "vizsim",
+   "date": "2026-12-16",
+   "created": "2026-12-16",
+   "draft": false,
+   "is_bot": false
+  },
+  {
+   "number": 5130,
+   "title": "feat(SimWrapper): Select link analysis",
+   "who": "Brendan-Lawton",
    "date": "2026-12-15",
-   "created": "2026-11-23",
+   "created": "2026-08-18",
    "draft": false,
    "is_bot": false
   },
@@ -204,69 +543,6 @@
    "who": "Brendan-Lawton",
    "date": "2026-12-14",
    "created": "2026-12-02",
-   "draft": false,
-   "is_bot": false
-  },
-  {
-   "number": 5270,
-   "title": "build(deps): bump org.apache.fory:fory-core from 1.7.7 to 1.7.8",
-   "who": "dependabot[bot]",
-   "date": "2026-12-14",
-   "created": "2026-11-16",
-   "draft": false,
-   "is_bot": true
-  },
-  {
-   "number": 5344,
-   "title": "feat(analysis): write PT counterparts of the DRT customer and vehicle stats",
-   "who": "mfrawley-moia",
-   "date": "2026-12-14",
-   "created": "2026-12-14",
-   "draft": false,
-   "is_bot": false
-  },
-  {
-   "number": 5332,
-   "title": "ci: deploy DTDs on push to main",
-   "who": "nkuehnel",
-   "date": "2026-12-13",
-   "created": "2026-12-11",
-   "draft": false,
-   "is_bot": false
-  },
-  {
-   "number": 5130,
-   "title": "feat(SimWrapper): Select link analysis",
-   "who": "Brendan-Lawton",
-   "date": "2026-12-11",
-   "created": "2026-08-18",
-   "draft": false,
-   "is_bot": false
-  },
-  {
-   "number": 4265,
-   "title": "feat: scenario comparison dashboard",
-   "who": "Brendan-Lawton",
-   "date": "2026-12-11",
-   "created": "2025-09-10",
-   "draft": false,
-   "is_bot": false
-  },
-  {
-   "number": 5329,
-   "title": "fix(QSim): stop QNodeImpl loops when no in-link is left",
-   "who": "MikeEgorshev",
-   "date": "2026-12-09",
-   "created": "2026-12-09",
-   "draft": false,
-   "is_bot": false
-  },
-  {
-   "number": 5259,
-   "title": "fix(vtts): ask the run's scoring function for MUSE, money and travel",
-   "who": "michaz",
-   "date": "2026-12-07",
-   "created": "2026-11-07",
    "draft": false,
    "is_bot": false
   },
