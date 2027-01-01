@@ -14,7 +14,7 @@ changes. Each report comes as a PDF and as Markdown.
 <!-- quarters:start -->
 | Quarter | Status | PRs | Breaking (flagged) | Possibly breaking | Report |
 |---|---|---:|---:|---:|---|
-| Q4 2026 (October – December 2026) | preliminary, as of Dec 15 | 105 | 8 (1) | 5 | [PDF](reports/2026-Q4/matsim-libs-digest-2026-Q4.pdf) · [Markdown](reports/2026-Q4/matsim-libs-digest-2026-Q4.md) |
+| Q4 2026 (October – December 2026) | final | 143 | 9 (1) | 8 | [PDF](reports/2026-Q4/matsim-libs-digest-2026-Q4.pdf) · [Markdown](reports/2026-Q4/matsim-libs-digest-2026-Q4.md) |
 | Q3 2026 (July – September 2026) | final | 112 | 4 (1) | 7 | [PDF](reports/2026-Q3/matsim-libs-digest-2026-Q3.pdf) · [Markdown](reports/2026-Q3/matsim-libs-digest-2026-Q3.md) |
 | Q2 2026 (April – June 2026) | final | 129 | 1 (0) | 12 | [PDF](reports/2026-Q2/matsim-libs-digest-2026-Q2.pdf) · [Markdown](reports/2026-Q2/matsim-libs-digest-2026-Q2.md) |
 | Q1 2026 (January – March 2026) | final | 158 | 9 (0) | 8 | [PDF](reports/2026-Q1/matsim-libs-digest-2026-Q1.pdf) · [Markdown](reports/2026-Q1/matsim-libs-digest-2026-Q1.md) |
@@ -25,7 +25,7 @@ changes. Each report comes as a PDF and as Markdown.
 <!-- reports:start -->
 | Month | Status | PRs | Breaking (flagged) | Report |
 |---|---|---:|---:|---|
-| December 2026 | preliminary, as of Dec 15 | 35 | 5 (1) | [PDF](reports/2026-12/matsim-libs-digest-2026-12.pdf) · [Markdown](reports/2026-12/matsim-libs-digest-2026-12.md) |
+| December 2026 | final | 73 | 6 (1) | [PDF](reports/2026-12/matsim-libs-digest-2026-12.pdf) · [Markdown](reports/2026-12/matsim-libs-digest-2026-12.md) |
 | November 2026 | final | 46 | 2 (0) | [PDF](reports/2026-11/matsim-libs-digest-2026-11.pdf) · [Markdown](reports/2026-11/matsim-libs-digest-2026-11.md) |
 | October 2026 | final | 24 | 1 (0) | [PDF](reports/2026-10/matsim-libs-digest-2026-10.pdf) · [Markdown](reports/2026-10/matsim-libs-digest-2026-10.md) |
 | September 2026 | final | 26 | 0 (0) | [PDF](reports/2026-09/matsim-libs-digest-2026-09.pdf) · [Markdown](reports/2026-09/matsim-libs-digest-2026-09.md) |

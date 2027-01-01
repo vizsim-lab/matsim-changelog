@@ -2,12 +2,12 @@
  "language": "en",
  "assessed_by": "Claude (Opus 5.5), based on diffs and commit/PR texts",
  "tldr": [
-  "**Breaking changes:** five PRs break compatibility, but only #5323 is flagged. Not flagged: the freight clean-up #5330 and the EV PRs #5336, #5337 and #5339.",
-  "**EV:** a large feature package in 12 PRs: bidirectional charging (V2G), tariffs and billing, smart charging with energy forecasts.",
-  "**DRT:** `waitTime` is redefined, and `drt_legs.csv` gains the column `waitTimeAtStop` (#5323). Stop candidates now appear in the `DrtRequestSubmittedEvent` (#5319).",
-  "**Core:** the QSim refills the inflow capacity of `kinematicWaves` links correctly, which slightly changes every kinematicWaves run (#5310). Transit schedules can describe on-demand stops and departure windows, backwards compatible (#5331).",
-  "**Railsim:** four fixes to train kinematics and reservations. Trains now emit leave events, which matters for viewers and event analyses (#5277).",
-  "**Accessibility:** person-based accessibility with individual scoring parameters (#4806, #5351) and DRT service quality as a new output (#5060)."
+  "**Breaking changes:** six PRs break compatibility, but only #5323 is flagged. Not flagged: the freight PRs #5330 and #5364 and the EV PRs #5336, #5337 and #5339. Four more are possibly breaking: #5319, #5359 and #5259 change API or config added in November, and #5214 rejects inconsistent chained departures.",
+  "**Core:** SpeedyALT, the default router, is faster and returns the least-cost path with turn restrictions; where several routes are equally good, it can pick another one (#5402). kinematicWaves runs change slightly (#5310), and within-day travel times count vehicles still on a link (#5267).",
+  "**EV:** a large feature package in 18 PRs: bidirectional charging (V2G), tariffs and billing, smart charging with energy forecasts, estimates of charger waiting times, and charging sessions that continue into the next iteration.",
+  "**DRT:** `waitTime` is redefined, and `drt_legs.csv` gains the column `waitTimeAtStop` (#5323). In informed mode choice, `MultiModalDrtLegEstimator` now subtracts the DRT fare instead of adding it (#5225). Pickup/dropoff restrictions can be combined (#5359), and constraint sets can depend on the zone (#5370).",
+  "**Public transit:** optional PT stats as counterparts of the DRT stats (#5344; off by default since #5404). SwissRailRaptor can route on timetables with delays (#5306) and compute trees for several departure times in one pass (#5387).",
+  "**Freight and railsim:** jsprit plans each carrier vehicle on the network of its mode (#5364). Railsim trains emit leave events and change links at the right time when braking (#5275, #5277)."
  ],
  "prs": {
   "5322": {
@@ -261,11 +261,268 @@
    "impact": "low",
    "breaking": "no",
    "affects": []
+  },
+  "5270": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ]
+  },
+  "5306": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Config",
+    "API"
+   ]
+  },
+  "5357": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5332": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ]
+  },
+  "5361": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5365": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ]
+  },
+  "5359": {
+   "impact": "low",
+   "breaking": "possible",
+   "affects": [
+    "Config",
+    "API"
+   ]
+  },
+  "5367": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5259": {
+   "impact": "low",
+   "breaking": "possible",
+   "affects": [
+    "Output",
+    "API"
+   ]
+  },
+  "5301": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Input"
+   ]
+  },
+  "5360": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Config"
+   ]
+  },
+  "5329": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5369": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5214": {
+   "impact": "low",
+   "breaking": "possible",
+   "affects": [
+    "Input"
+   ],
+   "type_label": "Fix"
+  },
+  "5364": {
+   "impact": "medium",
+   "breaking": "yes",
+   "affects": [
+    "API",
+    "Input",
+    "Results"
+   ]
+  },
+  "5370": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Config"
+   ]
+  },
+  "5368": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Config"
+   ]
+  },
+  "5372": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ]
+  },
+  "5225": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5371": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ]
+  },
+  "5375": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5377": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ]
+  },
+  "5374": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5380": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5378": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Output"
+   ]
+  },
+  "5382": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Config",
+    "Output"
+   ]
+  },
+  "5384": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ]
+  },
+  "5383": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Config"
+   ]
+  },
+  "5385": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Output"
+   ]
+  },
+  "5386": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5387": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "API"
+   ]
+  },
+  "5388": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ]
+  },
+  "5309": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5344": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Output",
+    "Config"
+   ]
+  },
+  "5389": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Build"
+   ]
+  },
+  "5402": {
+   "impact": "medium",
+   "breaking": "no",
+   "affects": [
+    "Results"
+   ]
+  },
+  "5401": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": []
+  },
+  "5404": {
+   "impact": "low",
+   "breaking": "no",
+   "affects": [
+    "Config",
+    "Output"
+   ]
   }
  },
  "topics": [
   {
-   "title": "EV contrib: bidirectional charging, tariffs and smart charging",
+   "title": "EV contrib: bidirectional charging, tariffs, smart charging and charger forecasts",
    "prs": [
     5336,
     5337,
@@ -274,14 +531,19 @@
     5341,
     5343,
     5350,
+    5382,
+    5383,
+    5357,
     5335,
     5349,
     5346,
     5354,
     5355,
-    5345
+    5345,
+    5367,
+    5386
    ],
-   "summary": "From Dec 12 to 15, a series of PRs extended the EV contrib. The basis is variable and bidirectional charging power: vehicles can feed energy back, limited by the new attributes `feedingPlugPower_W` (per charging point) and `maximumFeedingPower_W` (per vehicle). On top of that come charging session contexts, a tariff and billing system for strategic EV charging (SEVC), smart charging with energy forecasts, and managed V2G operators. Three of the PRs break existing configs or extensions without being flagged.",
+   "summary": "From Dec 12 to 22, a series of PRs extended the EV contrib. The basis is variable and bidirectional charging power: vehicles can feed energy back, limited by the new attributes `feedingPlugPower_W` (per charging point) and `maximumFeedingPower_W` (per vehicle). On top of that come charging session contexts, a tariff and billing system for strategic EV charging (SEVC), smart charging with energy forecasts, managed V2G operators, estimates of charger waiting times and charging sessions that continue into the next iteration. Three of the PRs break existing configs or extensions without being flagged.",
    "items": [
     {
      "pr": 5336,
@@ -312,25 +574,42 @@
      "text": "Tariff and V2G analyses as CSV, e.g. `sevc_charging_tariffs.csv`; time resolution via `analysisInterval` (default 900 s)."
     },
     {
+     "pr": 5382,
+     "text": "Optional parameter set `estimation` in `strategic_charging`: it learns waiting times and the probability of leaving the queue per charger and time bin from iteration to iteration, writes `sevc_charger_estimation.csv` and offers the values to custom code through `ChargerEstimator`. Charger choice and scoring do not use it by themselves."
+    },
+    {
+     "pr": 5383,
+     "text": "Option `propagateChargingState` (default: off): vehicles that are still plugged in at the end of an iteration continue at the same charger and tariff in the next one, for runs whose iterations stand for consecutive days. QSim only; requires `ev.initialSocBehavior = UpdateAfterIteration`."
+    },
+    {
+     "pr": 5357,
+     "text": "`AttributeBasedChargerAccess` checked the union instead of the intersection of subscriptions, so everyone could use chargers that require a subscription. Now only persons with a matching subscription can."
+    },
+    {
      "pr": null,
-     "text": "Smaller pieces: a time series utility (#5335), delayed V2G energy events in DSim (#5349), tests (#5346), an eDRT example with price-aware charging (#5345), typo fixes (#5354: the charger attribute is `sevc:tariffs` again instead of `sevc:tarrifs`) and a Guice circular dependency when loading chargers from XML with `StrategicChargingModule` (#5355)."
+     "text": "Smaller pieces: a time series utility (#5335), delayed V2G energy events in DSim (#5349), tests (#5346), an eDRT example with price-aware charging (#5345), typo fixes (#5354: the charger attribute is `sevc:tariffs` again instead of `sevc:tarrifs`), a Guice circular dependency when loading chargers from XML with `StrategicChargingModule` (#5355), and output files that are now closed after writing, which fixes tests on Windows (#5367, #5386)."
     }
    ],
-   "action": "Migrate SEVC configs from the old cost parameter sets to tariffs. Adapt custom `ChargingStrategy` implementations and code that creates `ChargingSlot`s. Prepare analyses of `EnergyChargedEvent` for negative energy values."
+   "action": "Migrate SEVC configs from the old cost parameter sets to tariffs. Adapt custom `ChargingStrategy` implementations and code that creates `ChargingSlot`s. Prepare analyses of `EnergyChargedEvent` for negative energy values. With charger subscriptions, expect fewer users at restricted chargers (#5357)."
   },
   {
-   "title": "DRT: wait time redefined, stop candidates in the event",
+   "title": "DRT: wait time redefined, fare sign fixed, stop candidates in the event",
    "prs": [
     5323,
+    5225,
     5319,
     5324,
     5322
    ],
-   "summary": "This is the only change in the period that is explicitly flagged as breaking. It mainly affects analyses of prebooking scenarios.",
+   "summary": "#5323 is the only change of the month that is explicitly flagged as breaking. It mainly affects analyses of prebooking scenarios.",
    "items": [
     {
      "pr": 5323,
      "text": "The `waitTime` of a DRT leg now counts from the earliest possible departure, whichever pickup stop is chosen; the lead time of a prebooking no longer counts as waiting. The actual wait at the stop is in the new last column `waitTimeAtStop` of `drt_legs.csv`. In prebooking runs, `totalTravelTime_mean`, the travel time plots and the wait estimate of `OnlineSimulationBasedDrtEstimator` change as well."
+    },
+    {
+     "pr": 5225,
+     "text": "drt-extensions: `MultiModalDrtLegEstimator` added the fare to the estimated utility instead of subtracting it, so more expensive DRT trips looked more attractive in informed mode choice. Mode choice with DRT fares changes."
     },
     {
      "pr": 5319,
@@ -345,52 +624,107 @@
      "text": "drt-extensions: shift breaks that already hold requests are no longer moved. Before, schedules could end up with a pickup without its dropoff, or vice versa."
     }
    ],
-   "action": "Check parsers and analyses of `drt_legs.csv` for the additional column. Do not compare wait times of prebooking runs directly with older runs."
+   "action": "Check parsers and analyses of `drt_legs.csv` for the additional column. Do not compare wait times of prebooking runs directly with older runs. Expect different DRT mode shares in informed mode choice with `MultiModalDrtLegEstimator` and fares (#5225)."
   },
   {
-   "title": "Freight: clean-up with unflagged breaking changes",
+   "title": "DRT: combined restrictions, constraints by zone, groundwork for flexible transit",
    "prs": [
-    5330
+    5359,
+    5370,
+    5368,
+    5360,
+    5374,
+    5361,
+    5375
    ],
-   "summary": "#5330 is titled as a refactoring, but it changes the API as well as input and output formats.",
+   "summary": "New options, all inactive unless configured. Only #5359 can require changes to existing configs.",
    "items": [
     {
+     "pr": 5359,
+     "text": "Pickup/dropoff restrictions (added in November, #5261) can be combined: a `pickupDropoffRestriction` set is either an area or combines nested sets with `combination` = `and`, `or` or `not`. `requiredInArea` no longer defaults to `pickupOrDropoff` and must be set for every area. `DrtPickupDropoffRestriction` is now an interface; the area logic moved to `AreaDrtPickupDropoffRestriction`."
+    },
+    {
+     "pr": 5370,
+     "text": "Optional parameter set `spatialConstraintSetChooser` in `drtOptimizationConstraints`: the constraint set is chosen by the zone (shp or gpkg) that contains the access and/or egress stop. Outside all zones the default set applies."
+    },
+    {
+     "pr": 5368,
+     "text": "Option `stopCompression` (default: off): the time a vehicle waits within a stop, e.g. for a prebooked passenger's earliest departure, counts as slack for new insertions."
+    },
+    {
+     "pr": 5360,
+     "text": "First pieces of flexible transit in drt-extensions: an optional `flexibleTransit` parameter set turns a stop-based DRT mode into a line service that serves the mandatory stops of its schedule on time and may stop on demand in between. The schedule is checked when it is read (#5374). There is no simulation behaviour yet; dispatch and scheduling follow in later PRs."
+    },
+    {
      "pr": null,
+     "text": "Smaller pieces: `DefaultRequestInsertionScheduler.canMergePickup(…)` is public (#5361), and DRT chart files are closed after writing (#5375)."
+    }
+   ],
+   "action": "If you use `pickupDropoffRestriction`, set `requiredInArea` for every area. Code that created a `DrtPickupDropoffRestriction` now creates an `AreaDrtPickupDropoffRestriction`."
+  },
+  {
+   "title": "Freight: network modes in jsprit and carrier clean-up, both with unflagged breaking changes",
+   "prs": [
+    5364,
+    5330
+   ],
+   "summary": "Neither PR is flagged as breaking. #5364 is titled as a feature and #5330 as a refactoring, but both change the API, and #5364 also changes tour planning.",
+   "items": [
+    {
+     "pr": 5364,
+     "text": "jsprit routes each vehicle on the network of its vehicle type's network mode; connections the vehicle cannot use get infinite costs, time and distance. Vehicle types without a network mode are rejected. `CarriersUtils.addRoadPricingForVRPToEnsureSolutionsBasedOnNetworkModes(…)`, the previous workaround with tolls, was removed."
+    },
+    {
+     "pr": null,
+     "text": "**Checks (#5364):** `CarrierConsistencyCheckers.checkBeforePlanning(…)` takes the network as an additional argument and logs an error if depot or job links do not allow the vehicles' modes. `CarrierTimeAndSpaceTourRouter` throws an exception if a start or destination link does not allow the vehicle's mode or no route exists. The constructors of `NetworkBasedTransportCosts.MatsimVehicleWrapper` are no longer public."
+    },
+    {
+     "pr": 5330,
      "text": "**API:** methods in `CarrierShipment` and `CarrierService` that were deprecated since late 2024 or early 2025 are removed (e.g. `getSize()`, `getFrom()`, `setPickupTimeWindow(…)`). `getServiceStaringTimeWindow()` is now `getServiceStartingTimeWindow()`."
     },
     {
      "pr": null,
-     "text": "**Carrier and LSP XML:** the time window attributes are now `latestStart` (instead of `latestEnd`) as well as `earliestStartPickup`/`latestStartPickup` and `earliestStartDelivery`/`latestStartDelivery` (instead of `startPickup`/`endPickup` etc.). Old names are still accepted when reading; only the new ones are written."
+     "text": "**Carrier and LSP XML (#5330):** the time window attributes are now `latestStart` (instead of `latestEnd`) as well as `earliestStartPickup`/`latestStartPickup` and `earliestStartDelivery`/`latestStartDelivery` (instead of `startPickup`/`endPickup` etc.). Old names are still accepted when reading; only the new ones are written."
     },
     {
      "pr": null,
-     "text": "**small-scale-traffic-generation:** the CSV columns `firstJobElementStartTime`/`…EndTime` (and `secondJobElement…`) are now `…EarliestStartTime`/`…LatestStartTime`. The old names are no longer accepted."
+     "text": "**small-scale-traffic-generation (#5330):** the CSV columns `firstJobElementStartTime`/`…EndTime` (and `secondJobElement…`) are now `…EarliestStartTime`/`…LatestStartTime`. The old names are no longer accepted."
     }
    ],
-   "action": "Recompile your code against the new API. Switch scripts that read `output_carriers.xml.gz` or LSP outputs to the new attribute names. Rename the columns of demand CSV files."
+   "action": "Give every carrier vehicle type a network mode and remove calls of `addRoadPricingForVRPToEnsureSolutionsBasedOnNetworkModes(…)`. Recompile your code against the new API. Switch scripts that read `output_carriers.xml.gz` or LSP outputs to the new attribute names. Rename the columns of demand CSV files."
   },
   {
-   "title": "Core: kinematicWaves, transit schedule, within-day travel times, DSim scoring",
+   "title": "Core: faster SpeedyALT, kinematicWaves, within-day and QSim fixes",
    "prs": [
+    5402,
     5310,
-    5331,
     5267,
+    5309,
+    5329,
     5328,
     5327
    ],
-   "summary": "No breaking changes in core, but three changes that can shift results.",
+   "summary": "No breaking changes in core, but several changes that shift results.",
    "items": [
+    {
+     "pr": 5402,
+     "text": "SpeedyALT, the default router, is faster: it skips links that cannot improve a node, computes each estimate only once, also places landmarks along one-way roads and orders the nodes spatially. With turn restrictions it now returns the least-cost path, and a route only ends on the destination link if the turn onto it is allowed; a link that can only be entered by a forbidden turn gets no route anymore (this also applies to the CH routers). Where several routes cost the same, another one can be chosen, and repeated lookups of free-speed travel times return the same value. Reference results of many tests changed."
+    },
     {
      "pr": 5310,
      "text": "With `kinematicWaves`, the QSim refilled a link's inflow capacity only while the link was active. A vehicle with a high PCU, e.g. a truck on a short link, could leave the inflow capacity negative and block the link until the stuck time. Missed refills are now caught up, and the inflow capacity starts full, as in DSim. This slightly changes every kinematicWaves run."
     },
     {
-     "pr": 5331,
-     "text": "`TransitRouteStop` has the optional attributes `onDemand` (on-demand stop, e.g. from GTFS `pickup_type`/`drop_off_type` 2 and 3) and `latestDepartureOffset` (latest possible departure, i.e. a departure window). `transitSchedule_v2.dtd` is extended accordingly. The attributes are only written when set, and the new interface methods are default methods. The simulation does not use them yet. Also fixed: the copy builder lost `allowBoarding`/`allowAlighting`."
-    },
-    {
      "pr": 5267,
      "text": "`WithinDayTravelTime` treats vehicles still on a link as a lower bound of its travel time. Before, a blocked link fell back to free speed after the observation window, so within-day rerouting and the DVRP online travel time estimate (DRT, taxi) sent vehicles straight into the jam."
+    },
+    {
+     "pr": 5309,
+     "text": "Within-day: `resetCaches()` during an activity restarted its maximum duration, so after a plan change the activity ended late. The maximum duration now counts from the activity start. EV charging in a queue extends the duration explicitly; the reference outputs of the EV example are unchanged."
+    },
+    {
+     "pr": 5329,
+     "text": "QSim: rounding errors at a node could leave a residual capacity after all in-links were handled. The random node transition then looped forever, and the deterministic one failed. The loops now also stop when no in-link is left."
     },
     {
      "pr": 5328,
@@ -401,7 +735,55 @@
      "text": "Only a comment and formatting in `QueueWithBuffer` (flow capacity easing for vehicles with a small PCU), no logic change. The title does not follow the Conventional Commits format."
     }
    ],
-   "action": "Expect slightly different results in kinematicWaves runs, and different travel times and routes in within-day or DVRP scenarios with congestion."
+   "action": "Expect slightly different results with SpeedyALT, above all in networks with turn restrictions, and in kinematicWaves runs, as well as different travel times and routes in within-day or DVRP scenarios with congestion."
+  },
+  {
+   "title": "Public transit: PT stats, SwissRailRaptor extensions, skims",
+   "prs": [
+    5344,
+    5401,
+    5404,
+    5306,
+    5387,
+    5214,
+    5331,
+    5332,
+    5385,
+    5380,
+    5378
+   ],
+   "summary": "Mostly new, optional features. #5214 can stop runs whose transit schedule has inconsistent chained departures.",
+   "items": [
+    {
+     "pr": 5344,
+     "text": "New PT counterparts of the DRT stats: `pt_customer_stats.csv` and `pt_vehicle_stats.csv` with one row per iteration, and the command `pt-stats`, which computes the rows from a finished run. New `transit` parameters: `writePtStats`, `ptStatsDirectDistance` (iterations in which the direct car distance of each PT trip is routed; default `lastIteration`) and `farePartners`."
+    },
+    {
+     "pr": null,
+     "text": "The PT stats were on by default when merged. #5401 made the direct-distance routing much faster (about ten times on a network with 74,000 nodes), and #5404 switched the stats off by default, as they still cost over 20 minutes per run on a mid-sized scenario. Snapshots built between Dec 23 and Dec 29 before #5404 write them in every run that simulates transit."
+    },
+    {
+     "pr": 5306,
+     "text": "SwissRailRaptor can route on timetables whose times differ from the schedule per departure and stop, e.g. because of delays: option `useTimetableUpdates` (default: off), a `RaptorTimetableProvider` that chooses the timetable per request, and `VersionedRaptorTimetable` for updated versions. The option cannot be combined with the range query, capacity constraints or chained departures. Without it, routing does not change."
+    },
+    {
+     "pr": 5387,
+     "text": "`SwissRailRaptor.calcTreeRange(…)` computes the least-cost trees of several departure times in one pass (rRAPTOR). It is much faster than one `calcTree(…)` per departure time, but in tests about 1% of the arrivals differ."
+    },
+    {
+     "pr": 5214,
+     "text": "SwissRailRaptor rejects chained departures that leave before the previous departure arrives. Before, only an assertion checked this, which is off in normal runs. A railsim test scenario was corrected for this (#5369)."
+    },
+    {
+     "pr": 5331,
+     "text": "`TransitRouteStop` has the optional attributes `onDemand` (on-demand stop, e.g. from GTFS `pickup_type`/`drop_off_type` 2 and 3) and `latestDepartureOffset` (latest possible departure, i.e. a departure window). `transitSchedule_v2.dtd` is extended accordingly. The attributes are only written when set, and the new interface methods are default methods. The simulation does not use them yet. Also fixed: the copy builder lost `allowBoarding`/`allowAlighting`. #5332 fixes the deployment of changed DTDs to the website, which failed after #5331."
+    },
+    {
+     "pr": null,
+     "text": "sbb-extensions skims: intrazonal values no longer include the pair of a point with itself. Beeline values rise by the factor n/(n-1) with n points per zone, car values change as well (#5385). PT skims share routing trees between time windows and between origins with the same stops (#5380), and their sums no longer depend on the iteration order of a hash map (#5378)."
+    }
+   ],
+   "action": "Check transit schedules with chained departures before updating (#5214). Set `transit.writePtStats = true` to get the PT stats; with snapshots from Dec 23 to 29, set it to `false` on large scenarios."
   },
   {
    "title": "Railsim: kinematics, reservations and missing events",
@@ -460,7 +842,9 @@
    "title": "Other changes",
    "prs": [
     5338,
-    5334
+    5259,
+    5334,
+    5301
    ],
    "summary": null,
    "items": [
@@ -469,12 +853,20 @@
      "text": "ATAP (approximation of Nash equilibria, by VTI): stability and performance improvements and fixes in the emulation (time of the last link; `qsim.endTime = 0` counts as unlimited). New: optional logging of the emulation gap (`emulationGap.csv`). The thread count now follows `global.numberOfThreads`."
     },
     {
+     "pr": 5259,
+     "text": "vsp: the VTTS analysis (added in November, #5250) takes the marginal utilities of money and travel time from the run's scoring function instead of the scoring parameters, and computes the marginal utility of starting early (MUSE) by replaying the whole day. Values can change, above all with custom scoring functions. `VttsParameters.marginalUtilityOfTraveling(…)` takes the plan and the trip as additional arguments."
+    },
+    {
      "pr": 5334,
      "text": "common: parameter sets can occur several times (`addMultiDefinition`). This is the basis for the named EV tariffs."
+    },
+    {
+     "pr": 5301,
+     "text": "sumo: the option `--keep-cyclable-minor-ways` (off by default) also converts footway, pedestrian and track edges, which are otherwise skipped as unknown types. `SumoNetworkHandler.read(…)` and its `Edge` class are public."
     }
    ],
-   "action": null
+   "action": "Adapt own implementations of `VttsParameters` to the new signature (#5259)."
   }
  ],
- "dependencies_note": "Relevant if your own projects use these libraries directly or pin their versions. ojAlgo entered the EV contrib with #5341 and was raised to 58.0.0 one day later."
+ "dependencies_note": "Relevant if your own projects use these libraries directly or pin their versions. The major update of `classgraph` listed for #5342 was not applied: that PR keeps it on 4.8.198, because tablesaw calls the 4.x API, and excludes versions from 5.0 from automatic updates; #5348 then raised it to 4.8.201. ojAlgo entered the EV contrib with #5341 and reached 58.2.0 after four updates."
 }

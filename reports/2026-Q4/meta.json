@@ -8,13 +8,13 @@
  ],
  "since": "2026-10-01T00:00:00+02:00",
  "until": "2027-01-01T00:00:00+01:00",
- "preliminary": true,
- "generated_at": "2026-12-15T13:37+01:00",
- "prs": 105,
- "contributors": 22,
- "added": 53498,
- "deleted": 10122,
- "breaking": 8,
+ "preliminary": false,
+ "generated_at": "2027-01-01T07:24+01:00",
+ "prs": 143,
+ "contributors": 24,
+ "added": 69056,
+ "deleted": 11686,
+ "breaking": 9,
  "breaking_flagged": 1,
- "possible": 5
+ "possible": 8
 }
